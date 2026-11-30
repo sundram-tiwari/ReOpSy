@@ -18,6 +18,7 @@ import type { TodayPaper } from '../components/DesktopToday';
 import { DailyBriefSheet } from '../components/DailyBriefSheet';
 import { FeedPager } from '../components/FeedPager';
 import { FeedPaperPreview } from '../components/FeedPaperPreview';
+import { PaperAccess } from '../components/PaperAccess';
 import { PaperCardView } from '../components/PaperCardView';
 import { TriageBar, TriageChoice } from '../components/TriageBar';
 import { ReportSummarySheet } from '../components/ReportSheets';
@@ -257,7 +258,15 @@ ${card.paper.url}`;
         </View>
       </Sheet>
       <Sheet visible={!!detailsCard} title="Paper details" onClose={() => setDetailsFor(null)}>
-        {detailsCard ? <PaperCardView paper={detailsCard.paper} serendipity={detailsCard.serendipity} /> : null}
+        {detailsCard ? (
+          <>
+            <PaperAccess
+              paper={detailsCard.paper}
+              onOpen={(url) => { void WebBrowser.openBrowserAsync(url).catch(() => toast('Could not open that link.')); }}
+            />
+            <PaperCardView paper={detailsCard.paper} serendipity={detailsCard.serendipity} />
+          </>
+        ) : null}
       </Sheet>
       {reportCard ? <ReportSummarySheet paperId={reportCard.paperId} visible onClose={() => setReportFor(null)} /> : null}
     </Screen>
