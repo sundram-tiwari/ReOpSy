@@ -106,7 +106,7 @@ export function toCardView(paper: Paper, opts: { serendipity?: boolean } = {}): 
   } else if (paper.status === 'preprint' || isArxiv) {
     chips.push({ kind: 'status', label: 'Preprint' });
   }
-  if (paper.openAccess || paper.pdfUrl || isArxiv) chips.push({ kind: 'open', label: 'Open PDF' });
+  if (paper.openAccess || isArxiv) chips.push({ kind: 'open', label: 'Open access' });
   if (paper.codeUrl) chips.push({ kind: 'code', label: 'Code' });
 
   const meta = [sourceLabel(paper), paper.published || (paper.year ? String(paper.year) : null)]
