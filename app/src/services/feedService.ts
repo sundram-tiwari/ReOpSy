@@ -1,71 +1,48 @@
-import { db, isFirebaseConfigured } from './firebase';
-import { doc, getDoc } from 'firebase/firestore';
-import { Paper } from '../types';
-import { validFeedTimestamp } from '../logic/dailyBrief';
+import { config } from '../config';
+import {
+  latestPublicResearch, MAX_RESEARCH_BYTES, parsePublicResearch, PublicResearchFeed,
+} from '../logic/publicResearch';
 
-export interface LiveFeedData {
-  generatedAt: string | null;
-  topics: Record<string, Paper[]>;
+export type LiveFeedData = PublicResearchFeed;
+
+/** Same public file as the app-hosted copy. The scheduled publisher does not need Render credentials. */
+const RELEASE_ORIGIN = 'https://reopsy-frontend.onrender.com';
+const PUBLIC_MIRROR = 'https://raw.githubusercontent.com/sundram-tiwari/ReOpSy/main/app/public/research-feed.json';
+type Snapshot = { wire: unknown; parsed: LiveFeedData };
+let lastGood: Snapshot | null = null;
+
+async function loadSnapshot(url: string): Promise<Snapshot | null> {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 6500);
+  try {
+    const response = await fetch(url, { signal: controller.signal, credentials: 'omit', referrerPolicy: 'no-referrer' });
+    if (!response.ok || Number(response.headers.get('content-length')) > MAX_RESEARCH_BYTES) return null;
+    const body = await response.text();
+    if (body.length > MAX_RESEARCH_BYTES) return null;
+    const wire: unknown = JSON.parse(body);
+    const parsed = parsePublicResearch(wire);
+    return parsed ? { wire, parsed } : null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 /**
- * Fetch the latest daily feed from Firestore `feeds/latest` document.
- *
- * Uses a single `getDoc` call (not a real-time listener) to keep
- * Firestore read costs minimal. Returns null if Firestore is not
- * configured, the document doesn't exist, or any error occurs.
- *
- * The caller should use the static `dailyFeed.json` import as a fallback.
+ * Read public metadata only. No account, query text, or reading history ever
+ * goes to a feed provider. Keep the latest accepted snapshot on a failed poll.
  */
 export async function fetchLiveFeed(): Promise<LiveFeedData | null> {
-  if (!isFirebaseConfigured() || !db) {
-    return null;
-  }
-
-  try {
-    const feedDocRef = doc(db, 'feeds', 'latest');
-    const feedSnap = await getDoc(feedDocRef);
-
-    if (!feedSnap.exists()) {
-      console.log('[FeedService] No live feed document found in Firestore. Using static fallback.');
-      return null;
-    }
-
-    const data = feedSnap.data();
-    if (!data || !data.topics || typeof data.topics !== 'object') {
-      console.warn('[FeedService] Live feed document has invalid structure. Using static fallback.');
-      return null;
-    }
-
-    // Validate that topics contain arrays of paper-like objects
-    const topics: Record<string, Paper[]> = {};
-    for (const [slug, papers] of Object.entries(data.topics)) {
-      if (Array.isArray(papers)) {
-        // Filter out any malformed entries
-        const validPapers = (papers as any[]).filter(
-          (p) => p && typeof p === 'object' && typeof p.id === 'string' && typeof p.originalTitle === 'string' && typeof p.url === 'string' && /^https?:\/\//i.test(p.url) && p.source !== 'system'
-        ) as Paper[];
-        if (validPapers.length > 0) {
-          topics[slug] = validPapers;
-        }
-      }
-    }
-
-    if (Object.keys(topics).length === 0) {
-      console.warn('[FeedService] Live feed has no valid topic data. Using static fallback.');
-      return null;
-    }
-
-    console.log(
-      `[FeedService] Live feed loaded from Firestore. Generated: ${data.generatedAt || 'unknown'}. Topics: ${Object.keys(topics).length}`
-    );
-
-    return {
-      generatedAt: validFeedTimestamp(data.generatedAt),
-      topics,
-    };
-  } catch (err: any) {
-    console.warn('[FeedService] Failed to fetch live feed from Firestore:', err?.message || err);
-    return null;
-  }
+  const origin = (globalThis as { location?: { origin?: string } }).location?.origin || config.webAppUrl;
+  let local = origin;
+  try { local = new URL(origin).origin; } catch { local = RELEASE_ORIGIN; }
+  const [served, mirror] = await Promise.all([
+    loadSnapshot(local + '/research-feed.json'),
+    local === RELEASE_ORIGIN ? loadSnapshot(PUBLIC_MIRROR) : Promise.resolve(null),
+  ]);
+  const selected = latestPublicResearch(lastGood?.parsed ?? null, served?.parsed ?? null, mirror?.parsed ?? null);
+  if (selected === served?.parsed && served) lastGood = served;
+  if (selected === mirror?.parsed && mirror) lastGood = mirror;
+  return selected;
 }

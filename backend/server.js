@@ -2,10 +2,9 @@
 
 const http = require('http');
 const url = require('url');
+const { timingSafeEqual } = require('node:crypto');
 const { fetchAndSummarize } = require('./pipeline/fetchAndSummarize');
 const { adminDb } = require('./services/firebase');
-
-const DEFAULT_SECRET = 'reopsy-secret-token';
 
 /**
  * Extract authentication token from headers or query parameters
@@ -42,7 +41,8 @@ function extractToken(req, parsedUrl) {
  * Authenticates the incoming request against the configured secret
  */
 function authenticateRequest(req, parsedUrl) {
-  const expectedSecret = process.env.WEBHOOK_SECRET || process.env.CRON_SECRET || DEFAULT_SECRET;
+  const expectedSecret = process.env.WEBHOOK_SECRET?.trim() || process.env.CRON_SECRET?.trim();
+  if (!expectedSecret) return { authenticated: false, error: 'Webhook authorization is not configured.' };
   const token = extractToken(req, parsedUrl);
   if (!token) {
     return {
@@ -50,7 +50,9 @@ function authenticateRequest(req, parsedUrl) {
       error: 'Missing authorization token. Provide token via Authorization header (Bearer <token>), x-webhook-token header, or ?token= query parameter.'
     };
   }
-  if (token !== expectedSecret) {
+  const actualBytes = Buffer.from(token);
+  const expectedBytes = Buffer.from(expectedSecret);
+  if (actualBytes.length !== expectedBytes.length || !timingSafeEqual(actualBytes, expectedBytes)) {
     return {
       authenticated: false,
       error: 'Invalid authorization token.'
@@ -216,5 +218,4 @@ module.exports = {
   authenticateRequest,
   extractToken,
   startServer,
-  DEFAULT_SECRET
 };

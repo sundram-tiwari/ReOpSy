@@ -6,6 +6,7 @@ import * as WebBrowser from 'expo-web-browser';
 import { useNav } from '../navigation/types';
 import { MilestoneStickers } from '../components/MilestoneStickers';
 import { ReadingStreak } from '../components/ReadingStreak';
+import { clearDeviceResearchResume, ResearcherPassport } from '../components/ResearcherPassport';
 import { useAuth } from '../hooks/useAuth';
 import { useAppState } from '../state/AppState';
 import { useCommunity } from '../state/Community';
@@ -54,7 +55,7 @@ export function YouScreen() {
   );
   const streak = effectiveStreak(state.streak, today);
 
-  const legal = (page: string) => WebBrowser.openBrowserAsync(`${config.legalBaseUrl}${page}`);
+  const legal = (page: string) => WebBrowser.openBrowserAsync(`${config.legalBaseUrl?.replace(/\/+$/, '')}/${page}`);
 
   return (
     <Screen>
@@ -97,6 +98,8 @@ export function YouScreen() {
         </View>
       ) : null}
 
+      {!authLoading ? <ResearcherPassport key={user?.uid ? `account:${user.uid}` : 'guest'} uid={user?.uid ?? null} /> : null}
+
       <SectionTitle>This week</SectionTitle>
       <ReadingStreak
         days={dots}
@@ -125,7 +128,7 @@ export function YouScreen() {
       />
       <ListRow
         icon="download"
-        title="Download all my data"
+        title="Download reading data"
         subtitle="Library, notes, matrix and settings as JSON"
         onPress={() => setDownloadOpen(true)}
       />
@@ -191,12 +194,15 @@ export function YouScreen() {
 
       <Sheet visible={aboutOpen} title="About / Legal" onClose={() => setAboutOpen(false)}>
         <ListRow icon="shield" title="Community Guidelines" onPress={() => { setAboutOpen(false); nav.navigate('Guidelines'); }} />
-        <ListRow icon="lock" title="Privacy Policy" onPress={() => legal('privacy-policy')} />
-        <ListRow icon="file-text" title="Terms of Use" onPress={() => legal('terms-of-use')} />
-        <ListRow icon="info" title="Data Sources" subtitle="arXiv, OpenAlex (CC0), Crossref, Unpaywall. Summaries are AI-written; check the abstract." />
+        <ListRow icon="lock" title="Data and privacy" onPress={() => WebBrowser.openBrowserAsync(`${config.webAppUrl.replace(/\/+$/, '')}/data-practices.html`)} />
+        {config.legalBaseUrl ? <>
+          <ListRow icon="file-text" title="Privacy policy" onPress={() => legal('privacy-policy')} />
+          <ListRow icon="file-text" title="Terms of use" onPress={() => legal('terms-of-use')} />
+        </> : null}
+        <ListRow icon="info" title="Research feed sources" subtitle="arXiv and Crossref metadata. Older sample cards may contain labeled summaries." />
       </Sheet>
 
-      <Sheet visible={downloadOpen} title="Download all your data?" onClose={() => setDownloadOpen(false)}>
+      <Sheet visible={downloadOpen} title="Download reading data?" onClose={() => setDownloadOpen(false)}>
         <T tone="muted">Save a JSON backup of your library, notes, matrix and settings.</T>
         <View style={{ flexDirection: 'row', justifyContent: 'flex-end', gap: space.s, marginTop: space.l }}>
           <Button kind="secondary" label="Cancel" onPress={() => setDownloadOpen(false)} />
@@ -257,7 +263,7 @@ export function YouScreen() {
         ) : settingsPage === 'delete' ? (
           <>
             <T>
-              This permanently deletes your profile, comments, posts, replies, recommendations, follows, circles you own, notifications and synced library. It cannot be undone.
+              This permanently deletes your profile, comments, posts, replies, recommendations, follows, circles you own, notifications and synced library. This also deletes the private résumé draft stored here for this account. It cannot be undone.
             </T>
             <T tone="muted" style={{ marginVertical: space.m }}>Download your data first if you want a copy. Type DELETE to confirm.</T>
             <TextField label="Confirmation" value={confirmText} onChangeText={setConfirmText} autoCapitalize="none" />
@@ -276,6 +282,7 @@ export function YouScreen() {
                 setBusy(true);
                 setDeleteError(null);
                 try {
+                  await clearDeviceResearchResume(user.uid);
                   await deleteMyData(user.uid, profile?.handle || null);
                   const err = await deleteAuthAccount();
                   if (err) {

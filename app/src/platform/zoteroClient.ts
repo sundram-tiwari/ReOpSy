@@ -1,5 +1,6 @@
 import { LibraryEntry } from '../types';
 import { ZOTERO_API, ZOTERO_BATCH, chunk, toZoteroItem } from '../logic/zotero';
+import { zoteroBatchResults } from '../logic/exportScope';
 import { deleteSecret, getSecret, setSecret } from './secrets';
 
 /**
@@ -39,28 +40,47 @@ export async function disconnectZotero(): Promise<void> {
   await deleteSecret(KEY_NAME);
 }
 
-/** Sends entries to the user's Zotero library. Returns how many were saved. */
-export async function sendToZotero(account: ZoteroAccount, entries: LibraryEntry[]): Promise<{ saved: number; failed: number }> {
+export interface ZoteroDelivery {
+  saved: number;
+  unchanged: number;
+  rejected: LibraryEntry[];
+  unknown: LibraryEntry[];
+  notAttempted: number;
+}
+
+/** Never silently retry a request with unconfirmed outcome. Only item-level rejections can be retried. */
+export async function sendToZotero(account: ZoteroAccount, entries: LibraryEntry[]): Promise<ZoteroDelivery> {
   const key = await getSecret(KEY_NAME);
   if (!key) throw new Error('Connect Zotero again in You > Zotero.');
-  let saved = 0;
-  let failed = 0;
-  for (const batch of chunk(entries.map(toZoteroItem), ZOTERO_BATCH)) {
-    const res = await fetch(`${ZOTERO_API}/users/${account.userId}/items`, {
-      method: 'POST',
-      headers: {
-        'Zotero-API-Key': key,
-        'Zotero-API-Version': '3',
-        'Zotero-Write-Token': writeToken(),
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify(batch),
-    });
-    if (res.status === 403) throw new Error('Zotero refused the key. Reconnect it with write access.');
-    if (!res.ok) throw new Error(`Zotero returned an error (${res.status}).`);
-    const body = await res.json();
-    saved += Object.keys(body?.successful || body?.success || {}).length;
-    failed += Object.keys(body?.failed || {}).length;
+  const result: ZoteroDelivery = { saved: 0, unchanged: 0, rejected: [], unknown: [], notAttempted: 0 };
+  let attempted = 0;
+  for (const batch of chunk(entries, ZOTERO_BATCH)) {
+    attempted += batch.length;
+    try {
+      const res = await fetch(`${ZOTERO_API}/users/${encodeURIComponent(account.userId)}/items`, {
+        method: 'POST',
+        headers: {
+          'Zotero-API-Key': key,
+          'Zotero-API-Version': '3',
+          'Zotero-Write-Token': writeToken(),
+          'Content-Type': 'application/json',
+        },
+        // Private ReOpSy notes and literature matrix fields never leave through this path.
+        body: JSON.stringify(batch.map(({ paper, status, addedOn }) => toZoteroItem({ paper, status, addedOn }))),
+      });
+      const statuses = zoteroBatchResults(batch.length, res.ok ? await res.json() : null);
+      statuses.forEach((status, index) => {
+        if (status === 'saved') result.saved++;
+        else if (status === 'unchanged') result.unchanged++;
+        else if (status === 'rejected') result.rejected.push(batch[index]);
+        else result.unknown.push(batch[index]);
+      });
+      if (statuses.includes('unknown')) break;
+    } catch {
+      result.unknown.push(...batch);
+      break;
+    }
   }
-  return { saved, failed };
+  result.notAttempted = entries.length - attempted;
+  return result;
 }

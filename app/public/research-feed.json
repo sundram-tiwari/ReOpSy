@@ -1,0 +1,2547 @@
+{
+  "schemaVersion": 1,
+  "pipeline": "reopsy-public-research-v1",
+  "generatedAt": "2026-12-12T06:30:00.801Z",
+  "digest": "9d11d17719f0ad15cbe64b279603c4fd5ac34c9cb4badee45bef843afbf86c37",
+  "topics": {
+    "ai-mental-health": [
+      {
+        "id": "arxiv:2612.07871",
+        "originalTitle": "Beyond the Helpline Number: How College Students Envision Safer Use of General-Purpose AI Chatbots in Mental Health Contexts",
+        "catchyTitle": "Beyond the Helpline Number: How College Students Envision Safer Use of General-Purpose AI Chatbots in Mental Health Contexts",
+        "authors": [
+          "Shyama Prasad Dash",
+          "Jyothsna Peddi",
+          "Shreya Kamath",
+          "Pinyun Wang",
+          "Anh Duong",
+          "Nina S Onesti",
+          "Koustuv Saha",
+          "Dong Whi Yoo"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.07871v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.07871v1",
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-04",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-04. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.63363/aijfr.2026.v07i06.9160",
+        "originalTitle": "Predictive Modeling of Depression and Anxiety Disorders Among Working-Age Adults in the United Kingdom Using Machine Learning Algorithms",
+        "catchyTitle": "Predictive Modeling of Depression and Anxiety Disorders Among Working-Age Adults in the United Kingdom Using Machine Learning Algorithms",
+        "authors": [
+          "Seun Oyinlola",
+          "Abiodun Ayinde",
+          "Jesutofunmi Adeola"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.63363/aijfr.2026.v07i06.9160",
+        "venue": "Advanced International Journal for Research",
+        "pdfUrl": null,
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.63363/aijfr.2026.v07i06.9160",
+        "published": "2026-11-28",
+        "summary": "Crossref publication record, dated 2026-11-28. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.36170",
+        "originalTitle": "SBERT-InterpEVAL: A Semantic Evaluation Framework for Large Language Models in Fine-Grained Mental Health Topic Classification",
+        "catchyTitle": "SBERT-InterpEVAL: A Semantic Evaluation Framework for Large Language Models in Fine-Grained Mental Health Topic Classification",
+        "authors": [
+          "Cristina Luna-Jiménez",
+          "Nicolas Wagner",
+          "Stefan Ultes",
+          "Elisabeth André",
+          "David Griol",
+          "Zoraida Callejas"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.36170v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.36170v1",
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-26",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.38096",
+        "originalTitle": "NeuroPredict: EEG Based Deep Learning Framework for SSRI Response Prediction in Major Depressive Disorder",
+        "catchyTitle": "NeuroPredict: EEG Based Deep Learning Framework for SSRI Response Prediction in Major Depressive Disorder",
+        "authors": [
+          "Md Fahimul Kabir Chowdhury",
+          "Jayed Mohammad Barek",
+          "Md Ariful Hasan",
+          "Haili Wang"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.38096v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.38096v1",
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1007/978-981-92-8146-6_11",
+        "published": "2026-11-26",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1007/s44163-026-02850-4",
+        "originalTitle": "Explainable machine learning for early identification of mental health risk in university students",
+        "catchyTitle": "Explainable machine learning for early identification of mental health risk in university students",
+        "authors": [
+          "Rudi Setiawan"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1007/s44163-026-02850-4",
+        "venue": "Discover Artificial Intelligence",
+        "pdfUrl": null,
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1007/s44163-026-02850-4",
+        "published": "2026-11-26",
+        "summary": "Crossref publication record, dated 2026-11-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.29628",
+        "originalTitle": "Explainable Emotion and Mental Health Reasoning in Large Language Models Using Theories of Emotion",
+        "catchyTitle": "Explainable Emotion and Mental Health Reasoning in Large Language Models Using Theories of Emotion",
+        "authors": [
+          "Tadesse Destaw Belay",
+          "Iqra Ameer",
+          "Helena Gómez Adorno",
+          "Alexander Gelbukh",
+          "Eusebio Ricardez Vázquez",
+          "Olga Kolesnikova",
+          "Grigori Sidorov",
+          "Seid Muhie Yimam"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.29628v2",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.29628v2",
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-22",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-22. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1038/s44184-026-00257-8",
+        "originalTitle": "Longitudinal prediction of youth depression using multivariable machine learning",
+        "catchyTitle": "Longitudinal prediction of youth depression using multivariable machine learning",
+        "authors": [
+          "Louise Birrell",
+          "Lucinda Grummitt",
+          "Toni Coote",
+          "Rachel Visontay",
+          "Philip J. Clare",
+          "Nicola C. Newton",
+          "Tim Slade"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1038/s44184-026-00257-8",
+        "venue": "npj Mental Health Research",
+        "pdfUrl": null,
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1038/s44184-026-00257-8",
+        "published": "2026-11-17",
+        "summary": "Crossref publication record, dated 2026-11-17. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1007/s44163-026-02650-w",
+        "originalTitle": "Hilbert- and wavelet-derived cardiorespiratory features for machine learning classification of anxiety-inducing stimuli",
+        "catchyTitle": "Hilbert- and wavelet-derived cardiorespiratory features for machine learning classification of anxiety-inducing stimuli",
+        "authors": [
+          "Mohamed Elgendi",
+          "Azza Elkhalifa",
+          "Vivian Stöckli",
+          "Carlo Menon"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1007/s44163-026-02650-w",
+        "venue": "Discover Artificial Intelligence",
+        "pdfUrl": null,
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1007/s44163-026-02650-w",
+        "published": "2026-11-07",
+        "summary": "Crossref publication record, dated 2026-11-07. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.21275/sr261014200844",
+        "originalTitle": "Comparative Analysis of Machine Learning Algorithms for Anxiety and Depression Risk Prediction",
+        "catchyTitle": "Comparative Analysis of Machine Learning Algorithms for Anxiety and Depression Risk Prediction",
+        "authors": [
+          "Sonal Shahi",
+          "Pradeep Yadav"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.21275/sr261014200844",
+        "venue": "International Journal of Science and Research (IJSR)",
+        "pdfUrl": null,
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.21275/sr261014200844",
+        "published": "2026-10-28",
+        "summary": "Crossref publication record, dated 2026-10-28. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.3389/fpsyg.2026.1970053",
+        "originalTitle": "How much can music listening habits tell us about mental health? An interpretable machine learning benchmark using genre preference and self-reported anxiety, depression, insomnia, and obsessive–compulsive symptoms",
+        "catchyTitle": "How much can music listening habits tell us about mental health? An interpretable machine learning benchmark using genre preference and self-reported anxiety, depression, insomnia, and obsessive–compulsive symptoms",
+        "authors": [
+          "Yakun Li",
+          "Binxin Ren"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.3389/fpsyg.2026.1970053",
+        "venue": "Frontiers in Psychology",
+        "pdfUrl": null,
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.3389/fpsyg.2026.1970053",
+        "published": "2026-10-26",
+        "summary": "Crossref publication record, dated 2026-10-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      }
+    ],
+    "autism-diagnosis": [
+      {
+        "id": "doi:10.1186/s12916-026-05478-4",
+        "originalTitle": "Augmenting autism screening with electronic health record data using machine learning",
+        "catchyTitle": "Augmenting autism screening with electronic health record data using machine learning",
+        "authors": [
+          "Yu-Hsin Chen",
+          "Qiushi Chen",
+          "Rachel M. Benecke",
+          "Robert T. Schultz",
+          "Alexander G. Fiks",
+          "Paul Griffin",
+          "Whitney Guthrie"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1186/s12916-026-05478-4",
+        "venue": "BMC Medicine",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1186/s12916-026-05478-4",
+        "published": "2026-12-10",
+        "summary": "Crossref publication record, dated 2026-12-10. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.08327",
+        "originalTitle": "Online Motion Similarity Assessment of Robot-Guided Arm Imitation for Children with Autism Spectrum Disorder",
+        "catchyTitle": "Online Motion Similarity Assessment of Robot-Guided Arm Imitation for Children with Autism Spectrum Disorder",
+        "authors": [
+          "Ali Ashary",
+          "Jordan Dowdy",
+          "Payman SharafianArdakani",
+          "Andrew Frye",
+          "Madan M. Rayguru",
+          "Dan O. Popa"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.08327v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.08327v1",
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-04",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-04. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.04271",
+        "originalTitle": "Classification through a Bayesian Latent Score Model for Multivariate Functional Data with Application to Autism Spectrum Disorder Scoring",
+        "catchyTitle": "Classification through a Bayesian Latent Score Model for Multivariate Functional Data with Application to Autism Spectrum Disorder Scoring",
+        "authors": [
+          "Irina Kondaurova",
+          "Jeremy T. Gaskins",
+          "Gregory Barnes",
+          "Dan O. Popa"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.04271v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.04271v1",
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-02",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-02. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1007/s44163-026-02891-9",
+        "originalTitle": "Federated deep learning for autism spectrum disorder detection using eye tracking scanpaths",
+        "catchyTitle": "Federated deep learning for autism spectrum disorder detection using eye tracking scanpaths",
+        "authors": [
+          "Shyamali Das",
+          "Ali Ahmed",
+          "Pamela Chaudhury",
+          "Hrudaya Kumar Tripathy",
+          "Tarek Gaber",
+          "Mahmoud H. Qutqut"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1007/s44163-026-02891-9",
+        "venue": "Discover Artificial Intelligence",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1007/s44163-026-02891-9",
+        "published": "2026-12-01",
+        "summary": "Crossref publication record, dated 2026-12-01. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.18203/2320-6012.ijrms20264459",
+        "originalTitle": "Machine learning–based screening for autism spectrum disorder in early childhood: diagnostic accuracy and feasibility",
+        "catchyTitle": "Machine learning–based screening for autism spectrum disorder in early childhood: diagnostic accuracy and feasibility",
+        "authors": [
+          "M. Asiquzzaman",
+          "Naima Sultana",
+          "Jahan Ahmed Porag",
+          "G. M. Mohaimenul Islam",
+          "M. Nazmul Hossain",
+          "Mohammad Abed Abbas"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.18203/2320-6012.ijrms20264459",
+        "venue": "International Journal of Research in Medical Sciences",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.18203/2320-6012.ijrms20264459",
+        "published": "2026-11-27",
+        "summary": "Crossref publication record, dated 2026-11-27. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.3389/fpsyg.2026.2020782",
+        "originalTitle": "Machine learning insights into language and cognitive development in autism spectrum disorder",
+        "catchyTitle": "Machine learning insights into language and cognitive development in autism spectrum disorder",
+        "authors": [
+          "Uzma Khan",
+          "Arshad Jamal",
+          "Yahya Almarhabi"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.3389/fpsyg.2026.2020782",
+        "venue": "Frontiers in Psychology",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.3389/fpsyg.2026.2020782",
+        "published": "2026-11-26",
+        "summary": "Crossref publication record, dated 2026-11-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.30390",
+        "originalTitle": "Trustworthy Speech-Based Autism Screening under Class Imbalance with Uncertainty-Aware HuBERT Ensembles",
+        "catchyTitle": "Trustworthy Speech-Based Autism Screening under Class Imbalance with Uncertainty-Aware HuBERT Ensembles",
+        "authors": [
+          "Nihel Loubna Ghennani",
+          "Mourtada Benazzouz",
+          "Julie Mauclair"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.30390v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.30390v1",
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-23",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-23. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.51454/decode.v6i3.1880",
+        "originalTitle": "Autism Screening Item Reduction Using Iterative SHAP-Guided Feature Elimination and Explainable Machine Learning",
+        "catchyTitle": "Autism Screening Item Reduction Using Iterative SHAP-Guided Feature Elimination and Explainable Machine Learning",
+        "authors": [
+          "Nurul Azwanti",
+          "Sunardi",
+          "Herman Yuliansyah"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.51454/decode.v6i3.1880",
+        "venue": "Decode: Jurnal Pendidikan Teknologi Informasi",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.51454/decode.v6i3.1880",
+        "published": "2026-11-18",
+        "summary": "Crossref publication record, dated 2026-11-18. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.23960/komputasi.v14i2.370",
+        "originalTitle": "Perbandingan Model Machine Learning untuk Klasifikasi Autism Spectrum Disorder pada Toddler Screening Dataset",
+        "catchyTitle": "Perbandingan Model Machine Learning untuk Klasifikasi Autism Spectrum Disorder pada Toddler Screening Dataset",
+        "authors": [
+          "Nurul Azwanti",
+          "Sunardi Sunardi",
+          "Herman Yuliansyah"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.23960/komputasi.v14i2.370",
+        "venue": "Jurnal Komputasi",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.23960/komputasi.v14i2.370",
+        "published": "2026-10-20",
+        "summary": "Crossref publication record, dated 2026-10-20. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.5753/eniac.2026.30169",
+        "originalTitle": "Robustness and Explainability of Machine Learning Algorithms for Autism Spectrum Disorder Screening",
+        "catchyTitle": "Robustness and Explainability of Machine Learning Algorithms for Autism Spectrum Disorder Screening",
+        "authors": [
+          "Saulo B. F. Lino",
+          "Paulo T. Guerra"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.5753/eniac.2026.30169",
+        "venue": "Anais do XXIII Encontro Nacional de Inteligência Artificial e Computacional (ENIAC 2026)",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.5753/eniac.2026.30169",
+        "published": "2026-10-19",
+        "summary": "Crossref publication record, dated 2026-10-19. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1002/aur.70381",
+        "originalTitle": "Establishing Diagnosis Models for Autism Spectrum Disorder With Auditory Brainstem Response Using Machine Learning Methods",
+        "catchyTitle": "Establishing Diagnosis Models for Autism Spectrum Disorder With Auditory Brainstem Response Using Machine Learning Methods",
+        "authors": [
+          "Chunmei Ren",
+          "Qingjie Zhang",
+          "Xianrong Liang",
+          "Guojun Yun",
+          "Kanglong Peng"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1002/aur.70381",
+        "venue": "Autism Research",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1002/aur.70381",
+        "published": "2026-10-16",
+        "summary": "Crossref publication record, dated 2026-10-16. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1007/s10803-026-07580-1",
+        "originalTitle": "Cyber Dependent Crime May Be Predicted by Autism Diagnosis but Not Autistic Traits",
+        "catchyTitle": "Cyber Dependent Crime May Be Predicted by Autism Diagnosis but Not Autistic Traits",
+        "authors": [
+          "Alliyza Lim",
+          "Neil Brewer"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1007/s10803-026-07580-1",
+        "venue": "Journal of Autism and Developmental Disorders",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1007/s10803-026-07580-1",
+        "published": "2026-10-16",
+        "summary": "Crossref publication record, dated 2026-10-16. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      }
+    ],
+    "blockchain": [
+      {
+        "id": "arxiv:2612.16180",
+        "originalTitle": "Digital Transformation of Blockchain Technology Through Design Science Research in Information Systems",
+        "catchyTitle": "Digital Transformation of Blockchain Technology Through Design Science Research in Information Systems",
+        "authors": [
+          "Rafsun Sheikh",
+          "Shah J Miah"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.16180v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.16180v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-10",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-10. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.48175/ijarsct-41716",
+        "originalTitle": "Distributed Supply Chain Traceability System with A Blockchain-Style Ledger",
+        "catchyTitle": "Distributed Supply Chain Traceability System with A Blockchain-Style Ledger",
+        "authors": [
+          "Snehal Phapale, Kalpesh Nivilkar, Prof. Gitanjali Kadlag"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.48175/ijarsct-41716",
+        "venue": "International Journal of Advanced Research in Science Communication and Technology",
+        "pdfUrl": null,
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.48175/ijarsct-41716",
+        "published": "2026-12-10",
+        "summary": "Crossref publication record, dated 2026-12-10. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.15892",
+        "originalTitle": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
+        "catchyTitle": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
+        "authors": [
+          "Rischan Mafrur",
+          "Muhammad Syafrudin",
+          "Ganjar Alfian"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.15892v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.15892v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-09",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.13109",
+        "originalTitle": "Towards Post-Quantum Blockchain Migration: Benchmarking ML-DSA, FN-DSA, and SLH-DSA in Polkadot Substrate",
+        "catchyTitle": "Towards Post-Quantum Blockchain Migration: Benchmarking ML-DSA, FN-DSA, and SLH-DSA in Polkadot Substrate",
+        "authors": [
+          "Raman Singh",
+          "Hitesh Tewari"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.13109v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.13109v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-08",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-08. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.06675",
+        "originalTitle": "Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems",
+        "catchyTitle": "Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems",
+        "authors": [
+          "Tran Viet Khoa",
+          "Do Hai Son",
+          "Mohammad Abu Alsheikh",
+          "Yibeltal F Alem",
+          "Dinh Thai Hoang"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.06675v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.06675v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-04",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-04. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.06898",
+        "originalTitle": "A Blockchain-Enabled Integrity Verification: A Framework for LHashMov Spatiotemporal Indexing",
+        "catchyTitle": "A Blockchain-Enabled Integrity Verification: A Framework for LHashMov Spatiotemporal Indexing",
+        "authors": [
+          "Natalia Chaudhry",
+          "Muhammad Murtaza Yousaf"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.06898v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.06898v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-04",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-04. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.07467",
+        "originalTitle": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
+        "catchyTitle": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
+        "authors": [
+          "Leo Brunswic",
+          "Jinhua Wang",
+          "Prajakt Tagalpallewar",
+          "Biswa Sengupta"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.07467v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.07467v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-04",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-04. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.05445",
+        "originalTitle": "CrossDID: Privacy-preserving and Accountable Cross-chain Decentralized Identity Management with Proactive Committees",
+        "catchyTitle": "CrossDID: Privacy-preserving and Accountable Cross-chain Decentralized Identity Management with Proactive Committees",
+        "authors": [
+          "Jie Yin",
+          "Fuyi Wang",
+          "Yang Xiao",
+          "Qingqi Pei",
+          "Lichuan Ma",
+          "Bowen Zhao",
+          "Jianfeng Ma",
+          "Jianying Zhou"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.05445v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.05445v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-03",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-03. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.05454",
+        "originalTitle": "DIDBridge: Dynamic and Verifiable Cross-Chain Identity Governance",
+        "catchyTitle": "DIDBridge: Dynamic and Verifiable Cross-Chain Identity Governance",
+        "authors": [
+          "Jie Yin",
+          "Fuyi Wang",
+          "Yang Xiao",
+          "Qingqi Pei",
+          "Jianying Zhou",
+          "Jianfeng Ma",
+          "Chengjin Yang"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.05454v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.05454v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-03",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-03. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.03030",
+        "originalTitle": "Decentralized in design, concentrated in operation: Why a blockchain-based data marketplace did not become a sustained market",
+        "catchyTitle": "Decentralized in design, concentrated in operation: Why a blockchain-based data marketplace did not become a sustained market",
+        "authors": [
+          "Teruaki Hayashi",
+          "Takumi Shimizu",
+          "Hiroyasu Matsushima"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.03030v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.03030v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-02",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-02. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.04147",
+        "originalTitle": "Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services",
+        "catchyTitle": "Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services",
+        "authors": [
+          "Gianluca Di Paola",
+          "Alessandro Vitobello",
+          "Elisabetta Di Nitto",
+          "Giovanni Quattrocchi"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.04147v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.04147v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1007/978-981-92-8606-5_24",
+        "published": "2026-12-02",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-02. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.02245",
+        "originalTitle": "Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
+        "catchyTitle": "Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
+        "authors": [
+          "Luciano Juvinski"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.02245v2",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.02245v2",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-01",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-01. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.38874",
+        "originalTitle": "Confidential Model Sharing Protocol for Distributed Transfer Learning and Blockchain-Governed Access",
+        "catchyTitle": "Confidential Model Sharing Protocol for Distributed Transfer Learning and Blockchain-Governed Access",
+        "authors": [
+          "Zeeshan Ali",
+          "Walter Tiberti",
+          "Andrea Marotta",
+          "Dajana Cassioli"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.38874v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.38874v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-28",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-28. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.38890",
+        "originalTitle": "Structure-Aware Merkle Trees for Tamper-Localizable Dataset and Model Integrity on Blockchain and Distributed Storage",
+        "catchyTitle": "Structure-Aware Merkle Trees for Tamper-Localizable Dataset and Model Integrity on Blockchain and Distributed Storage",
+        "authors": [
+          "Zeeshan Ali",
+          "Dajana Cassioli"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.38890v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.38890v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-28",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-28. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.37105",
+        "originalTitle": "LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale",
+        "catchyTitle": "LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale",
+        "authors": [
+          "Yucheng Huang",
+          "Jinbo Wen",
+          "Jiawen Kang",
+          "Tenghui Huang",
+          "Ming Li",
+          "Chengjun Cai",
+          "Hongfa Ding",
+          "Shuyuan Lin"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.37105v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.37105v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-27",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-27. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.37435",
+        "originalTitle": "The Impact of Blockchain Governance on Network Scaling",
+        "catchyTitle": "The Impact of Blockchain Governance on Network Scaling",
+        "authors": [
+          "Alex Lynham",
+          "Tomaso Aste",
+          "Geoffrey Goodell"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.37435v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.37435v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-27",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-27. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.30521/jes.2042749",
+        "originalTitle": "A permissioned blockchain-based transactive architecture for smart contract-driven P2P energy trading in prosumer communities",
+        "catchyTitle": "A permissioned blockchain-based transactive architecture for smart contract-driven P2P energy trading in prosumer communities",
+        "authors": [
+          "Tuncay Sevindik"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.30521/jes.2042749",
+        "venue": "Journal of Energy Systems",
+        "pdfUrl": null,
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.30521/jes.2042749",
+        "published": "2026-11-27",
+        "summary": "Crossref publication record, dated 2026-11-27. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.35553",
+        "originalTitle": "Incentive-Driven Access Control Framework with Smart Contracts for Secure P2P Networks",
+        "catchyTitle": "Incentive-Driven Access Control Framework with Smart Contracts for Secure P2P Networks",
+        "authors": [
+          "Saurav Ghosh",
+          "Batuhan Tanrikulu",
+          "Reshmi Mitra",
+          "Indranil Roy",
+          "Bidyut Gupta"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.35553v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.35553v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1016/j.bcra.2025.100426",
+        "published": "2026-11-26",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.34229",
+        "originalTitle": "Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth",
+        "catchyTitle": "Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth",
+        "authors": [
+          "Anthony Mikhaiel",
+          "Essam Ghadafi"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.34229v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.34229v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-25",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-25. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.34662",
+        "originalTitle": "Multi-Party Authorization of Maintenance Prescriptions on a Permissioned Blockchain",
+        "catchyTitle": "Multi-Party Authorization of Maintenance Prescriptions on a Permissioned Blockchain",
+        "authors": [
+          "Siyuan Chen",
+          "Ebru Turanoglu Bekar",
+          "Anders Skoogh"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.34662v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.34662v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-25",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-25. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.31929",
+        "originalTitle": "Shuttle: Dependency-Attributed Workflow Evolution for Smart Contract Auditing",
+        "catchyTitle": "Shuttle: Dependency-Attributed Workflow Evolution for Smart Contract Auditing",
+        "authors": [
+          "Yue Xue",
+          "Yi Rong",
+          "Ziqiao Kong",
+          "Ronghui Gu",
+          "Dan She",
+          "Yuannan Yang",
+          "Zhiju Yang",
+          "Yuqiang Sun"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.31929v2",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.31929v2",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-24",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-24. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.32389",
+        "originalTitle": "AgentBank: Banking on Blockchain Agentic Payments",
+        "catchyTitle": "AgentBank: Banking on Blockchain Agentic Payments",
+        "authors": [
+          "Yuexin Xiang",
+          "Martin Perešíni",
+          "Yuchen Lei",
+          "Yuquan Li",
+          "Yuanzhe Zhang",
+          "Andreas Deppeler",
+          "Tsz Hon Yuen",
+          "Shiping Chen",
+          "Qin Wang",
+          "Burkhard Stiller"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.32389v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.32389v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-24",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-24. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.33019",
+        "originalTitle": "Blockchain-IoT Convergence for Spatiotemporal Data Systems: Challenges, Solutions, and Research Gaps",
+        "catchyTitle": "Blockchain-IoT Convergence for Spatiotemporal Data Systems: Challenges, Solutions, and Research Gaps",
+        "authors": [
+          "Natalia Chaudhry",
+          "Muhammad Murtaza Yousaf"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.33019v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.33019v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-24",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-24. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.33413",
+        "originalTitle": "How Many Keys Must a Quantum Computer Break to Take Over a Blockchain? A Quantum Nakamoto Coefficient for Fifteen Proof-of-Stake Networks",
+        "catchyTitle": "How Many Keys Must a Quantum Computer Break to Take Over a Blockchain? A Quantum Nakamoto Coefficient for Fifteen Proof-of-Stake Networks",
+        "authors": [
+          "Seyyed Mohammad Hassan Halataei"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.33413v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.33413v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-24",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-24. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      }
+    ],
+    "quantum-communication": [
+      {
+        "id": "doi:10.1088/1402-4896/aebf04",
+        "originalTitle": "Quantum teleportation in a noisy Bell pair quantum channel",
+        "catchyTitle": "Quantum teleportation in a noisy Bell pair quantum channel",
+        "authors": [
+          "Chamss Eddoha Touhami Kadiri",
+          "Hamid Ez-Zahraouy"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1088/1402-4896/aebf04",
+        "venue": "Physica Scripta",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1088/1402-4896/aebf04",
+        "published": "2026-12-11",
+        "summary": "Crossref publication record, dated 2026-12-11. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1142/s0219749926500309",
+        "originalTitle": "A Bell-State Extension of Loop-Back Quantum Key Distribution with Noncommuting Channel Encoding",
+        "catchyTitle": "A Bell-State Extension of Loop-Back Quantum Key Distribution with Noncommuting Channel Encoding",
+        "authors": [
+          "Luis Adrin Lizama-Perez"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1142/s0219749926500309",
+        "venue": "International Journal of Quantum Information",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1142/s0219749926500309",
+        "published": "2026-12-11",
+        "summary": "Crossref publication record, dated 2026-12-11. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.16409",
+        "originalTitle": "System-Size-Independent Entanglement Benchmarking in Untrusted Quantum Networks",
+        "catchyTitle": "System-Size-Independent Entanglement Benchmarking in Untrusted Quantum Networks",
+        "authors": [
+          "Che-Ming Li",
+          "Chien-Ying Huang",
+          "Shih-Hsuan Chen",
+          "Zhi-En Lu",
+          "Cheng-Hsin Yu",
+          "Teh-Lu Liao",
+          "Hsin-Pin Lo",
+          "Hiroki Takesue",
+          "Chih-Sung Chuu",
+          "Yueh-Nan Chen"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.16409v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.16409v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-10",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-10. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.16702",
+        "originalTitle": "Decoupling physical and key dimensions in quantum key distribution",
+        "catchyTitle": "Decoupling physical and key dimensions in quantum key distribution",
+        "authors": [
+          "Anubhav Chaturvedi",
+          "Gustavo H. dos Santos",
+          "Carlos Jara",
+          "Gustavo Lima",
+          "Marcin Pawłowski"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.16702v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.16702v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-10",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-10. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.16951",
+        "originalTitle": "Single-copy deterministic entanglement concentration and routing in star quantum networks",
+        "catchyTitle": "Single-copy deterministic entanglement concentration and routing in star quantum networks",
+        "authors": [
+          "D. A. Kronberg"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.16951v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.16951v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-10",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-10. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.17145",
+        "originalTitle": "Security evaluation framework for integrated photonic components in quantum key distribution",
+        "catchyTitle": "Security evaluation framework for integrated photonic components in quantum key distribution",
+        "authors": [
+          "Chenyu Xu",
+          "Zhenbin Zhang",
+          "Ziji Wang",
+          "Xinze Li",
+          "Zijian Li",
+          "Yongqiang Du",
+          "Kejin Wei"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.17145v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.17145v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-10",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-10. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.14286",
+        "originalTitle": "Machine-learning-enabled predictive polarization channel stabilization in fiber-optic quantum networks",
+        "catchyTitle": "Machine-learning-enabled predictive polarization channel stabilization in fiber-optic quantum networks",
+        "authors": [
+          "Edward W. Steele",
+          "Jacob E. Humberd",
+          "Priya Drashni",
+          "Mohmad Junaid Ul Haq",
+          "Ike Deitch",
+          "Donald R. Reising",
+          "Tian Li"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.14286v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.14286v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-09",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.14841",
+        "originalTitle": "Integrated quantum key distribution:devices to networks",
+        "catchyTitle": "Integrated quantum key distribution:devices to networks",
+        "authors": [
+          "Yanni Ou",
+          "Xin Hua",
+          "Shang Gao",
+          "Xu Yan",
+          "Qianhui Guo",
+          "Xun Zhu",
+          "Yanxin Han",
+          "Zhikai Lu",
+          "Kai Jin",
+          "Xi Xiao",
+          "Kun Xu"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.14841v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.14841v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-09",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.15380",
+        "originalTitle": "Tight error tolerance thresholds for quantum key distribution",
+        "catchyTitle": "Tight error tolerance thresholds for quantum key distribution",
+        "authors": [
+          "Zhenghang Shi",
+          "Xiao Ling",
+          "Quan Gu",
+          "Zhenyu Du",
+          "Xiongfeng Ma"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.15380v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.15380v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-09",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.12420",
+        "originalTitle": "Conditional disclosure of secrets with polynomial randomness and quantum communication",
+        "catchyTitle": "Conditional disclosure of secrets with polynomial randomness and quantum communication",
+        "authors": [
+          "Alex May"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.12420v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.12420v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-08",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-08. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.12728",
+        "originalTitle": "Design and Analysis of Quantum Key Distribution Protocols",
+        "catchyTitle": "Design and Analysis of Quantum Key Distribution Protocols",
+        "authors": [
+          "Rashi Jain"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.12728v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.12728v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-08",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-08. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.12793",
+        "originalTitle": "Deployment of O-band Polarization-Entanglement Quantum Key Distribution with Co-Propagating Classical Channel",
+        "catchyTitle": "Deployment of O-band Polarization-Entanglement Quantum Key Distribution with Co-Propagating Classical Channel",
+        "authors": [
+          "JustinYu Xiang Peh",
+          "SyedAbdullah Aljunid",
+          "Hou Shun Poh",
+          "Darren Ming Zhi Koh",
+          "W. Cyrus Proctor",
+          "Lijiong Shen",
+          "Christian Kurtsiefer"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.12793v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.12793v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-08",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-08. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.13352",
+        "originalTitle": "Optimal characterization of graph-diagonal states for quantum networks",
+        "catchyTitle": "Optimal characterization of graph-diagonal states for quantum networks",
+        "authors": [
+          "Matheus Moreno",
+          "David Elkouss",
+          "Akihito Soeda"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.13352v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.13352v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-08",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-08. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.13883",
+        "originalTitle": "To Probe or To Serve: Online Monitoring-Service Control in Quantum Networks",
+        "catchyTitle": "To Probe or To Serve: Online Monitoring-Service Control in Quantum Networks",
+        "authors": [
+          "Jiachen Shen",
+          "Hui Zhong"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.13883v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.13883v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-08",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-08. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1364/opticaq.616175",
+        "originalTitle": "Proof-of-principle long-distance Sagnac twin-field quantum key distribution network",
+        "catchyTitle": "Proof-of-principle long-distance Sagnac twin-field quantum key distribution network",
+        "authors": [
+          "Reem Mandil",
+          "Yen-An Shih",
+          "Abhay Verma",
+          "Li Qian",
+          "Hoi-Kwong Lo"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1364/opticaq.616175",
+        "venue": "Optica Quantum",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1364/opticaq.616175",
+        "published": "2026-12-08",
+        "summary": "Crossref publication record, dated 2026-12-08. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.12137",
+        "originalTitle": "High-Capacity Multi-Copy Quantum Key Distribution via Hypercontractive Complexity Games",
+        "catchyTitle": "High-Capacity Multi-Copy Quantum Key Distribution via Hypercontractive Complexity Games",
+        "authors": [
+          "Nilesh Vyas"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.12137v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.12137v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-07",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-07. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1002/qute.70541",
+        "originalTitle": "A Fidelity Criterion for Network Nonlocality in Multihop Quantum Teleportation",
+        "catchyTitle": "A Fidelity Criterion for Network Nonlocality in Multihop Quantum Teleportation",
+        "authors": [
+          "Mengxuan Bai",
+          "Fenzhuo Guo",
+          "Yanning Jia",
+          "Haifeng Dong",
+          "Sujuan Qin"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1002/qute.70541",
+        "venue": "Advanced Quantum Technologies",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1002/qute.70541",
+        "published": "2026-12-07",
+        "summary": "Crossref publication record, dated 2026-12-07. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.09679",
+        "originalTitle": "Twin-Field Quantum Key Distribution using Gaussian-Modulated Coherent States",
+        "catchyTitle": "Twin-Field Quantum Key Distribution using Gaussian-Modulated Coherent States",
+        "authors": [
+          "Mingze Wu",
+          "Jiale Mi",
+          "Junhui Li",
+          "Song Yu",
+          "Bingjie Xu",
+          "Yichen Zhang"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.09679v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.09679v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-06",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-06. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.09687",
+        "originalTitle": "Modeling continuous variable quantum key distribution over space-division multiplexed multicore fibers",
+        "catchyTitle": "Modeling continuous variable quantum key distribution over space-division multiplexed multicore fibers",
+        "authors": [
+          "Ivana Gasulla",
+          "Francisco Javier Fraile-Pelaez",
+          "José Capmany"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.09687v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.09687v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-06",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-06. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.09938",
+        "originalTitle": "QNSat: A Discrete-Event Simulator for Satellite Quantum Networks with Orbital Dynamics and a Full Classical Network Stack",
+        "catchyTitle": "QNSat: A Discrete-Event Simulator for Satellite Quantum Networks with Orbital Dynamics and a Full Classical Network Stack",
+        "authors": [
+          "Joan A. Ruiz-de-Azua",
+          "Gerard García",
+          "Antoine Quetineau",
+          "Roger Méndez",
+          "Paula Martínez",
+          "Umberto Paganelli",
+          "Anna C. Gravenhorst",
+          "David F. Marín",
+          "Pol Gálvez"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.09938v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.09938v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-06",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-06. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.11843",
+        "originalTitle": "Hidden side-channels in Decoy-State Quantum Key Distribution",
+        "catchyTitle": "Hidden side-channels in Decoy-State Quantum Key Distribution",
+        "authors": [
+          "Yu Hao Lin",
+          "Wen-Bin Luo",
+          "Hoi-Kwong Lo"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.11843v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.11843v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-06",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-06. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.08866",
+        "originalTitle": "Adaptive mitigation of non-Kolmogorov atmospheric turbulence in free-space biphoton quantum communication",
+        "catchyTitle": "Adaptive mitigation of non-Kolmogorov atmospheric turbulence in free-space biphoton quantum communication",
+        "authors": [
+          "Vikas Kumar Prajapati",
+          "Aviral Kumar Pandey",
+          "Ravi Kama Pandey",
+          "Manoj Kumar Mishra",
+          "Devendra Kumar Mishra"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.08866v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.08866v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-05",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-05. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.07228",
+        "originalTitle": "Differential-phase-shift QKD with correlated sources characterized by vacuum-state emission probabilities",
+        "catchyTitle": "Differential-phase-shift QKD with correlated sources characterized by vacuum-state emission probabilities",
+        "authors": [
+          "Akihiro Mizutani",
+          "Guillermo Currás-Lorenzo",
+          "Álvaro Navarrete",
+          "Margarida Pereira"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.07228v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.07228v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-04",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-04. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1007/s11128-026-05423-7",
+        "originalTitle": "Quantum homomorphic encryption with (k,n) threshold secret sharing via quantum teleportation",
+        "catchyTitle": "Quantum homomorphic encryption with (k,n) threshold secret sharing via quantum teleportation",
+        "authors": [
+          "Chunliu Cai",
+          "Cheng Zhang",
+          "Feng Liu",
+          "Huige Li",
+          "Sibo Huang",
+          "Jing Li"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1007/s11128-026-05423-7",
+        "venue": "Quantum Information Processing",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1007/s11128-026-05423-7",
+        "published": "2026-12-04",
+        "summary": "Crossref publication record, dated 2026-12-04. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      }
+    ],
+    "surveillance-anomaly-detection": [
+      {
+        "id": "arxiv:2612.09472",
+        "originalTitle": "Seeing Together, Reasoning Apart: Decoupled Key-Value Construction for Training-Free Video Anomaly Detection",
+        "catchyTitle": "Seeing Together, Reasoning Apart: Decoupled Key-Value Construction for Training-Free Video Anomaly Detection",
+        "authors": [
+          "Inpyo Song",
+          "Jangwon Lee"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.09472v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.09472v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-06",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-06. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.09485",
+        "originalTitle": "Marginalizing Temporal Answers for Training-Free Video Anomaly Detection",
+        "catchyTitle": "Marginalizing Temporal Answers for Training-Free Video Anomaly Detection",
+        "authors": [
+          "Inpyo Song",
+          "Jangwon Lee"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.09485v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.09485v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-06",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-06. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.05272",
+        "originalTitle": "The Good, the Bad, and the Spurious: Interpreting and Editing Sparse Features in Vision-Language Models for Video Anomaly Detection",
+        "catchyTitle": "The Good, the Bad, and the Spurious: Interpreting and Editing Sparse Features in Vision-Language Models for Video Anomaly Detection",
+        "authors": [
+          "Juheon Park",
+          "Hankyul Jo",
+          "Haedong Jeong",
+          "Jaehyup Lee"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.05272v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.05272v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-03",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-03. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1002/cpe.71074",
+        "originalTitle": "A Dual‐Branch Video Anomaly Detection Model Based on Multi‐Scale Feature Fusion and Foreground Attention",
+        "catchyTitle": "A Dual‐Branch Video Anomaly Detection Model Based on Multi‐Scale Feature Fusion and Foreground Attention",
+        "authors": [
+          "Xinlu Zong",
+          "Quan Wen",
+          "Hui Xu",
+          "Zhenke Wang"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1002/cpe.71074",
+        "venue": "Concurrency and Computation: Practice and Experience",
+        "pdfUrl": null,
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1002/cpe.71074",
+        "published": "2026-11-30",
+        "summary": "Crossref publication record, dated 2026-11-30. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.38993",
+        "originalTitle": "CoWeave: Identity-Specific Context Reasoning for Persistent Multi-Camera Tracking",
+        "catchyTitle": "CoWeave: Identity-Specific Context Reasoning for Persistent Multi-Camera Tracking",
+        "authors": [
+          "Haoyang Wu",
+          "Taoran Fu",
+          "Shoudong Han",
+          "Chaoyue Li",
+          "Ziqian Wang",
+          "Jiachen Luo",
+          "Zhenhao Zhang",
+          "Sijia Chen",
+          "Heng Li",
+          "Hao Geng",
+          "Liuzhou Zhang",
+          "Zhenyang Xie"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.38993v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.38993v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-28",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-28. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.35716",
+        "originalTitle": "HICA: Hierarchical Temporal Clustering with Scene-Dynamic Compatibility for Consistent Video Anomaly Detection",
+        "catchyTitle": "HICA: Hierarchical Temporal Clustering with Scene-Dynamic Compatibility for Consistent Video Anomaly Detection",
+        "authors": [
+          "Jiye Won",
+          "Jinhyeong Park",
+          "Soon Ki Jung"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.35716v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.35716v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-26",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.33808",
+        "originalTitle": "EvoVAU: Tool Evolution for Video Anomaly Understanding",
+        "catchyTitle": "EvoVAU: Tool Evolution for Video Anomaly Understanding",
+        "authors": [
+          "Benfeng Wang",
+          "Chao Huang",
+          "Yudong Cheng",
+          "Chengliang Liu",
+          "Wei Wang",
+          "Wenqi Ren"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.33808v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.33808v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-25",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-25. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.32138",
+        "originalTitle": "VIDE : Training-Free Video Anomaly Detection via Visual Intrinsic Distribution Estimation",
+        "catchyTitle": "VIDE : Training-Free Video Anomaly Detection via Visual Intrinsic Distribution Estimation",
+        "authors": [
+          "Kevin D. Nguetche",
+          "Atif Belal",
+          "Lilian Hollard",
+          "Eric Granger",
+          "Marco Pedersoli"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.32138v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.32138v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-24",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-24. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2611.32500",
+        "originalTitle": "CalibTrack: Exploring Learned Heteroscedastic Covariance for Robust Multi-Camera Pedestrian Tracking",
+        "catchyTitle": "CalibTrack: Exploring Learned Heteroscedastic Covariance for Robust Multi-Camera Pedestrian Tracking",
+        "authors": [
+          "Jack Roberts",
+          "Aditya Iyer",
+          "Nora Ayanian"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2611.32500v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2611.32500v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-11-24",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-11-24. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1088/1361-6501/aebd0f",
+        "originalTitle": "MFDAD: multi-view fusion-guided diffusion for anomaly detection",
+        "catchyTitle": "MFDAD: multi-view fusion-guided diffusion for anomaly detection",
+        "authors": [
+          "Hongyang Zhao",
+          "Ziwei Hu",
+          "Zian Liu",
+          "Tao Jiang",
+          "Jing Jin"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1088/1361-6501/aebd0f",
+        "venue": "Measurement Science and Technology",
+        "pdfUrl": null,
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1088/1361-6501/aebd0f",
+        "published": "2026-11-23",
+        "summary": "Crossref publication record, dated 2026-11-23. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1145/3767308.3835123",
+        "originalTitle": "See More, Detect Less? Taming Information Leakage in Multi-View Anomaly Detection",
+        "catchyTitle": "See More, Detect Less? Taming Information Leakage in Multi-View Anomaly Detection",
+        "authors": [
+          "Shang-Fu Chen",
+          "Kuan-Chuan Peng",
+          "Jhih-Ciang Wu",
+          "Wen-Huang Cheng",
+          "Kai-Lung Hua"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3767308.3835123",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "pdfUrl": null,
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1145/3767308.3835123",
+        "published": "2026-11-09",
+        "summary": "Crossref publication record, dated 2026-11-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1145/3767308.3836078",
+        "originalTitle": "Multi-View Anomaly Detection via Global Prototype Aggregation and Alignment",
+        "catchyTitle": "Multi-View Anomaly Detection via Global Prototype Aggregation and Alignment",
+        "authors": [
+          "Tongtong Liu",
+          "Hongxia Gao",
+          "Jinpeng Li"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3767308.3836078",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "pdfUrl": null,
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1145/3767308.3836078",
+        "published": "2026-11-09",
+        "summary": "Crossref publication record, dated 2026-11-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1145/3767308.3836181",
+        "originalTitle": "DEAL: Deep Evidential Audio-Visual Learning for Weakly Supervised Video Anomaly Detection",
+        "catchyTitle": "DEAL: Deep Evidential Audio-Visual Learning for Weakly Supervised Video Anomaly Detection",
+        "authors": [
+          "Hao Zhou",
+          "Fan Zhou",
+          "Linxuan Han",
+          "Junheng Zhong",
+          "Ge Lin"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3767308.3836181",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "pdfUrl": null,
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1145/3767308.3836181",
+        "published": "2026-11-09",
+        "summary": "Crossref publication record, dated 2026-11-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1145/3767308.3836202",
+        "originalTitle": "VTO: Visual Tool Orchestration for Video Anomaly Detection",
+        "catchyTitle": "VTO: Visual Tool Orchestration for Video Anomaly Detection",
+        "authors": [
+          "Rui Wang",
+          "Yeteng Wu",
+          "Xianlin Zhang",
+          "Mengshi Qi"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3767308.3836202",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "pdfUrl": null,
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1145/3767308.3836202",
+        "published": "2026-11-09",
+        "summary": "Crossref publication record, dated 2026-11-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1145/3767308.3836311",
+        "originalTitle": "Perturb, Aggregate then Reconstruct: Consensus Aggregation and Fourier-Attended Multi-Decoders for Reconstruction-based Multi-View Anomaly Detection",
+        "catchyTitle": "Perturb, Aggregate then Reconstruct: Consensus Aggregation and Fourier-Attended Multi-Decoders for Reconstruction-based Multi-View Anomaly Detection",
+        "authors": [
+          "Yongho Son",
+          "Junyeong Yun",
+          "Je Hyeong Hong"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3767308.3836311",
+        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "pdfUrl": null,
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1145/3767308.3836311",
+        "published": "2026-11-09",
+        "summary": "Crossref publication record, dated 2026-11-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1007/s10489-026-07549-8",
+        "originalTitle": "Spatiotemporal reverse distillation with memory-augmented pseudo-anomaly learning for unsupervised video anomaly detection",
+        "catchyTitle": "Spatiotemporal reverse distillation with memory-augmented pseudo-anomaly learning for unsupervised video anomaly detection",
+        "authors": [
+          "Guolong Li",
+          "Shifeng Li",
+          "Jinyu Wei",
+          "Shuai Guo"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1007/s10489-026-07549-8",
+        "venue": "Applied Intelligence",
+        "pdfUrl": null,
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1007/s10489-026-07549-8",
+        "published": "2026-10-22",
+        "summary": "Crossref publication record, dated 2026-10-22. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      }
+    ],
+    "discovery": [
+      {
+        "id": "doi:10.2196/99795",
+        "originalTitle": "Dataset-Specific Linguistic Correlates of COVID-19 Misinformation on Twitter: Leakage-Controlled Machine Learning Analysis of Fake News, Nonfake News, and Official Public Health Communication",
+        "catchyTitle": "Dataset-Specific Linguistic Correlates of COVID-19 Misinformation on Twitter: Leakage-Controlled Machine Learning Analysis of Fake News, Nonfake News, and Official Public Health Communication",
+        "authors": [
+          "Brian Chun",
+          "Peter Yee-Lap To"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.2196/99795",
+        "venue": "JMIR Infodemiology",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.2196/99795",
+        "published": "2026-12-10",
+        "summary": "Crossref publication record, dated 2026-12-10. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.55041/ijcope.ngtdac.028",
+        "originalTitle": "AI-Based Fake News Detection: An Intelligent Framework for Identifying Misinformation in Digital Media",
+        "catchyTitle": "AI-Based Fake News Detection: An Intelligent Framework for Identifying Misinformation in Digital Media",
+        "authors": [
+          "Prof. Suvarna Sachin Pardeshi"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.55041/ijcope.ngtdac.028",
+        "venue": "International Journal of Creative and Open Research in Engineering and Management",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.55041/ijcope.ngtdac.028",
+        "published": "2026-12-10",
+        "summary": "Crossref publication record, dated 2026-12-10. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.48175/ijarsct-41576",
+        "originalTitle": "Fake News Detection Using Natural Language Processing and Deep Learning: A Comparative Study on the Welfake Dataset",
+        "catchyTitle": "Fake News Detection Using Natural Language Processing and Deep Learning: A Comparative Study on the Welfake Dataset",
+        "authors": [
+          "Sayali Sunil Kanase and Ms. Snigdha Shukla"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.48175/ijarsct-41576",
+        "venue": "International Journal of Advanced Research in Science Communication and Technology",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.48175/ijarsct-41576",
+        "published": "2026-12-08",
+        "summary": "Crossref publication record, dated 2026-12-08. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.52098/acj.20266497",
+        "originalTitle": "An Enhanced NLP Framework for Fake News Detection: Evaluating Text Preprocessing, TF-IDF, and Topic Modeling",
+        "catchyTitle": "An Enhanced NLP Framework for Fake News Detection: Evaluating Text Preprocessing, TF-IDF, and Topic Modeling",
+        "authors": [
+          "Jabar Yousif",
+          "Maryam M. AL-Shibli",
+          "Mohammed J. Almutoory"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.52098/acj.20266497",
+        "venue": "Applied Computing Journal",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.52098/acj.20266497",
+        "published": "2026-12-02",
+        "summary": "Crossref publication record, dated 2026-12-02. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.3389/fenvs.2026.1948555",
+        "originalTitle": "Spatiotemporal variability of canopy-layer urban heat-island events in a subtropical city: a multi-station and GIS-integrated assessment",
+        "catchyTitle": "Spatiotemporal variability of canopy-layer urban heat-island events in a subtropical city: a multi-station and GIS-integrated assessment",
+        "authors": [
+          "Ashish Mishra",
+          "Dhyan S. Arya"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.3389/fenvs.2026.1948555",
+        "venue": "Frontiers in Environmental Science",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.3389/fenvs.2026.1948555",
+        "published": "2026-12-01",
+        "summary": "Crossref publication record, dated 2026-12-01. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.67560/ijama.vol.3.issue.11.005",
+        "originalTitle": "AI-Powered Fake News Detection Using Natural Language Processing",
+        "catchyTitle": "AI-Powered Fake News Detection Using Natural Language Processing",
+        "authors": [
+          "Nakul Saraf",
+          "Girdhari Lal"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.67560/ijama.vol.3.issue.11.005",
+        "venue": "International Journal of Advanced Multidisciplinary Application",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.67560/ijama.vol.3.issue.11.005",
+        "published": "2026-11-30",
+        "summary": "Crossref publication record, dated 2026-11-30. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.36948/ijfmr.2026.v08i06.92634",
+        "originalTitle": "The Rise of Misinformation and Fake News in Digital Media: Challenges, Implications and Strategies for Information Integrity",
+        "catchyTitle": "The Rise of Misinformation and Fake News in Digital Media: Challenges, Implications and Strategies for Information Integrity",
+        "authors": [
+          "Maitri Limbachiya"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.92634",
+        "venue": "International Journal For Multidisciplinary Research",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.36948/ijfmr.2026.v08i06.92634",
+        "published": "2026-11-23",
+        "summary": "Crossref publication record, dated 2026-11-23. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.48175/ijarsct-40982",
+        "originalTitle": "Fake News Detection using Machine Learning and Natural Language Processing",
+        "catchyTitle": "Fake News Detection using Machine Learning and Natural Language Processing",
+        "authors": [
+          "Dhanashri Satish Deshmukh and Ms Rucha Mohite"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.48175/ijarsct-40982",
+        "venue": "International Journal of Advanced Research in Science Communication and Technology",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.48175/ijarsct-40982",
+        "published": "2026-11-22",
+        "summary": "Crossref publication record, dated 2026-11-22. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1007/s44163-026-02667-1",
+        "originalTitle": "A PRISMA based systematic review of deep learning for multimodal fake news detection using text and images",
+        "catchyTitle": "A PRISMA based systematic review of deep learning for multimodal fake news detection using text and images",
+        "authors": [
+          "Jamshidbek Yusupov",
+          "Hyunchul Ahn"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1007/s44163-026-02667-1",
+        "venue": "Discover Artificial Intelligence",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1007/s44163-026-02667-1",
+        "published": "2026-11-05",
+        "summary": "Crossref publication record, dated 2026-11-05. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.3390/info17111111",
+        "originalTitle": "Domain-Adaptive Multimodal Fake News Detection via Progressive Reasoning with Large Language Models",
+        "catchyTitle": "Domain-Adaptive Multimodal Fake News Detection via Progressive Reasoning with Large Language Models",
+        "authors": [
+          "Lifeng Shang",
+          "Hai Huan",
+          "Shilong Shen",
+          "Cheng Ding",
+          "Weimin Zheng"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.3390/info17111111",
+        "venue": "Information",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.3390/info17111111",
+        "published": "2026-11-05",
+        "summary": "Crossref publication record, dated 2026-11-05. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.64388/ire1724567",
+        "originalTitle": "A Literature Review On Multilingual Fake News and Scam Detection for Regional Languages Using Natural Language Processing",
+        "catchyTitle": "A Literature Review On Multilingual Fake News and Scam Detection for Regional Languages Using Natural Language Processing",
+        "authors": [
+          "Neeraja Sujaysinh Sankpal",
+          "Janhavi Santosh Redekar",
+          "Snehal Kishor Sankpal",
+          "Sanyukta Sudhir Patil",
+          "A. D. Patil"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.64388/ire1724567",
+        "venue": "Iconic Research and Engineering Journals",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.64388/ire1724567",
+        "published": "2026-11-03",
+        "summary": "Crossref publication record, dated 2026-11-03. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.3390/atmos17111068",
+        "originalTitle": "Evaluation of Different Urban Canopy Schemes in Simulating a Heatwave and Urban Heat Island over North China",
+        "catchyTitle": "Evaluation of Different Urban Canopy Schemes in Simulating a Heatwave and Urban Heat Island over North China",
+        "authors": [
+          "Yi Qu",
+          "Xiuyong Zhao",
+          "Jiawei Wan",
+          "Jingxin Xu",
+          "Wenxin Tian"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.3390/atmos17111068",
+        "venue": "Atmosphere",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.3390/atmos17111068",
+        "published": "2026-10-30",
+        "summary": "Crossref publication record, dated 2026-10-30. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.3390/architecture6040195",
+        "originalTitle": "A Pedestrian-Load-Bearing, Integrated Electrostatic Green Infrastructure System for Urban Heat Island Mitigation: Evaluation of the Mowing-Free EMG System",
+        "catchyTitle": "A Pedestrian-Load-Bearing, Integrated Electrostatic Green Infrastructure System for Urban Heat Island Mitigation: Evaluation of the Mowing-Free EMG System",
+        "authors": [
+          "Yoshinori Matsuda",
+          "Koji Kakutani",
+          "Hideyoshi Toyoda"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.3390/architecture6040195",
+        "venue": "Architecture",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.3390/architecture6040195",
+        "published": "2026-10-26",
+        "summary": "Crossref publication record, dated 2026-10-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.5120/ijca5b7dc24854a2",
+        "originalTitle": "A Unified Explainable Fake News Detection System Based on Transformer-Driven Natural Language Understanding",
+        "catchyTitle": "A Unified Explainable Fake News Detection System Based on Transformer-Driven Natural Language Understanding",
+        "authors": [
+          "Mostafa Farzana",
+          "Iftee Shekh Iftesham",
+          "Tanha Asfika Jaman",
+          "Akter Mst Lovely"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.5120/ijca5b7dc24854a2",
+        "venue": "International Journal of Computer Applications",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.5120/ijca5b7dc24854a2",
+        "published": "2026-10-23",
+        "summary": "Crossref publication record, dated 2026-10-23. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Crossref",
+      "latestFetchedAt": "2026-12-12T06:30:00.801Z",
+      "paperCount": 44
+    },
+    {
+      "name": "arXiv",
+      "latestFetchedAt": "2026-12-12T06:30:00.801Z",
+      "paperCount": 56
+    }
+  ]
+}

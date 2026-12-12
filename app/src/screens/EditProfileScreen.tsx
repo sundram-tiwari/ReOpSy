@@ -108,7 +108,7 @@ function EditProfileForm({ user, profile }: { user: User; profile: Profile | nul
       <TextField label="Affiliation (optional)" value={affiliation} onChangeText={setAffiliation} maxLength={LIMITS.affiliation} placeholder="University, lab or company" />
       <TextField label="About (optional)" value={bio} onChangeText={setBio} maxLength={LIMITS.bio} multiline placeholder="What you work on, in a line or two" />
       <SectionTitle>Research links</SectionTitle>
-      <T v="small" tone="muted" style={{ marginBottom: space.s }}>Only add links you want signed-in members to see. These pages may show your real name.</T>
+      <T v="small" tone="muted" style={{ marginBottom: space.s }}>Only add links you want signed-in members to see. An ORCID iD entered here is not authenticated and may reveal your name. Keep links in your private résumé if you use a community pseudonym.</T>
       <TextField label="ORCID iD (optional)" value={orcid} onChangeText={setOrcid} autoCapitalize="none" placeholder="0000-0002-1825-0097" error={orcidError} />
 
 

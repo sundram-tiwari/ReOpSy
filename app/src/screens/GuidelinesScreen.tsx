@@ -33,10 +33,10 @@ export function GuidelinesScreen() {
       </T>
       <SectionTitle>Grievance officer</SectionTitle>
       <T tone="muted">
-        For complaints under India's IT Rules, 2021, write to {config.grievanceEmail}. We acknowledge complaints within 24 hours and resolve them within 15 days.
+        {config.grievanceEmail ? `For complaints, contact ${config.grievanceEmail}.` : 'Use Report on the relevant item for moderation concerns.'}
       </T>
       <T v="small" tone="faint" style={{ marginTop: space.m }} selectable>
-        Copyright takedown requests: {config.takedownEmail}
+        {config.takedownEmail ? `Copyright takedown requests: ${config.takedownEmail}` : 'A dedicated copyright contact is not listed.'}
       </T>
     </Screen>
   );

@@ -1,13 +1,10 @@
-name: Nightly ingest
+name: Legacy database ingest (manual)
 
 on:
   pull_request:
     paths:
       - 'backend/**'
       - '.github/workflows/ingest.yml'
-  schedule:
-    # 02:15 UTC = 07:45 IST. Off-peak for both OpenAlex and arXiv.
-    - cron: '15 2 * * *'
   workflow_dispatch:
     inputs:
       topics:
@@ -63,58 +60,11 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
           OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
+          INGEST_TOPICS: ${{ github.event.inputs.topics || secrets.INGEST_TOPICS || 'all' }}
+          INGEST_LIMIT: ${{ github.event.inputs.limit || secrets.INGEST_LIMIT || '40' }}
+          INGEST_DRY: ${{ github.event.inputs.dry }}
         run: |
-          node ingest/ingest.js \
-            --topics "${{ github.event.inputs.topics || secrets.INGEST_TOPICS || 'all' }}" \
-            --limit "${{ github.event.inputs.limit || secrets.INGEST_LIMIT || '40' }}" \
-            --days 30 \
-            ${{ github.event.inputs.dry == 'true' && '--dry' || '' }}
-
-  # A silent failure is the failure mode that actually bites: the job stops
-  # working, the data goes stale, and nobody notices for a month. This opens an
-  # issue so the repo owner gets an email.
-  notify:
-    needs: ingest
-    if: failure() && github.event_name == 'schedule'
-    runs-on: ubuntu-latest
-    permissions:
-      issues: write
-    steps:
-      - uses: actions/github-script@v7
-        with:
-          script: |
-            const title = `Nightly ingest failed — ${new Date().toISOString().slice(0, 10)}`;
-            const existing = await github.rest.issues.listForRepo({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              state: 'open',
-              labels: 'ingest-failure',
-            });
-            if (existing.data.length > 0) {
-              await github.rest.issues.createComment({
-                owner: context.repo.owner,
-                repo: context.repo.repo,
-                issue_number: existing.data[0].number,
-                body: `Failed again: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`,
-              });
-              return;
-            }
-            await github.rest.issues.create({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              title,
-              labels: ['ingest-failure'],
-              body: [
-                'The scheduled ingest job failed.',
-                '',
-                `Run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`,
-                '',
-                'Usual causes, in order of likelihood:',
-                '- an expired or rotated `SUPABASE_SERVICE_KEY`',
-                '- OpenAlex or arXiv rate limiting (429) — usually resolves itself',
-                '- a schema change that broke the upsert',
-                '',
-                'The app keeps serving whatever is already in the database, and falls',
-                'back to its built-in demo set if that is empty, so this is not urgent.',
-              ].join('\n'),
-            });
+          set -euo pipefail
+          args=(--topics "$INGEST_TOPICS" --limit "$INGEST_LIMIT" --days 30)
+          if [[ "$INGEST_DRY" == "true" ]]; then args+=(--dry); fi
+          node ingest/ingest.js "${args[@]}"

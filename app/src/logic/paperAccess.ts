@@ -1,6 +1,7 @@
 import type { Paper } from '../types';
+import { citationSourceUrl, httpsUrl, knownRevisionPdf, normalizedDoi, validArxivPdf } from './paperEvidence';
 
-type AccessPaper = Pick<Paper, 'doi' | 'url' | 'pdfUrl' | 'status'>;
+type AccessPaper = Pick<Paper, 'doi' | 'url' | 'pdfUrl' | 'status'> & Partial<Pick<Paper, 'id' | 'originalTitle'>>;
 export type PaperAccessLink = {
   label: 'Source page' | 'Publisher page' | 'Article PDF' | 'Accepted manuscript' | 'arXiv PDF';
   url: string;
@@ -17,30 +18,9 @@ const reviewedCopies = new Map<string, PaperAccessLink>([
   }],
 ]);
 
-function webUrl(value?: string | null) {
-  try {
-    if (!value) return null;
-    const url = new URL(value);
-    return url.protocol === 'https:' && !url.username && !url.password ? url : null;
-  } catch {
-    return null;
-  }
-}
-
-function normalizedDoi(value?: string | null) {
-  const doi = (value || '').trim().toLowerCase().replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi\.org\/)/, '');
-  return /^10\.\d{4,9}\/\S+$/.test(doi) ? doi : null;
-}
-
-function matchingArxivPdf(source: URL | null, pdf: URL | null) {
-  if (source?.origin !== 'https://arxiv.org' || pdf?.origin !== 'https://arxiv.org' || pdf.search || pdf.hash) return false;
-  const abs = source.pathname.match(/^\/abs\/(\d{4}\.\d{4,5}(?:v[1-9]\d*)?)$/);
-  const direct = pdf.pathname.match(/^\/pdf\/(\d{4}\.\d{4,5}(?:v[1-9]\d*)?)(?:\.pdf)?$/);
-  return !!abs && abs[1] === direct?.[1];
-}
-
 export function paperAccessLinks(paper: AccessPaper): PaperAccessLink[] {
-  const source = webUrl(paper.url);
+  const evidence = { ...paper, id: paper.id || '', originalTitle: paper.originalTitle || '' };
+  const source = httpsUrl(citationSourceUrl(evidence));
   const links: PaperAccessLink[] = [];
   const isDoiResolver = source?.origin === 'https://doi.org' || source?.origin === 'https://dx.doi.org';
   const sourceDoi = isDoiResolver ? normalizedDoi(source.pathname.slice(1)) : null;
@@ -51,8 +31,8 @@ export function paperAccessLinks(paper: AccessPaper): PaperAccessLink[] {
   if (source) links.push({ label: isPublisher ? 'Publisher page' : 'Source page', url: source.href });
   if (reviewed && reviewed.url !== source?.href) links.push({ ...reviewed });
   else {
-    const pdf = webUrl(paper.pdfUrl);
-    if (pdf && matchingArxivPdf(source, pdf)) links.push({ label: 'arXiv PDF', url: pdf.href });
+    const pdf = httpsUrl(knownRevisionPdf(evidence) || paper.pdfUrl);
+    if (source && pdf && validArxivPdf(source.href, pdf.href)) links.push({ label: 'arXiv PDF', url: pdf.href });
   }
   return links;
 }

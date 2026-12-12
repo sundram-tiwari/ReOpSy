@@ -1,5 +1,5 @@
 {
-  "_readme": "Generated from docs/replan/data/sample-cards.json. Real arXiv papers; summaries written from each abstract (AI-written, labelled in the app). Replaces same-id papers from dailyFeed.json in demo mode.",
+  "_readme": "Small source-checked examples for preview/fallback. Original arXiv cards include labeled AI summaries; evidence examples use bibliographic metadata and short descriptive text. Not a live feed.",
   "topics": {
     "quantum-communication": [
       {
@@ -143,9 +143,9 @@
         "source": "arxiv",
         "year": 2026,
         "published": "2026-08-10",
-        "url": "https://arxiv.org/abs/2608.10295",
+        "url": "https://arxiv.org/abs/2608.10295v1",
         "venue": "arXiv preprint",
-        "pdfUrl": "https://arxiv.org/pdf/2608.10295",
+        "pdfUrl": "https://arxiv.org/pdf/2608.10295v1",
         "codeUrl": "https://github.com/saman-rahbar/scanner-fingerprints",
         "doi": null,
         "topics": [
@@ -450,6 +450,88 @@
           "result": "66.9 MOTA; 33,910 QA pairs",
           "limitation": "Weak spatial grounding and future localization"
         }
+      }
+    ],
+    "EEG methods": [
+      {
+        "id": "doi:10.3390/e28111275",
+        "originalTitle": "High Accuracy Is Not Generalization: Evaluation Design in EEG Mental Arithmetic Classification",
+        "catchyTitle": "High Accuracy Is Not Generalization: Evaluation Design in EEG Mental Arithmetic Classification",
+        "summary": "This evaluation study contrasts train–test designs for distinguishing rest from mental arithmetic in EEG recordings, including tests on participants not seen in training.",
+        "summaryBasis": "metadata",
+        "authors": [
+          "Remus Sibisanu",
+          "Monica Leba",
+          "Andreea Ionica"
+        ],
+        "source": "Entropy",
+        "year": 2026,
+        "published": "2026-11-19",
+        "url": "https://doi.org/10.3390/e28111275",
+        "venue": "Entropy",
+        "pdfUrl": null,
+        "doi": "10.3390/e28111275",
+        "topics": [
+          "EEG methods"
+        ],
+        "likes": 0,
+        "status": "peer-reviewed",
+        "openAccess": true
+      },
+      {
+        "id": "arxiv:2605.22893",
+        "originalTitle": "L-FAME: Longitudinal Focused Attention Meditation EEG Dataset and Benchmark",
+        "catchyTitle": "L-FAME: Longitudinal Focused Attention Meditation EEG Dataset and Benchmark",
+        "summary": "This paper documents repeated EEG sessions and benchmark tasks for meditation research, with separate outputs for raw recordings and model inputs.",
+        "summaryBasis": "metadata",
+        "authors": [
+          "Angqi Li",
+          "Ab Basit Rafi Syed",
+          "Hamzeh Alzweri",
+          "Taosheng Liu",
+          "Barry H. Cohen",
+          "Saiprasad Ravishankar"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "published": "2026-05-21",
+        "url": "https://arxiv.org/abs/2605.22893v2",
+        "venue": "arXiv preprint",
+        "pdfUrl": "https://arxiv.org/pdf/2605.22893v2",
+        "doi": null,
+        "topics": [
+          "EEG methods"
+        ],
+        "likes": 0,
+        "status": "preprint",
+        "openAccess": true
+      }
+    ],
+    "AI in the workplace": [
+      {
+        "id": "doi:10.1093/qje/qjae044",
+        "originalTitle": "Generative AI at Work",
+        "catchyTitle": "Generative AI at Work",
+        "summary": "A study of how a generative AI assistant was introduced in customer support and how employee outcomes varied with prior experience.",
+        "summaryBasis": "metadata",
+        "authors": [
+          "Erik Brynjolfsson",
+          "Danielle Li",
+          "Lindsey Raymond"
+        ],
+        "source": "Oxford University Press",
+        "year": 2025,
+        "published": "2025-02-04",
+        "url": "https://doi.org/10.1093/qje/qjae044",
+        "venue": "Quarterly Journal of Economics",
+        "pdfUrl": null,
+        "doi": "10.1093/qje/qjae044",
+        "topics": [
+          "AI in the workplace"
+        ],
+        "likes": 0,
+        "status": "peer-reviewed",
+        "openAccess": true
       }
     ]
   }
