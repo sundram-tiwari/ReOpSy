@@ -43,7 +43,7 @@ const DOI = /^10\.\d{4,9}\/[a-z\d][a-z\d_./():;-]{0,220}$/i;
 const PAPER_FIELDS = new Set([
   'id', 'originalTitle', 'catchyTitle', 'summary', 'summaryBasis', 'authors',
   'source', 'year', 'url', 'venue', 'pdfUrl', 'topics', 'likes', 'status',
-  'openAccess', 'doi', 'published',
+  'openAccess', 'doi', 'published', 'summaryParts', 'summarySource', 'summaryKind',
 ]);
 const ARXIV = /^(\d{4}\.\d{4,5})v([1-9]\d{0,2})$/;
 const NOTICE = /^(?:retract(?:ed|ion)|withdraw(?:al|n)|correction|corrigendum|erratum|expression of concern)(?:\s*[:—–-]|\s+(?:of|for|to|note)\b)/i;
@@ -165,6 +165,19 @@ export function versionOf(paper) {
   return paper.source === 'arxiv' ? Number(ARXIV.exec(paper.url.split('/').at(-1))?.[2] || 0) : 0;
 }
 
+function validSummary(p) {
+  if (p.summaryBasis === 'metadata') return p.summary === metadata(p) &&
+    !('summaryParts' in p) && !('summarySource' in p) && !('summaryKind' in p);
+  if (p.summaryBasis !== 'abstract' || p.source !== 'arxiv' || p.summarySource !== 'arxiv' ||
+      !['ai', 'extractive'].includes(p.summaryKind) ||
+      !p.summaryParts || typeof p.summaryParts !== 'object' || Array.isArray(p.summaryParts)) return false;
+  const parts = Object.entries(p.summaryParts);
+  if (!parts.length || parts.some(([key, text]) => !['goal','method','finding'].includes(key) ||
+      typeof text !== 'string' || text.length < 16 || text.length > 136 || text !== plainText(text, 136))) return false;
+  const combined = ['goal','finding','method'].flatMap(key => p.summaryParts[key] ? [p.summaryParts[key]] : []).slice(0,2).join(' ');
+  return p.summary === combined && combined.length <= 273;
+}
+
 export function validPaper(p, topic, today) {
   if (!p || Object.keys(p).some(k => !PAPER_FIELDS.has(k)) || !Array.isArray(p.topics) || p.topics.length !== 1 || p.topics[0] !== topic ||
       typeof p.originalTitle !== 'string' || p.originalTitle.length < 20 || p.originalTitle.length > 400 ||
@@ -173,8 +186,7 @@ export function validPaper(p, topic, today) {
       p.authors.some(a => !a || a !== plainText(a, 100)) ||
       !isoDay(p.published) || p.published !== isoDay(p.published) || p.published > today ||
       p.year !== Number(p.published.slice(0, 4)) || p.likes !== 0 ||
-      p.summaryBasis !== 'metadata' || typeof p.summary !== 'string' || p.summary !== metadata(p) ||
-      ('summaryParts' in p) || ('keyNumbers' in p) || ('whyShown' in p) ||
+      !validSummary(p) || ('keyNumbers' in p) || ('whyShown' in p) ||
       (p.venue !== null && (typeof p.venue !== 'string' || !p.venue || p.venue !== plainText(p.venue, 160))) ||
       typeof p.url !== 'string' || ('codeUrl' in p) || ('recall' in p) ||
       (p.doi !== null && (typeof p.doi !== 'string' || !DOI.test(p.doi)))) return false;

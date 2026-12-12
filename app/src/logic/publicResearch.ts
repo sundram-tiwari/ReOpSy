@@ -1,4 +1,4 @@
-import { Paper } from '../types';
+import { AbstractSource, Paper } from '../types';
 import { validFeedTimestamp } from './dailyBrief';
 
 export interface PublicResearchFeed {
@@ -24,28 +24,76 @@ const publicLink = (value: unknown): value is string => {
   } catch { return false; }
 };
 
+const ABSTRACT_SOURCES = new Set<AbstractSource>(['arxiv', 'pubmed', 'crossref']);
+// These are plain text, not markdown, markup, links or arbitrary model objects.
+function summaryText(value: unknown, max: number): value is string {
+  return string(value, max) && value.trim().length >= 12 &&
+    !/[<>\p{Cc}\p{Cf}]/u.test(value) && !/\b(?:https?:\/\/|www\.)/i.test(value);
+}
+
+function readSummary(value: Record<string, unknown>, source: string, published: string):
+Pick<Paper, 'summary' | 'summaryBasis' | 'summarySource' | 'summaryKind' | 'summaryParts'> | null {
+  if (value.summaryBasis !== 'abstract') {
+    return string(value.summary, 3500) ? { summary: value.summary, summaryBasis: 'metadata' } : null;
+  }
+  const { summary, summaryKind, summarySource, summaryParts } = value;
+  const arxiv = source.toLowerCase() === 'arxiv';
+  const sameWork = arxiv === (summarySource === 'arxiv');
+  if (!sameWork || !ABSTRACT_SOURCES.has(summarySource as AbstractSource) ||
+      (summaryKind !== 'ai' && summaryKind !== 'extractive') || !summaryText(summary, 300)) {
+    return {
+      summary: `Source metadata only, dated ${published}. Open the original paper to read the abstract and methods.`,
+      summaryBasis: 'metadata',
+    };
+  }
+  let parts: Paper['summaryParts'];
+  if (object(summaryParts)) {
+    const { goal, method, finding } = summaryParts;
+    const values = [goal, method, finding];
+    if (values.some(v => v !== undefined) &&
+        values.every(v => v === undefined || summaryText(v, 136))) {
+      parts = {
+        problem: typeof goal === 'string' ? goal.trim() : '',
+        approach: typeof method === 'string' ? method.trim() : '',
+        result: typeof finding === 'string' ? finding.trim() : '',
+        limits: '',
+      };
+    }
+  }
+  return {
+    summary: summary.trim(), summaryBasis: 'abstract', summarySource: summarySource as AbstractSource, summaryKind,
+    ...(parts ? { summaryParts: parts } : {}),
+  };
+}
+
 function paperFrom(value: unknown, topic: string, year: number): Paper | null {
   if (!object(value)) return null;
-  const { id, originalTitle, summary, authors, source, url, pdfUrl, published, doi, venue } = value;
-  if (!string(id, 240) || !string(originalTitle, 1200) || !string(summary, 3500) ||
+  const { id, originalTitle, authors, source, url, pdfUrl, published, doi, venue } = value;
+  if (!string(id, 240) || !string(originalTitle, 1200) ||
       !Array.isArray(authors) || authors.length > 150 || authors.some((a) => !string(a, 350)) ||
       !string(source, 80) || source.toLowerCase() === 'system' || !publicLink(url)) return null;
   if (!string(published, 35) || !/^\d{4}-\d{2}-\d{2}(T|$)/.test(published)) return null;
   const date = published.slice(0, 10);
   const when = new Date(date + 'T00:00:00Z');
   if (!Number.isFinite(when.valueOf()) || when.toISOString().slice(0, 10) !== date || when.getUTCFullYear() > year) return null;
-  if (value.status === 'preprint' && id.startsWith('arxiv:') && !/v[1-9]\d*\/?$/.test(new URL(url).pathname)) return null;
-  const safePdf = pdfUrl && publicLink(pdfUrl) && /^https:\/\/(www\.)?arxiv\.org\/pdf\/.+v[1-9]\d*(?:\.pdf)?$/.test(pdfUrl) ? pdfUrl : null;
+  let safePdf = null;
+  if (id.startsWith('arxiv:') || source.toLowerCase() === 'arxiv') {
+    const ref = /^https:\/\/(?:www\.)?arxiv\.org\/abs\/((\d{4}\.\d{4,5})v[1-9]\d{0,2})$/.exec(url);
+    if (!ref || id !== 'arxiv:' + ref[2] || source.toLowerCase() !== 'arxiv' || value.status !== 'preprint') return null;
+    if (pdfUrl === 'https://arxiv.org/pdf/' + ref[1]) safePdf = pdfUrl;
+  }
+  const summary = readSummary(value, source, date);
+  if (!summary) return null;
   return {
-    id, originalTitle, catchyTitle: originalTitle, summary, authors: authors as string[], source,
+    id, originalTitle, catchyTitle: originalTitle, ...summary, authors: authors as string[], source,
     year: when.getUTCFullYear(), url, venue: string(venue, 500) ? venue : null, pdfUrl: safePdf,
-    topics: [topic], likes: 0, published: date, summaryBasis: 'metadata',
+    topics: [topic], likes: 0, published: date,
     doi: string(doi, 220) && /^10\.\d{4,9}\/\S+$/.test(doi) ? doi : null,
     ...(value.status === 'preprint' ? { status: 'preprint' as const } : {}),
   };
 }
 
-/** Accept published, bounded, provenance-first metadata only. Never use malformed data as last good. */
+/** Accept bounded, provenance-first metadata and optional abstract digests. Never use malformed data as last good. */
 export function parsePublicResearch(value: unknown, now = Date.now()): PublicResearchFeed | null {
   if (!object(value) || value.schemaVersion !== 1 || value.pipeline !== PUBLIC_RESEARCH_PIPELINE || !object(value.topics)) return null;
   const generatedAt = validFeedTimestamp(value.generatedAt);

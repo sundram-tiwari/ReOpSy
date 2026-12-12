@@ -7,7 +7,9 @@ import { topicLabel } from '../config';
 import { Chip, T } from '../ui/kit';
 import { radius, space, useTheme } from '../ui/theme';
 
-const PART_LABELS: [keyof NonNullable<ReturnType<typeof toCardView>['parts']>, string][] = [
+type PartLabel = [keyof NonNullable<ReturnType<typeof toCardView>['parts']>, string];
+const ABSTRACT_PART_LABELS: PartLabel[] = [['problem', 'Goal'], ['approach', 'Method'], ['result', 'Finding']];
+const PART_LABELS: PartLabel[] = [
   ['problem', 'Problem'],
   ['approach', 'Approach'],
   ['result', 'Result'],
@@ -55,7 +57,7 @@ export function PaperCardView({
 
       <View style={{ marginTop: space.l, gap: space.m }}>
         {v.parts ? (
-          PART_LABELS.map(([key, label]) =>
+          (paper.summaryBasis === 'abstract' ? ABSTRACT_PART_LABELS : PART_LABELS).map(([key, label]) =>
             v.parts![key] ? (
               <View key={key} style={[styles.part, desk && styles.deskPart]}>
                 <T v="label" tone={key === 'limits' ? 'warn' : 'faint'} style={desk ? undefined : styles.partLabel}>
@@ -119,12 +121,12 @@ export function PaperCardView({
         </View>
       ) : null}
 
-      {v.aiWritten ? (
+      {v.summaryDisclosure ? (
         <View style={styles.aiRow}>
           <T v="caption" tone="faint" style={{ flex: 1 }}>
-            AI-written summary. Check the abstract before citing.
+            {v.summaryDisclosure}
           </T>
-          {onReportSummary ? (
+          {v.aiWritten && onReportSummary ? (
             <Pressable onPress={onReportSummary} onFocus={onFocus} accessibilityRole="button" hitSlop={8}>
               <T v="caption" tone="accent" style={{ fontWeight: '600' }}>
                 Report

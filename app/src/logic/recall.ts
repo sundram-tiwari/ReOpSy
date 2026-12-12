@@ -1,6 +1,6 @@
 import { Paper, RecallGrade, RecallItem } from '../types';
 import { addDays, daysBetween } from './date';
-import { cleanText } from './cardView';
+import { cleanText, describeAbstractSummary } from './cardView';
 
 /**
  * Spaced recall of saved papers (Leitner boxes).
@@ -47,6 +47,11 @@ export function recallPrompt(paper: Paper): { question: string; answer: string }
     return { question: cleanText(paper.recall.question), answer: cleanText(paper.recall.answer) };
   }
   const title = cleanText(paper.headline || paper.originalTitle);
+  const abstract = describeAbstractSummary(paper);
+  if (abstract) return {
+    question: `"${title}": what did the abstract report?`,
+    answer: `${abstract.badge}: ${cleanText(paper.summaryParts?.result || paper.summary)} Check the source before citing.`,
+  };
   if (paper.summaryParts && paper.summaryParts.result) {
     return {
       question: `"${title}": what was the main result?`,

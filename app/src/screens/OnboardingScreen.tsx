@@ -31,7 +31,7 @@ export function OnboardingScreen() {
               </T>
             </View>
           </Card>
-          <T v="small" tone="muted">No account needed. Summaries are AI-written from abstracts and labelled; the original is one tap away.</T>
+          <T v="small" tone="muted">No account needed. Cards show abstract highlights where available and link to the original paper.</T>
           <Button label="Start" onPress={() => setStep(1)} />
         </View>
       )}

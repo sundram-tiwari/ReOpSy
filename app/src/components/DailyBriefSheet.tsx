@@ -2,6 +2,7 @@ import { useMemo } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { topicLabel } from '../config';
 import { buildDailyBrief, feedStatus } from '../logic/dailyBrief';
+import { describeAbstractSummary } from '../logic/cardView';
 import { formatDay } from '../logic/date';
 import { Paper } from '../types';
 import { Button, Card, Sheet, T } from '../ui/kit';
@@ -22,16 +23,16 @@ export function DailyBriefSheet({ visible, today, topics, followed, isLive, gene
   const status = feedStatus(isLive ? 'live' : 'sample', generatedAt, today);
   const freshLabel = {
     sample: 'Sample feed · not a live update',
-    updated: 'Research snapshot refreshed today',
+    updated: 'Research catalog changed today',
     earlier: 'Showing the last available research snapshot',
-    unknown: 'Last refresh not verified',
+    unknown: 'Catalog date not verified',
   }[status];
   return (
     <Sheet visible={visible} title="Research brief" onClose={onClose}>
       <View style={styles.content}>
         <T v="caption" tone="muted">{freshLabel}</T>
         {isLive && generatedAt ? <T v="small" tone="muted">
-          {new Date(generatedAt).toLocaleString()} · arXiv and Crossref metadata. Some older reading-room examples may also appear on Today.
+          {new Date(generatedAt).toLocaleString()} · Source-linked metadata and abstract highlights where available. Today can also include older reading-room examples.
         </T> : null}
         <T accessibilityRole="header" v="heading">
           {brief.today > 0
@@ -43,17 +44,21 @@ export function DailyBriefSheet({ visible, today, topics, followed, isLive, gene
             ? `Across your followed topics · ${brief.recent} dated in the past 7 days. Check the linked paper before citing its summary.`
             : 'Nothing with a verified recent publication date is available for your followed topics in this snapshot.'}
         </T>
-        {brief.entries.map(({ paper, topic, published, finding }) => (
-          <Card key={paper.id}>
-            <View style={styles.paper}>
-              <T v="caption" tone="muted">{topicLabelFor(topic)} · {formatDay(published)}</T>
-              <T v="heading" accessibilityRole="header">{paper.originalTitle}</T>
-              {finding ? <T>{finding}</T> : <T tone="muted">No verified finding is available in this feed.</T>}
-              {!!finding && !!paper.excerptLicense && <T v="caption" tone="muted">Source excerpt · {paper.excerptLicense}</T>}
-              <Button label="Open cited paper" kind="ghost" icon="external-link" onPress={() => onSource(paper.url)} />
-            </View>
-          </Card>
-        ))}
+        {brief.entries.map(({ paper, topic, published, finding }) => {
+          const abstract = describeAbstractSummary(paper);
+          return (
+            <Card key={paper.id}>
+              <View style={styles.paper}>
+                <T v="caption" tone="muted">{topicLabelFor(topic)} · {formatDay(published)}</T>
+                <T v="heading" accessibilityRole="header">{paper.originalTitle}</T>
+                {finding ? <T>{finding}</T> : <T tone="muted">No verified finding is available in this feed.</T>}
+                {!!finding && abstract && <T v="caption" tone="muted">{abstract.disclosure}</T>}
+                {!!finding && !!paper.excerptLicense && <T v="caption" tone="muted">Source excerpt · {paper.excerptLicense}</T>}
+                <Button label="Open cited paper" kind="ghost" icon="external-link" onPress={() => onSource(paper.url)} />
+              </View>
+            </Card>
+          );
+        })}
       </View>
     </Sheet>
   );
