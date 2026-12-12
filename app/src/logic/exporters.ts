@@ -1,5 +1,6 @@
 import { LibraryEntry, MatrixRow, Paper } from '../types';
 import { cleanText, formatAuthors } from './cardView';
+import { citationSourceUrl, paperArxivRevision, paperNotices } from './paperEvidence';
 
 /**
  * Library exports. Every format is built only from source metadata (title,
@@ -18,7 +19,7 @@ export function arxivId(paper: Paper): string | null {
 export function doiOf(paper: Paper): string | null {
   if (paper.doi) return paper.doi.replace(/^https?:\/\/(dx\.)?doi\.org\//i, '');
   const m = (paper.url || '').match(/doi\.org\/(10\.[^\s?#]+)/i);
-  return m ? decodeURIComponent(m[1]) : null;
+  try { return m ? decodeURIComponent(m[1]) : null; } catch { return null; }
 }
 
 function asciiFold(s: string): string {
@@ -69,6 +70,10 @@ export function escapeLatex(s: string): string {
   return s.replace(/[\\&%$#_{}~^]/g, (c) => LATEX_ESCAPES[c]);
 }
 
+function noticeText(paper: Paper) {
+  return paperNotices(paper).map(n => `${n.kind} (${n.issuedOn}): ${n.url}`).join('; ');
+}
+
 function bibField(name: string, value: string | null | undefined): string | null {
   if (!value) return null;
   return `  ${name} = {${value}}`;
@@ -78,7 +83,7 @@ export function toBibTeX(papers: Paper[]): string {
   const keys = citationKeys(papers);
   return papers
     .map((p) => {
-      const ax = arxivId(p);
+      const ax = paperArxivRevision(p) || arxivId(p);
       const doi = doiOf(p);
       const venue = p.venue && !/arxiv preprint/i.test(p.venue) ? p.venue : null;
       const type = venue ? 'article' : 'misc';
@@ -90,7 +95,8 @@ export function toBibTeX(papers: Paper[]): string {
         ax ? bibField('eprint', ax) : null,
         ax ? bibField('archivePrefix', 'arXiv') : null,
         bibField('doi', doi),
-        bibField('url', p.url),
+        bibField('url', citationSourceUrl(p)),
+        bibField('note', noticeText(p) ? escapeLatex(noticeText(p)) : null),
       ].filter(Boolean);
       return `@${type}{${keys.get(p.id)},\n${fields.join(',\n')}\n}`;
     })
@@ -115,9 +121,9 @@ export function toRIS(entries: LibraryEntry[]): string {
         risLine('PY', p.year ? String(p.year) : null),
         risLine('T2', venue),
         risLine('DO', doiOf(p)),
-        risLine('UR', p.url),
+        risLine('UR', citationSourceUrl(p)),
         risLine('AB', cleanText(p.summary)),
-        risLine('N1', note || null),
+        risLine('N1', [note, noticeText(p)].filter(Boolean).join(' · ')),
         ...(p.topics || []).map((t) => risLine('KW', t)),
         risLine('DB', p.source),
         'ER  - ',
@@ -152,9 +158,9 @@ export function toMatrixCSV(entries: LibraryEntry[]): string {
       (p.authors || []).join('; '),
       p.year ?? '',
       p.venue || '',
-      p.url,
+      citationSourceUrl(p),
       ...MATRIX_COLUMNS.map((c) => m[c.key] || ''),
-      note || '',
+      [note, noticeText(p)].filter(Boolean).join(' · '),
     ];
   });
   return [header, ...rows].map((r) => r.map(csvCell).join(',')).join('\r\n') + '\r\n';
@@ -166,7 +172,8 @@ export function toMarkdown(entries: LibraryEntry[], title = 'Reading list'): str
   for (const { paper: p, note, matrix } of entries) {
     lines.push(`## ${cleanText(p.headline || p.originalTitle)}`);
     if (p.headline) lines.push(`*${cleanText(p.originalTitle)}*`);
-    lines.push(`${formatAuthors(p.authors, p.authorCount)}${p.year ? ` (${p.year})` : ''}. [Link](${p.url})`);
+    lines.push(`${formatAuthors(p.authors, p.authorCount)}${p.year ? ` (${p.year})` : ''}. [Link](${citationSourceUrl(p)})`);
+    for (const n of paperNotices(p)) lines.push(`- **${n.kind} (${n.issuedOn})**: [Publisher notice](${n.url})`);
     const m = matrix || p.matrixRow;
     if (m && Object.values(m).some(Boolean)) {
       lines.push('');
@@ -180,8 +187,9 @@ export function toMarkdown(entries: LibraryEntry[], title = 'Reading list'): str
 
 /** One-line citation for copying into a message or notes. */
 export function shortCitation(p: Paper): string {
-  const ax = arxivId(p);
+  const ax = paperArxivRevision(p) || arxivId(p);
   const doi = doiOf(p);
-  const where = doi ? `doi:${doi}` : ax ? `arXiv:${ax}` : p.url;
-  return `${formatAuthors(p.authors, p.authorCount)} (${p.year ?? 'n.d.'}). ${cleanText(p.originalTitle)}. ${where}`;
+  const where = doi ? `doi:${doi}` : ax ? `arXiv:${ax}` : citationSourceUrl(p);
+  const notice = noticeText(p);
+  return `${formatAuthors(p.authors, p.authorCount)} (${p.year ?? 'n.d.'}). ${cleanText(p.originalTitle)}. ${where}${notice ? ` · ${notice}` : ''}`;
 }

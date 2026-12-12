@@ -8,6 +8,7 @@ import { useAppState } from '../state/AppState';
 import { useCommunity } from '../state/Community';
 import { Profile, Recommendation, follow, followCounts, getProfile, recommendationsBy, unfollow } from '../services/community';
 import { topicLabel } from '../config';
+import { normalizeOrcid } from '../logic/social';
 import { ReportSheet, ReportTargetInfo } from '../components/ReportSheets';
 import { Avatar, Button, Card, Chip, EmptyState, IconButton, ListRow, Screen, SectionTitle, T } from '../ui/kit';
 import { space } from '../ui/theme';
@@ -56,6 +57,7 @@ export function ProfileScreen() {
 
   const blocked = state.blockedUids.includes(uid);
   const isFollowing = following.has(uid);
+  const linkedOrcid = profile.orcid ? normalizeOrcid(profile.orcid) : null;
 
   return (
     <Screen
@@ -78,8 +80,11 @@ export function ProfileScreen() {
 
       {profile.bio ? <T style={{ marginTop: space.l }}>{profile.bio}</T> : null}
 
-      {profile.orcid ? (
-        <Button kind="ghost" icon="external-link" label={`ORCID ${profile.orcid}`} onPress={() => WebBrowser.openBrowserAsync(`https://orcid.org/${profile.orcid}`)} />
+      {linkedOrcid ? (
+        <View style={{ alignItems: 'flex-start', marginTop: space.s }}>
+          <Button kind="ghost" icon="external-link" label={`ORCID ${linkedOrcid}`} onPress={() => WebBrowser.openBrowserAsync(`https://orcid.org/${linkedOrcid}`)} />
+          <T v="caption" tone="muted">Self-entered link · Not authenticated</T>
+        </View>
       ) : null}
 
       {profile.interests.length > 0 ? (

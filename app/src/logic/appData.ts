@@ -8,7 +8,7 @@ import { daysBetween, isDayKey } from './date';
  */
 export type ThemePrefValue = 'system' | 'light' | 'dark';
 type PaperLike = { liked: boolean; updatedAt: number };
-const READING_PREFERENCE_KEYS = ['followedTopics', 'themePref', 'surveyTitle'] as const;
+const READING_PREFERENCE_KEYS = ['followedTopics', 'themePref', 'surveyTitle', 'dailyGoal'] as const;
 type ReadingPreferenceKey = typeof READING_PREFERENCE_KEYS[number];
 type ReadingPreferenceUpdates = Partial<Record<ReadingPreferenceKey, number>>;
 
@@ -42,6 +42,7 @@ export const DEFAULT_TOPICS = [
   'surveillance-anomaly-detection',
 ];
 
+const DEFAULT_DAILY_GOAL = 15;
 const DEFAULT_SURVEY_TITLE = 'Literature survey';
 
 export function defaultState(): StoredStateV3 {
@@ -49,7 +50,7 @@ export function defaultState(): StoredStateV3 {
     version: 3,
     followedTopics: [...DEFAULT_TOPICS],
     onboardingComplete: false,
-    dailyGoal: 10,
+    dailyGoal: DEFAULT_DAILY_GOAL,
     triage: {},
     paperLikes: {},
     library: [],
@@ -118,6 +119,7 @@ export function withReadingPreference<K extends ReadingPreferenceKey>(
 }
 
 function meaningfulLegacyPreference(state: StoredStateV3, key: ReadingPreferenceKey): boolean {
+  if (key === 'dailyGoal') return state.dailyGoal !== DEFAULT_DAILY_GOAL;
   if (key === 'themePref') return state.themePref !== 'system';
   if (key === 'surveyTitle') return state.surveyTitle !== DEFAULT_SURVEY_TITLE;
   const followed = new Set(state.followedTopics);
@@ -139,15 +141,18 @@ function mergeReadingPreferences(local: StoredStateV3, cloud: StoredStateV3) {
   const followed = pick('followedTopics');
   const theme = pick('themePref');
   const survey = pick('surveyTitle');
+  const goal = pick('dailyGoal');
   const readingPreferenceUpdatedAt = readReadingPreferenceUpdates({
     followedTopics: followed.readingPreferenceUpdatedAt.followedTopics,
     themePref: theme.readingPreferenceUpdatedAt.themePref,
     surveyTitle: survey.readingPreferenceUpdatedAt.surveyTitle,
+    dailyGoal: goal.readingPreferenceUpdatedAt.dailyGoal,
   });
   return {
     followedTopics: followed.followedTopics,
     themePref: theme.themePref,
     surveyTitle: survey.surveyTitle,
+    dailyGoal: goal.dailyGoal,
     readingPreferenceUpdatedAt,
   };
 }
@@ -163,13 +168,20 @@ export function migrate(raw: unknown, today: string): StoredStateV3 {
   const r = raw as Record<string, unknown>;
 
   if (r.version === 3) {
+    const validGoal = [5, 10, 15].includes(r.dailyGoal as number);
+    const readingPreferenceUpdatedAt = readReadingPreferenceUpdates(r.readingPreferenceUpdatedAt);
+    if (!validGoal) delete readingPreferenceUpdatedAt.dailyGoal;
+    else if (r.dailyGoal !== DEFAULT_DAILY_GOAL && !readingPreferenceUpdatedAt.dailyGoal) {
+      // Treat persisted legacy 5/10 as a choice, not an account default reset.
+      readingPreferenceUpdatedAt.dailyGoal = 1;
+    }
     return {
       ...base,
       followedTopics: Array.isArray(r.followedTopics)
         ? r.followedTopics.filter((t): t is string => typeof t === 'string')
         : base.followedTopics,
       onboardingComplete: Boolean(r.onboardingComplete),
-      dailyGoal: [5, 10, 15].includes(r.dailyGoal as number) ? (r.dailyGoal as number) : base.dailyGoal,
+      dailyGoal: validGoal ? (r.dailyGoal as number) : base.dailyGoal,
       triage: r.triage && typeof r.triage === 'object' ? (r.triage as Record<string, TriageRecord>) : {},
       paperLikes: readPaperLikes(r.paperLikes),
       library: arr<LibraryEntry>(r.library).filter((e) => e && isPaper(e.paper)),
@@ -182,7 +194,7 @@ export function migrate(raw: unknown, today: string): StoredStateV3 {
       exportsCount: num(r.exportsCount, 0),
       postsCount: num(r.postsCount, 0),
       surveyTitle: str(r.surveyTitle, base.surveyTitle),
-      readingPreferenceUpdatedAt: readReadingPreferenceUpdates(r.readingPreferenceUpdatedAt),
+      readingPreferenceUpdatedAt,
       lastInboxSeenAt: num(r.lastInboxSeenAt, 0),
       zotero: r.zotero && typeof r.zotero === 'object' ? (r.zotero as StoredStateV3['zotero']) : null,
     };

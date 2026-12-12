@@ -9,7 +9,7 @@ type FeatherName = React.ComponentProps<typeof Feather>['name'];
 export type TriageChoice = 'not_relevant' | 'skip' | 'save' | 'survey';
 
 const ACTIONS: { key: TriageChoice; label: string; accessibleName?: string; icon: FeatherName; hint: string }[] = [
-  { key: 'not_relevant', label: 'Not for me', icon: 'x', hint: 'Hide this paper and tune your feed' },
+  { key: 'not_relevant', label: 'Not for me', icon: 'x', hint: 'Hide this paper from your deck' },
   { key: 'skip', label: 'Skip', icon: 'skip-forward', hint: 'Move on without saving' },
   { key: 'survey', label: 'Review', accessibleName: 'Add to literature review', icon: 'book-open', hint: 'Store this paper in your survey list' },
   { key: 'save', label: 'Save', icon: 'bookmark', hint: 'Save to your library and recall it later' },

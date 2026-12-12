@@ -3,7 +3,11 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const http = require('http');
-const { createServer, authenticateRequest, extractToken, DEFAULT_SECRET } = require('../server');
+const { createServer, authenticateRequest, extractToken } = require('../server');
+
+const FIXTURE_SECRET = 'local-configured-test-secret';
+process.env.WEBHOOK_SECRET = FIXTURE_SECRET;
+delete process.env.CRON_SECRET;
 
 // Helper to make local HTTP requests to a test server
 function makeRequest(server, options, bodyData = null) {
@@ -95,9 +99,9 @@ test('extractToken handles multiple header and query param formats', () => {
 });
 
 test('authenticateRequest validates token correctly', () => {
-  // Default secret
+  // Configured fixture only
   assert.equal(
-    authenticateRequest({ headers: { authorization: `Bearer ${DEFAULT_SECRET}` } }, { query: {} }).authenticated,
+    authenticateRequest({ headers: { authorization: `Bearer ${FIXTURE_SECRET}` } }, { query: {} }).authenticated,
     true
   );
 
@@ -112,6 +116,15 @@ test('authenticateRequest validates token correctly', () => {
     authenticateRequest({ headers: {} }, { query: {} }).authenticated,
     false
   );
+});
+
+test('missing configuration always denies webhook authorization', () => {
+  delete process.env.WEBHOOK_SECRET;
+  try {
+    assert.equal(authenticateRequest({ headers: {} }, { query: {} }).authenticated, false);
+  } finally {
+    process.env.WEBHOOK_SECRET = FIXTURE_SECRET;
+  }
 });
 
 test('health check returns HTTP 200 and status ok', async () => {
@@ -171,7 +184,7 @@ test('webhook triggers dryRun pipeline execution with valid Bearer token', async
         path: '/api/webhook/fetch?dryRun=true',
         method: 'POST',
         headers: {
-          authorization: `Bearer ${DEFAULT_SECRET}`,
+          authorization: `Bearer ${FIXTURE_SECRET}`,
           'content-type': 'application/json'
         }
       },
@@ -193,7 +206,7 @@ test('webhook triggers dryRun pipeline with valid query token', async () => {
     const res = await makeRequest(
       server,
       {
-        path: `/api/webhook/fetch?token=${DEFAULT_SECRET}&dryRun=true&topic=blockchain`,
+        path: `/api/webhook/fetch?token=${FIXTURE_SECRET}&dryRun=true&topic=blockchain`,
         method: 'GET'
       }
     );

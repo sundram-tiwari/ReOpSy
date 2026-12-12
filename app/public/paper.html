@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Shared paper · ReOpSy</title>
+<style>
+:root{color-scheme:light dark;font-family:system-ui,sans-serif}body{margin:0;background:#f6f5f1;color:#202520}main{max-width:34rem;margin:10vh auto 0;padding:2.2rem;border-radius:1.5rem;border:1px solid #d3d6cd;background:#fff}small{color:#416253;text-transform:uppercase;font-weight:750;letter-spacing:.14em}h1{font-size:clamp(1.9rem,6vw,2.6rem);line-height:1.05}p{line-height:1.6;overflow-wrap:anywhere}a{color:#14583e}a:focus-visible{outline:2px solid currentColor;outline-offset:4px}.primary{display:inline-block;margin:.5rem 0;padding:.75rem 1.15rem;border-radius:.8rem;background:#165b44;color:#fff;font-weight:650;text-decoration:none}@media(max-width:38rem){main{margin:8vh 1rem 0;padding:1.5rem}}@media(prefers-color-scheme:dark){body{background:#171c1a;color:#f2f2ec}main{background:#202825;border-color:#41534b}small,a{color:#a4dcc5}.primary{background:#9aded1;color:#112722}}
+</style>
+</head>
+<body>
+<main>
+<small>ReOpSy · Paper link</small>
+<h1>Shared research paper</h1>
+<p id="description">This link is incomplete. Ask the sender for the paper citation or source link.</p>
+<a id="source" class="primary" rel="noreferrer noopener" hidden>Open original source</a>
+<p><a href="/">Open ReOpSy</a></p>
+</main>
+<script>
+(() => {
+  const raw = location.hash.slice(1);
+  if (!raw || raw.length > 1800) return;
+  try {
+    const src = new URL(decodeURIComponent(raw));
+    if (src.protocol !== 'https:' || src.port || src.username || src.password || src.search || src.hash) return;
+    const doi = src.hostname === 'doi.org' && /^\/10\.\d{4,9}\/.+/.test(src.pathname);
+    const arxiv = src.hostname === 'arxiv.org' && /^\/abs\/(?:[a-z-]+\/)?[\d.]+(?:v[1-9]\d*)?$/.test(src.pathname);
+    if (!doi && !arxiv) return;
+    document.getElementById('description').textContent =
+      (arxiv ? 'arXiv ' + src.pathname.slice(5) : 'DOI ' + decodeURIComponent(src.pathname.slice(1))) +
+      ' · This source link works independently of what is in today’s feed.';
+    const link = document.getElementById('source');
+    link.href = src.href;
+    link.hidden = false;
+  } catch { /* Leave accessible invalid-link text. */ }
+})();
+</script>
+</body>
+</html>

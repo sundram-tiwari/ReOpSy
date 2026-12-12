@@ -19,7 +19,7 @@ export function RecallScreen() {
   const [finished, setFinished] = useState(false);
 
   const items = useMemo(
-    () => session.map((q) => ({ q, paper: findPaper(q.paperId) })).filter((x) => x.paper),
+    () => session.map((q) => ({ q, paper: findPaper(q.paperId, 'saved') })).filter((x) => x.paper),
     [session, findPaper],
   );
 
@@ -85,7 +85,7 @@ export function RecallScreen() {
             <Button kind="secondary" label="Fuzzy" onPress={() => grade('fuzzy')} style={{ flex: 1 }} />
             <Button label="Knew it" onPress={() => grade('knew')} style={{ flex: 1 }} />
           </View>
-          <Button kind="ghost" label="Open the paper" onPress={() => nav.navigate('Paper', { paperId: q.paperId })} />
+          <Button kind="ghost" label="Open the paper" onPress={() => nav.navigate('Paper', { paperId: q.paperId, paperSource: 'saved' })} />
         </View>
       ) : (
         <Button label="Show answer" onPress={() => setRevealed(true)} style={{ marginTop: space.l }} />

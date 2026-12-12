@@ -38,8 +38,8 @@ test('v2 storage migrates without losing saved papers or streak', () => {
 });
 
 test('garbage storage falls back to defaults', () => {
-  assert.equal(migrate('nope', '2026-10-03').dailyGoal, 10);
-  assert.equal(migrate({ version: 3, dailyGoal: 7 }, '2026-10-03').dailyGoal, 10);
+  assert.equal(migrate('nope', '2026-10-03').dailyGoal, 15);
+  assert.equal(migrate({ version: 3, dailyGoal: 7 }, '2026-10-03').dailyGoal, 15);
 });
 
 test('merge keeps everything collected on both devices', () => {
@@ -126,4 +126,15 @@ test('preference migration retains supported timestamps and distinguishes missin
   assert.deepEqual(migrated.followedTopics, []);
   assert.deepEqual(migrated.readingPreferenceUpdatedAt, { followedTopics: 99 });
   assert.deepEqual(migrate({ version: 3 }, '2026-11-25').followedTopics, defaultState().followedTopics);
+});
+
+test('15 is the fresh goal without overwriting old or new reading choices', () => {
+  const fresh = defaultState();
+  assert.equal(fresh.dailyGoal, 15);
+  for (const goal of [5, 10, 15]) assert.equal(migrate({ version: 3, dailyGoal: goal }, '2026-10-03').dailyGoal, goal);
+  const existing = migrate({ version: 3, dailyGoal: 5, onboardingComplete: true }, '2026-10-03');
+  assert.equal(mergeStates(fresh, existing).dailyGoal, 5);
+  const picked = withReadingPreference(fresh, 'dailyGoal', 15, 100);
+  assert.equal(mergeStates(picked, existing).dailyGoal, 15);
+  assert.equal(mergeStates(existing, picked).dailyGoal, 15);
 });

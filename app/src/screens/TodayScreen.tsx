@@ -1,5 +1,5 @@
 import { useCallback, useMemo, useState } from 'react';
-import { Platform, Share, StyleSheet, View } from 'react-native';
+import { Platform, Pressable, Share, StyleSheet, View } from 'react-native';
 import * as Clipboard from 'expo-clipboard';
 import * as Haptics from 'expo-haptics';
 import * as WebBrowser from 'expo-web-browser';
@@ -9,7 +9,9 @@ import { deckProgress, todaySummary } from '../logic/triage';
 import { dueItems } from '../logic/recall';
 import { effectiveStreak } from '../logic/streak';
 import { formatDay } from '../logic/date';
-import { shortCitation } from '../logic/exporters';
+import { config, topicLabel } from '../config';
+import { privateTopicLabel } from '../logic/privateTopics';
+import { sharePaperMessage } from '../logic/paperShare';
 import { FeedAnchor, feedIndex } from '../logic/feedPager';
 import { NotRelevantReason } from '../types';
 import { useNav } from '../navigation/types';
@@ -19,6 +21,7 @@ import { DailyBriefSheet } from '../components/DailyBriefSheet';
 import { FeedPager } from '../components/FeedPager';
 import { FeedPaperPreview } from '../components/FeedPaperPreview';
 import { PaperAccess } from '../components/PaperAccess';
+import { PaperToWatch } from '../components/PaperToWatch';
 import { PaperCardView } from '../components/PaperCardView';
 import { TriageBar, TriageChoice } from '../components/TriageBar';
 import { ReportSummarySheet } from '../components/ReportSheets';
@@ -38,14 +41,18 @@ export function TodayScreen() {
   const toast = useToast();
   const focused = useIsFocused();
   const columns = useTodayColumns();
-  const { deck, state, today, feed, liveFeed, triagePaper, undoLastTriage } = useAppState();
+  const { deck, state, today, feed, liveFeed, privateTopics, followedTopicsForReading, triagePaper, undoLastTriage } = useAppState();
   const [anchor, setAnchor] = useState<(FeedAnchor & { day: string }) | undefined>();
   const [reasonFor, setReasonFor] = useState<string | null>(null);
   const [reportFor, setReportFor] = useState<string | null>(null);
   const [detailsFor, setDetailsFor] = useState<string | null>(null);
   const [briefOpen, setBriefOpen] = useState(false);
+  const [watchDay, setWatchDay] = useState<string | null>(null);
+  const [browseOpen, setBrowseOpen] = useState(false);
 
   const progress = deckProgress(deck, state.triage, today);
+  const watchUnlocked = progress.done >= 5 && progress.total >= 6;
+  const watchOpen = watchDay === today && watchUnlocked;
   const unread = useMemo(
     () => deck.map((card, deckIndex) => ({ ...card, deckIndex, paperId: card.paper.id }))
       .filter((card) => state.triage[card.paperId]?.day !== today),
@@ -63,8 +70,7 @@ export function TodayScreen() {
 
   const focusCard = (card: TodayPaper) => setAnchor({ day: today, paperId: card.paperId, deckIndex: card.deckIndex });
   const shareCard = (card: TodayPaper) => {
-    const message = `${shortCitation(card.paper)}
-${card.paper.url}`;
+    const message = sharePaperMessage(card.paper, config.webAppUrl);
     if (Platform.OS === 'web') {
       Clipboard.setStringAsync(message).then((copied) => toast(copied ? 'Citation and link copied.' : 'Could not copy the citation.')).catch(() => toast('Could not copy the citation.'));
     } else {
@@ -81,9 +87,10 @@ ${card.paper.url}`;
     focusCard(card);
     triagePaper(card.paper, action, reason);
     const msg =
-      action === 'saved' ? 'Saved. You will get a recall question tomorrow.'
+      action === 'saved' ? (state.recallQueue.some((item) => item.paperId === card.paperId)
+        ? 'Saved to your library.' : 'Saved. Your recall question is due tomorrow.')
       : action === 'survey' ? 'Added to your survey.'
-      : action === 'not_relevant' ? 'Hidden. Your feed will lean away from this.'
+      : action === 'not_relevant' ? 'Paper hidden.'
       : 'Skipped.';
     toast(msg, { label: 'Undo', onPress: () => {
       focusCard(card);
@@ -101,6 +108,7 @@ ${card.paper.url}`;
           {formatDay(today)}
         </T>
       </View>
+      {watchUnlocked ? <IconButton icon="star" label="Paper to watch" onPress={() => setWatchDay(today)} /> : null}
       <IconButton icon="file-text" label="Open research brief" onPress={() => setBriefOpen(true)} />
       {streak > 0 ? (
         <Chip label={`${streak}-day streak`} icon="zap" tone="accent" onPress={() => tabs.navigate('You')} />
@@ -113,18 +121,21 @@ ${card.paper.url}`;
     </View>
   );
 
-  const researchBrief = (
+  const researchBrief = (<>
+    <PaperToWatch visible={watchOpen && watchUnlocked} onClose={() => setWatchDay(null)}
+      onSource={(url) => WebBrowser.openBrowserAsync(url).catch(() => toast('Could not open that link.'))} />
     <DailyBriefSheet
       visible={briefOpen}
       today={today}
       topics={feed}
-      followed={state.followedTopics}
+      followed={followedTopicsForReading}
+      topicLabelFor={(slug) => privateTopicLabel(slug, privateTopics) ?? topicLabel(slug)}
       isLive={!!liveFeed}
       generatedAt={liveFeed?.generatedAt ?? null}
       onClose={() => setBriefOpen(false)}
       onSource={(url) => WebBrowser.openBrowserAsync(url).catch(() => toast('Could not open that link.'))}
     />
-  );
+  </>);
 
   if (deck.length === 0) {
     return (
@@ -178,7 +189,7 @@ ${card.paper.url}`;
   const reasonCard = unread.find((card) => reasonFor === card.paperId);
   const reportCard = unread.find((card) => reportFor === card.paperId);
   const detailsCard = unread.find((card) => detailsFor === card.paperId);
-  const active = focused && !briefOpen && !reasonCard && !reportCard && !detailsCard;
+  const active = focused && !browseOpen && !briefOpen && !reasonCard && !reportCard && !detailsCard;
   return (
     <Screen scroll={false} padded={false}>
       {columns ? (
@@ -192,7 +203,7 @@ ${card.paper.url}`;
           onFocusCard={focusCard}
           onDetails={(card) => { focusCard(card); setDetailsFor(card.paperId); }}
           onOpen={(card) => { focusCard(card); void WebBrowser.openBrowserAsync(card.paper.url); }}
-          onDiscuss={(card) => { focusCard(card); nav.navigate('Paper', { paperId: card.paperId }); }}
+          onDiscuss={(card) => { focusCard(card); nav.navigate('Paper', { paperId: card.paperId, paperSource: 'today' }); }}
           onShare={shareCard}
           onReport={(card) => setReportFor(card.paperId)}
           onDecide={decide}
@@ -214,34 +225,39 @@ ${card.paper.url}`;
                 isCurrent={isCurrent}
                 onDetails={() => setDetailsFor(card.paperId)}
                 onOpen={() => WebBrowser.openBrowserAsync(card.paper.url)}
-                onDiscuss={() => nav.navigate('Paper', { paperId: card.paperId })}
+                onDiscuss={() => nav.navigate('Paper', { paperId: card.paperId, paperSource: 'today' })}
                 onShare={() => shareCard(card)}
                 onReport={() => setReportFor(card.paperId)}
               />
             );
           }}
         />
-        <View
-          style={styles.pagePosition}
-          accessible
-          accessibilityLabel={`Unread paper ${index + 1} of ${unread.length}`}
-          accessibilityRole={Platform.OS === 'web' ? undefined : 'adjustable'}
-          accessibilityValue={{ min: 1, max: unread.length, now: index + 1 }}
-          accessibilityActions={[{ name: 'increment', label: 'Next paper' }, { name: 'decrement', label: 'Previous paper' }]}
-          onAccessibilityAction={({ nativeEvent }) => {
-            if (nativeEvent.actionName === 'increment') goTo(index + 1);
-            if (nativeEvent.actionName === 'decrement') goTo(index - 1);
-          }}
+        <Pressable
+          style={({ pressed }) => [styles.pagePosition, pressed && { opacity: 0.65 }]}
+          accessibilityRole="button"
+          accessibilityLabel={`Browse papers. Unread paper ${index + 1} of ${unread.length}`}
+          accessibilityHint="Opens previous and next controls"
+          accessibilityState={{ expanded: browseOpen }}
+          onPress={() => setBrowseOpen(true)}
         >
-          <T v="caption" tone="muted" numberOfLines={1}>{`${index + 1} / ${unread.length}`}</T>
-        </View>
+          <T v="caption" tone="muted" numberOfLines={1}>{`${index + 1} / ${unread.length} · Browse`}</T>
+        </Pressable>
         <TriageBar onChoose={(choice) => decide(current, choice)} />
       </View>}
 
       {researchBrief}
+      <Sheet visible={browseOpen && !columns} title="Browse papers" onClose={() => setBrowseOpen(false)}>
+        <T tone="muted" style={{ marginBottom: space.m }}>{`Unread paper ${index + 1} of ${unread.length}`}</T>
+        <View style={{ gap: space.s }}>
+          <Button kind="secondary" label="Previous paper" disabled={index === 0}
+            onPress={() => { goTo(index - 1); setBrowseOpen(false); }} />
+          <Button kind="secondary" label="Next paper" disabled={index >= unread.length - 1}
+            onPress={() => { goTo(index + 1); setBrowseOpen(false); }} />
+        </View>
+      </Sheet>
       <Sheet visible={!!reasonCard} title="Why is this not for you?" onClose={() => setReasonFor(null)}>
         <T tone="muted" style={{ marginBottom: space.m }}>
-          Your answer tunes future decks. It is stored on your device and in your private sync.
+          Only this paper will be hidden. Your reason stays private and syncs if you sign in.
         </T>
         <View style={{ gap: space.s }}>
           {REASONS.map((r) => (
@@ -277,5 +293,5 @@ const styles = StyleSheet.create({
   header: { flexDirection: 'row', alignItems: 'center', paddingVertical: space.m },
   feed: { flex: 1, minHeight: 0, width: '100%', maxWidth: 500, alignSelf: 'center', overflow: 'hidden' },
   feedHeader: { paddingHorizontal: space.l },
-  pagePosition: { minHeight: 20, alignItems: 'center', justifyContent: 'center' },
+  pagePosition: { minHeight: 34, minWidth: 120, alignSelf: 'center', flexShrink: 0, alignItems: 'center', justifyContent: 'center' },
 });

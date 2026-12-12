@@ -85,13 +85,14 @@ export function buildDailyDeck(input: DeckInput): DeckCard[] {
   fillTo(wantSerendipity ? goal - 1 : goal);
 
   if (wantSerendipity) {
+    const followedPaperIds = new Set(followed.flatMap((topic) => papersByTopic[topic].map((paper) => paper?.id)));
     const others = Object.keys(papersByTopic)
       .filter((t) => t !== 'global' && !followed.includes(t))
       .sort();
     const pool: DeckCard[] = [];
     for (const topic of others) {
       for (const p of papersByTopic[topic] || []) {
-        if (p && p.id && !used.has(p.id) && availableToday(p, triage, day)) {
+        if (p && p.id && !used.has(p.id) && !followedPaperIds.has(p.id) && availableToday(p, triage, day)) {
           pool.push({ paper: p, topic, serendipity: true });
         }
       }

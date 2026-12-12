@@ -1,0 +1,86 @@
+name: Refresh public research catalog
+
+on:
+  schedule:
+    # Two scheduled checks per day at 07:47 and 19:47 IST.
+    # GitHub may delay scheduled runs during runner backlogs.
+    - cron: '17 2,14 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/research-feed/**'
+      - '.github/workflows/research-feed.yml'
+  pull_request:
+    paths:
+      - 'scripts/research-feed/**'
+      - 'app/public/research-feed.json'
+      - '.github/workflows/research-feed.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Validate tests and bundled last-good artifact
+        run: |
+          node --version
+          node --test scripts/research-feed/*.test.mjs
+          node scripts/research-feed/refresh.mjs --check
+
+  refresh:
+    if: github.event_name != 'pull_request' && github.repository == 'sundram-tiwari/ReOpSy' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    concurrency:
+      group: public-research-catalog-main
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: refs/heads/main
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Verify pipeline and refresh public metadata
+        run: |
+          set -euo pipefail
+          node --version
+          node --test scripts/research-feed/*.test.mjs
+          node scripts/research-feed/refresh.mjs
+          node scripts/research-feed/refresh.mjs --check
+      - name: Publish only the validated catalog if changed
+        env:
+          FEED_PUSH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          feed=app/public/research-feed.json
+          git add -- "$feed"
+          if git diff --cached --quiet; then
+            printf '%s\n' 'No new validated catalog to publish.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          test "$(git diff --cached --name-only)" = "$feed"
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh public research catalog'
+          # The short-lived token is available only to this step. No force
+          # push; a concurrent owner push safely rejects this feed update.
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0='http.https://github.com/.extraheader'
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$FEED_PUSH_TOKEN" | base64 -w0)"
+          git push origin HEAD:refs/heads/main
+          printf '%s\n' 'Published the new validated catalog.' >> "$GITHUB_STEP_SUMMARY"

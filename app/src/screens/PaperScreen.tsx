@@ -11,6 +11,7 @@ import { useCommunity, useContributor } from '../state/Community';
 import { useAuth } from '../hooks/useAuth';
 import { RootStackParamList, useNav } from '../navigation/types';
 import { PaperCardView } from '../components/PaperCardView';
+import { PaperAccess } from '../components/PaperAccess';
 import { ReportSheet, ReportSummarySheet, ReportTargetInfo } from '../components/ReportSheets';
 import {
   Circle,
@@ -27,6 +28,7 @@ import {
   unrecommend,
 } from '../services/community';
 import { shortCitation } from '../logic/exporters';
+import { citationSourceUrl, httpsUrl } from '../logic/paperEvidence';
 import { paperKey } from '../logic/cardView';
 import { LIMITS, cleanPostText, rateLimit } from '../logic/social';
 import { relativeTime } from '../logic/date';
@@ -71,7 +73,7 @@ export function PaperScreen() {
 function PaperContent() {
   const nav = useNav();
   const route = useRoute<RouteProp<RootStackParamList, 'Paper'>>();
-  const { paperId, ref } = route.params;
+  const { paperId, ref, paperSource } = route.params;
   const { findPaper, libraryEntry, setLibraryStatus, state, blockUser, notePost } = useAppState();
   const { user, loading: authLoading } = useAuth();
   const { enabled, me, profileLoading, profileLoadError, refreshProfile } = useCommunity();
@@ -81,7 +83,7 @@ function PaperContent() {
   const contributor = useContributor((s) => nav.navigate(s));
 
   const paper: Paper | undefined =
-    findPaper(paperId) ||
+    findPaper(paperId, paperSource) ||
     (ref
       ? {
           id: ref.id,
@@ -189,9 +191,10 @@ function PaperContent() {
     );
   }
 
+  const codeUrl = httpsUrl(paper.codeUrl)?.href;
   const sharePaper = async () => {
     const message = `${shortCitation(paper)}
-${paper.url}`;
+${citationSourceUrl(paper)}`;
     if (Platform.OS !== 'web' || typeof navigator.share === 'function') {
       try {
         await Share.share({ message });
@@ -380,13 +383,12 @@ ${paper.url}`;
     <Screen title="Paper" left={<IconButton icon="arrow-left" label="Back" onPress={() => nav.goBack()} />}>
       <PaperCardView paper={paper} onReportSummary={() => setSummaryReportOpen(true)} />
 
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: space.s, marginTop: space.l }}>
-        <Button kind="secondary" icon="external-link" label="Abstract" onPress={() => WebBrowser.openBrowserAsync(paper.url)} />
-        {paper.pdfUrl ? (
-          <Button kind="secondary" icon="file-text" label="PDF" onPress={() => WebBrowser.openBrowserAsync(paper.pdfUrl!)} />
-        ) : null}
-        {paper.codeUrl ? (
-          <Button kind="secondary" icon="code" label="Code" onPress={() => WebBrowser.openBrowserAsync(paper.codeUrl!)} />
+      <View style={{ marginTop: space.l }}>
+        <PaperAccess paper={paper} onOpen={(url) => { void WebBrowser.openBrowserAsync(url).catch(() => toast('Could not open that link.')); }} />
+      </View>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: space.s }}>
+        {codeUrl ? (
+          <Button kind="secondary" icon="code" label="Code" onPress={() => { void WebBrowser.openBrowserAsync(codeUrl).catch(() => toast('Could not open the code link.')); }} />
         ) : null}
         <Button
           kind="secondary"

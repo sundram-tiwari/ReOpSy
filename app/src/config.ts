@@ -1,9 +1,6 @@
 declare const process: { env: Record<string, string | undefined> };
 
-const env = (key: string): string | undefined => {
-  const v = process.env?.[key];
-  return v && v.trim() ? v.trim() : undefined;
-};
+const optional = (value: string | undefined): string | undefined => value?.trim() || undefined;
 
 export interface TopicConfig {
   slug: string;
@@ -56,17 +53,17 @@ export const config = {
   ] as TopicConfig[],
 
   /** Hosted web build; serves /overleaf.html for the native "Open in Overleaf" hand-off. */
-  webAppUrl: env('EXPO_PUBLIC_WEB_APP_URL') || 'https://reopsy-frontend.onrender.com',
-  legalBaseUrl: env('EXPO_PUBLIC_LEGAL_BASE_URL') || 'https://example.com/legal/',
+  webAppUrl: optional(process.env.EXPO_PUBLIC_WEB_APP_URL) || 'https://reopsy-frontend.onrender.com',
+  legalBaseUrl: optional(process.env.EXPO_PUBLIC_LEGAL_BASE_URL),
   /** Grievance officer contact (IT Rules 2021, Rule 3(2)). Set before launch. */
-  grievanceEmail: env('EXPO_PUBLIC_GRIEVANCE_EMAIL') || 'grievance@example.com',
-  takedownEmail: env('EXPO_PUBLIC_TAKEDOWN_EMAIL') || 'legal@example.com',
+  grievanceEmail: optional(process.env.EXPO_PUBLIC_GRIEVANCE_EMAIL),
+  takedownEmail: optional(process.env.EXPO_PUBLIC_TAKEDOWN_EMAIL),
   /** Shown in the app's copyright notice. Set to the registered author's full name. */
-  copyrightHolder: env('EXPO_PUBLIC_COPYRIGHT_HOLDER') || 'the ReOpSy author',
+  copyrightHolder: optional(process.env.EXPO_PUBLIC_COPYRIGHT_HOLDER) || 'the ReOpSy author',
 };
 
 export function topicLabel(slug: string): string {
-  return config.topics.find((t) => t.slug === slug)?.label || slug;
+  return slug === 'discovery' ? 'Discovery' : config.topics.find((t) => t.slug === slug)?.label || slug;
 }
 
 export function topicTerms(): Record<string, string> {

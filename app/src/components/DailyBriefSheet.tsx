@@ -7,7 +7,7 @@ import { Paper } from '../types';
 import { Button, Card, Sheet, T } from '../ui/kit';
 import { space } from '../ui/theme';
 
-export function DailyBriefSheet({ visible, today, topics, followed, isLive, generatedAt, onClose, onSource }: {
+export function DailyBriefSheet({ visible, today, topics, followed, isLive, generatedAt, onClose, onSource, topicLabelFor = topicLabel }: {
   visible: boolean;
   today: string;
   topics: Record<string, Paper[]>;
@@ -16,19 +16,23 @@ export function DailyBriefSheet({ visible, today, topics, followed, isLive, gene
   generatedAt: string | null;
   onClose: () => void;
   onSource: (url: string) => void;
+  topicLabelFor?: (id: string) => string;
 }) {
   const brief = useMemo(() => buildDailyBrief(topics, followed, today), [topics, followed, today]);
   const status = feedStatus(isLive ? 'live' : 'sample', generatedAt, today);
   const freshLabel = {
     sample: 'Sample feed · not a live update',
-    updated: 'Live feed updated today',
-    earlier: 'Live feed from an earlier update',
-    unknown: 'Last live update not verified',
+    updated: 'Research snapshot refreshed today',
+    earlier: 'Showing the last available research snapshot',
+    unknown: 'Last refresh not verified',
   }[status];
   return (
     <Sheet visible={visible} title="Research brief" onClose={onClose}>
       <View style={styles.content}>
         <T v="caption" tone="muted">{freshLabel}</T>
+        {isLive && generatedAt ? <T v="small" tone="muted">
+          {new Date(generatedAt).toLocaleString()} · arXiv and Crossref metadata. Some older reading-room examples may also appear on Today.
+        </T> : null}
         <T accessibilityRole="header" v="heading">
           {brief.today > 0
             ? `${brief.today} ${brief.today === 1 ? 'paper' : 'papers'} published today`
@@ -42,7 +46,7 @@ export function DailyBriefSheet({ visible, today, topics, followed, isLive, gene
         {brief.entries.map(({ paper, topic, published, finding }) => (
           <Card key={paper.id}>
             <View style={styles.paper}>
-              <T v="caption" tone="muted">{topicLabel(topic)} · {formatDay(published)}</T>
+              <T v="caption" tone="muted">{topicLabelFor(topic)} · {formatDay(published)}</T>
               <T v="heading" accessibilityRole="header">{paper.originalTitle}</T>
               {finding ? <T>{finding}</T> : <T tone="muted">No verified finding is available in this feed.</T>}
               {!!finding && !!paper.excerptLicense && <T v="caption" tone="muted">Source excerpt · {paper.excerptLicense}</T>}

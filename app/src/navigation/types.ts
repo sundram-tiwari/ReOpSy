@@ -1,11 +1,12 @@
 import { NavigatorScreenParams, useNavigation } from '@react-navigation/native';
 import { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import { PaperRef } from '../services/community';
+import type { PaperSource } from '../logic/readerSession';
 
 export type RootStackParamList = {
   Onboarding: undefined;
   Tabs: NavigatorScreenParams<TabParamList> | undefined;
-  Paper: { paperId: string; ref?: PaperRef };
+  Paper: { paperId: string; ref?: PaperRef; paperSource?: PaperSource };
   Recall: undefined;
   Circle: { circleId: string };
   Profile: { uid: string };
