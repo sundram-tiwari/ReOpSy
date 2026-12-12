@@ -1,9 +1,14 @@
+export type AbstractSource = 'arxiv' | 'pubmed' | 'crossref';
+export type AbstractSummaryKind = 'ai' | 'extractive';
+
 export interface Paper {
   id: string; // 'oa:W2741809807' | 'arxiv:2401.01234'
   originalTitle: string;
   catchyTitle: string;
   summary: string;
-  summaryBasis?: 'ai-selected-source-excerpt' | 'source-excerpt' | 'metadata';
+  summaryBasis?: 'ai-selected-source-excerpt' | 'source-excerpt' | 'metadata' | 'abstract';
+  summarySource?: AbstractSource;
+  summaryKind?: AbstractSummaryKind;
   excerptLicense?: string | null;
   authors: string[];
   source: string;

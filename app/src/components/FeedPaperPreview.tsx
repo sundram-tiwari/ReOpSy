@@ -32,8 +32,11 @@ export function FeedPaperPreview({
   const small = height / Math.max(1, fontScale) < 415;
   const tiny = height / Math.max(1, fontScale) < 275;
   const v = toCardView(paper, { serendipity });
-  const [excerptLabel, excerpt] = v.parts
-    ? v.parts.result ? ['Key finding', v.parts.result] : ['Research question', v.parts.problem || v.parts.approach || v.parts.limits]
+  const isAbstract = paper.summaryBasis === 'abstract';
+  const [excerptLabel, excerpt] = v.parts?.result ? [isAbstract ? 'Finding from the abstract' : 'Key finding', v.parts.result]
+    : v.parts?.problem ? ['Research question', v.parts.problem]
+    : v.parts?.approach ? ['Method', v.parts.approach]
+    : v.parts?.limits ? ['Limits', v.parts.limits]
     : [v.summaryIsPartial ? 'Abstract excerpt' : 'At a glance', v.summary];
   const lineHeight = small ? 20 : 24;
   const scale = Math.max(fontScale, 1);
@@ -75,7 +78,7 @@ export function FeedPaperPreview({
               </View>
             </View>
           ) : <View style={styles.spacer} />}
-          {v.aiWritten && !tiny && <T v="caption" tone="muted" numberOfLines={1} style={styles.disclosure}>AI summary · check before citing</T>}
+          {v.summaryBadge && (!tiny || isAbstract) && <T v="caption" tone="muted" numberOfLines={1} style={styles.disclosure}>{v.summaryBadge}</T>}
           {heart}
         </View>
         <View onTouchStart={cancelTap} style={[styles.actions, { borderTopColor: c.rule }]}>

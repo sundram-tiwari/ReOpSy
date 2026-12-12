@@ -14,11 +14,12 @@ const SELF_DEPOSIT = /\b(zenodo|figshare|researchgate|ssrn preprint server)\b/i;
 export function qualityGate(paper: Paper, currentYear: number, requiredTerms?: RegExp): GateReason | null {
   if (paper.year && paper.year > currentYear) return 'future_date';
   const summary = (typeof paper.summary === 'string' ? paper.summary : '').trim();
-  if (PLACEHOLDER.test(summary)) return 'placeholder_abstract';
+  if (paper.summaryBasis !== 'abstract' && PLACEHOLDER.test(summary)) return 'placeholder_abstract';
   // Metadata-only records deliberately have no abstract or model summary.
-  if (paper.summaryBasis !== 'metadata' && !paper.summaryParts && summary.split(/\s+/).filter(Boolean).length < 12) return 'too_short';
+  if (paper.summaryBasis !== 'metadata' && paper.summaryBasis !== 'abstract' && !paper.summaryParts && summary.split(/\s+/).filter(Boolean).length < 12) return 'too_short';
   if (paper.venue && SELF_DEPOSIT.test(paper.venue)) return 'self_deposit';
-  const evidence = paper.summaryBasis === 'metadata' || paper.summaryBasis === 'ai-selected-source-excerpt' ? '' : summary;
+  const evidence = paper.summaryBasis === 'metadata' || paper.summaryBasis === 'abstract' ||
+    paper.summaryBasis === 'ai-selected-source-excerpt' ? '' : summary;
   if (requiredTerms && !new RegExp(requiredTerms.source, requiredTerms.flags.replace(/[gy]/g, '')).test(`${paper.originalTitle} ${evidence}`)) return 'off_topic';
   return null;
 }

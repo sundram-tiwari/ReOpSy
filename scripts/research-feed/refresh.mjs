@@ -5,19 +5,21 @@ import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
 import { createHash, randomUUID } from 'node:crypto';
 import { setTimeout as sleep } from 'node:timers/promises';
-import { TOPIC_RULES, TOPICS, DISCOVERY_RULES, SOURCE_NAMES, DAY, arxivItems, fromCrossref, titleKey, validPaper, versionOf } from './sources.mjs';
+import { TOPIC_RULES, TOPICS, DISCOVERY_RULES, SOURCE_NAMES, arxivItems, fromCrossref, titleKey, validPaper, versionOf } from './sources.mjs';
+
+import { enrichCatalogTopics, selectViaLocalModel } from './abstract-briefs.mjs';
+import { arxivAbstracts } from './abstract-sources.mjs';
 
 export const PIPELINE = 'reopsy-public-research-v1';
 export const CATALOG_REPOSITORY_URL = 'https://raw.githubusercontent.com/sundram-tiwari/ReOpSy/main/app/public/research-feed.json';
 const MAX_PER_TOPIC = 24;
 const MIN_PER_TOPIC = 1;
-const SEARCH_DAYS = 60;
-const RETAIN_DAYS = 120;
+export const PUBLICATION_FLOOR = '2025-12-01';
+const RECENT_SCAN_MS = 60 * 86_400_000;
 const MAX_BYTES = 2_000_000;
 const OUTPUT = fileURLToPath(new URL('../../app/public/research-feed.json', import.meta.url));
 const CROSSFILTER = 'DOI,type,title,author,container-title,published-print,published-online,published,issued,update-to,updated-by';
 const utcDay = d => d.toISOString().slice(0, 10);
-const daysEarlier = (d, amount) => utcDay(new Date(+d - amount * DAY));
 const exec = promisify(execFile);
 
 function catalogHash(topics) {
@@ -96,8 +98,9 @@ export async function crossrefSearch(rule, minDay, today, get) {
   return response.message.items;
 }
 
-export async function fetchSources(now, get = publicGet, spacing = 450) {
-  const minDay = daysEarlier(now, SEARCH_DAYS), today = utcDay(now);
+export async function fetchSources(now, get = publicGet, spacing = 450, backfill = false) {
+  const recent = utcDay(new Date(+now - RECENT_SCAN_MS));
+  const minDay = backfill || recent < PUBLICATION_FLOOR ? PUBLICATION_FLOOR : recent, today = utcDay(now);
   const topical = Object.entries(TOPIC_RULES);
   const pool = Object.fromEntries(TOPICS.map(t => [t, []]));
   const crossrefRules = [...topical, ...DISCOVERY_RULES.map(rule => ['discovery', rule])];
@@ -115,16 +118,18 @@ export async function fetchSources(now, get = publicGet, spacing = 450) {
     search_query: `(${topical.map(([, r]) => r.arxiv).join(' OR ')}) AND submittedDate:[${start} TO ${end}]`,
     max_results: '100', sortBy: 'submittedDate', sortOrder: 'descending',
   });
-  let arXivOk = false;
+  let arXivOk = false, abstracts = new Map();
   try {
-    const buckets = arxivItems(await get(arxiv), minDay, today);
+    const xml = await get(arxiv);
+    const buckets = arxivItems(xml, minDay, today);
+    abstracts = arxivAbstracts(xml, {minDay, today});
     for (const [slug, papers] of Object.entries(buckets)) pool[slug].push(...papers);
     arXivOk = true;
   } catch {
     // Exact status is logged without exposing arbitrary remote response content.
     console.warn('arXiv could not be checked; retaining eligible arXiv entries from the last good catalog.');
   }
-  return { pool, arXivOk };
+  return { pool, arXivOk, abstracts };
 }
 
 const sameFormat = (a, b) => a.source === 'arxiv' && b.source === 'arxiv';
@@ -139,7 +144,7 @@ const precedence = (a, b) => {
 };
 
 export function buildCatalog({ pool, arXivOk }, previous, now) {
-  const today = utcDay(now), generatedAt = now.toISOString(), minRetained = daysEarlier(now, RETAIN_DAYS);
+  const today = utcDay(now), generatedAt = now.toISOString(), minRetained = PUBLICATION_FLOOR;
   if (previous) validateCatalog(previous, now);
   const used = new Set(), dois = new Set(), titles = new Set();
   const topics = Object.fromEntries(TOPICS.map(t => [t, []]));
@@ -197,11 +202,16 @@ export async function readCatalog(output) {
   return JSON.parse(str);
 }
 
-export async function refresh({ output = OUTPUT, now = new Date(), get = publicGet, spacing, dry = false } = {}) {
+export async function refresh({ output = OUTPUT, now = new Date(), get = publicGet, spacing, dry = false, select, backfill = false } = {}) {
   const previous = await readCatalog(output);
   if (previous) validateCatalog(previous, now);
-  const fetched = await fetchSources(now, get, spacing);
-  const { catalog, changed } = buildCatalog(fetched, previous, now);
+  const fetched = await fetchSources(now, get, spacing, backfill);
+  const base = buildCatalog(fetched, previous, now).catalog;
+  const topics = Object.fromEntries(TOPICS.map(topic=>[topic, [...base.topics[topic]]]));
+  const briefs = await enrichCatalogTopics(topics, previous, fetched.abstracts, select);
+  const digest = catalogHash(topics);
+  const changed = previous?.digest !== digest;
+  const catalog = changed ? validateCatalog({...base, topics, digest, generatedAt:now.toISOString()},now) : previous;
   if (changed && !dry) {
     const temp = resolve(dirname(output), `.${basename(output)}.${randomUUID()}.tmp`);
     try {
@@ -211,18 +221,18 @@ export async function refresh({ output = OUTPUT, now = new Date(), get = publicG
       await rm(temp, { force: true });
     }
   }
-  return { catalog, changed, arXivOk: fetched.arXivOk };
+  return { catalog, changed, arXivOk: fetched.arXivOk, briefs };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   try {
     const args = new Set(process.argv.slice(2));
-    if ([...args].some(a => !['--dry-run', '--check'].includes(a))) throw new Error('Unknown command argument');
+    if ([...args].some(a => !['--dry-run', '--check','--backfill'].includes(a))) throw new Error('Unknown command argument');
     const dry = args.has('--dry-run');
-    const { catalog, changed, arXivOk } = args.has('--check') ?
-      { catalog: validateCatalog(await readCatalog(OUTPUT)), changed: false } : await refresh({ dry });
+    const { catalog, changed, arXivOk, briefs } = args.has('--check') ?
+      { catalog: validateCatalog(await readCatalog(OUTPUT)), changed: false } : await refresh({ dry, backfill: args.has('--backfill'), select: process.env.REOPSY_LOCAL_MODEL === '1' ? selectViaLocalModel : undefined });
     const counts = Object.fromEntries(TOPICS.map(t => [t, catalog.topics[t].length]));
-    console.log(JSON.stringify({ changed, dry, generatedAt: catalog.generatedAt, counts, arXivChecked: arXivOk ?? null }, null, 2));
+    console.log(JSON.stringify({ changed, dry, generatedAt: catalog.generatedAt, counts, arXivChecked: arXivOk ?? null, abstractBriefs: briefs ?? null }, null, 2));
   } catch (error) {
     console.error(`Feed not published: ${error.message}`);
     process.exitCode = 1;

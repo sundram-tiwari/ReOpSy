@@ -19,6 +19,8 @@ export interface CardView {
   summary: string | null;
   summaryIsPartial: boolean;
   aiWritten: boolean;
+  summaryBadge: string | null;
+  summaryDisclosure: string | null;
   authorsLine: string;
   metaLine: string;
   chips: CardChip[];
@@ -81,6 +83,21 @@ function sourceLabel(paper: Paper): string {
   return paper.source || 'Source';
 }
 
+const abstractSourceLabels = { arxiv: 'arXiv', crossref: 'Crossref', pubmed: 'PubMed' };
+export function describeAbstractSummary(paper: Paper): { badge: string; disclosure: string } | null {
+  const source = paper.summarySource && abstractSourceLabels[paper.summarySource];
+  if (paper.summaryBasis !== 'abstract' || !source) return null;
+  if (paper.summaryKind === 'ai') return {
+    badge: `AI-selected · ${source} abstract`,
+    disclosure: `AI-selected abstract highlights · ${source}. Check the source before citing.`,
+  };
+  if (paper.summaryKind === 'extractive') return {
+    badge: `Abstract highlights · ${source}`,
+    disclosure: `Abstract highlights · ${source}. Open the source for context.`,
+  };
+  return null;
+}
+
 export function toCardView(paper: Paper, opts: { serendipity?: boolean } = {}): CardView {
   const originalTitle = cleanText(paper.originalTitle);
   const headline = cleanText(paper.headline || paper.catchyTitle || paper.originalTitle) || originalTitle;
@@ -113,6 +130,8 @@ export function toCardView(paper: Paper, opts: { serendipity?: boolean } = {}): 
     .filter(Boolean)
     .join(' · ');
 
+  const abstract = describeAbstractSummary(paper);
+  const aiWritten = paper.summaryBasis === 'abstract' ? paper.summaryKind === 'ai' : Boolean(parts || paper.headline);
   return {
     id: paper.id,
     headline,
@@ -120,7 +139,9 @@ export function toCardView(paper: Paper, opts: { serendipity?: boolean } = {}): 
     parts,
     summary,
     summaryIsPartial,
-    aiWritten: Boolean(parts || paper.headline),
+    aiWritten,
+    summaryBadge: abstract ? abstract.badge : aiWritten ? 'AI summary · check before citing' : null,
+    summaryDisclosure: abstract ? abstract.disclosure : aiWritten ? 'AI-written summary. Check the abstract before citing.' : null,
     authorsLine: formatAuthors(paper.authors, paper.authorCount),
     metaLine: meta,
     chips,

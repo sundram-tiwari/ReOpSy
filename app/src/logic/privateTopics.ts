@@ -131,7 +131,8 @@ export function privateTopicLabel(id: string, topics: readonly PrivateTopic[]): 
  */
 function matchScore(paper: Paper, query: string[]): number {
   const title = topicTokens(paper.originalTitle || '');
-  const summary = paper.summaryBasis === 'metadata' || paper.summaryBasis === 'ai-selected-source-excerpt' ||
+  const summary = paper.summaryBasis === 'metadata' || paper.summaryBasis === 'abstract' ||
+    paper.summaryBasis === 'ai-selected-source-excerpt' ||
     paper.summaryParts ? [] : topicTokens(typeof paper.summary === 'string' ? paper.summary : '');
   const required = new Set(query);
   const phrase = (tokens: string[]) => tokens.some((_, i) => query.every((word, j) => tokens[i + j] === word));
