@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-12T15:27:26.799Z",
-  "digest": "87a15530cfe4c3c62ae8fd3993b75d6a936cebc9fa592f0ab0c905ab9d842328",
+  "generatedAt": "2026-12-12T15:31:16.755Z",
+  "digest": "26a3acc41ab7232b1f89f19bb46ea9f8741ad2d93cb085e017243835b639099f",
   "topics": {
     "ai-mental-health": [
       {
@@ -1125,7 +1125,7 @@
         "openAccess": true,
         "summary": "Decentralized identity (DID) deployments remain fragmented across heterogeneous blockchains, so a verifier in one domain cannot… We propose CrossDID, a privacy-preserving and accountable framework for cross-chain DID and verifiable credential (VC) state…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
           "goal": "Decentralized identity (DID) deployments remain fragmented across heterogeneous blockchains, so a verifier in one domain cannot…",
           "method": "We propose CrossDID, a privacy-preserving and accountable framework for cross-chain DID and verifiable credential (VC) state…"
@@ -1160,7 +1160,7 @@
         "openAccess": true,
         "summary": "Web3 has evolved into a multi-chain ecosystem, yet identity and trust remain fragmented: verified users and reputable entities cannot… To address this gap, we present DIDBridge, a dynamic and verifiable framework for cross-chain identity governance that enables target…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
           "goal": "Web3 has evolved into a multi-chain ecosystem, yet identity and trust remain fragmented: verified users and reputable entities cannot…",
           "method": "To address this gap, we present DIDBridge, a dynamic and verifiable framework for cross-chain identity governance that enables target…"
@@ -1222,7 +1222,7 @@
         "openAccess": true,
         "summary": "Blockchain-based services rely on oracles to incorporate external information into on-chain execution. In this paper, we evaluate C-LLM, a representative LLM-based oracle, under scenarios in which malicious nodes generate factually…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
           "goal": "Blockchain-based services rely on oracles to incorporate external information into on-chain execution.",
           "method": "In this paper, we evaluate C-LLM, a representative LLM-based oracle, under scenarios in which malicious nodes generate factually…"
@@ -1911,6 +1911,29 @@
         }
       },
       {
+        "id": "doi:10.11648/j.ajset.20261104.42",
+        "originalTitle": "Secure Transmission of Text, Audio, Images and Video over a WDM Optical Channel with AES-GCM Encryption Using Extended-Length Quantum Key Distribution BB8",
+        "catchyTitle": "Secure Transmission of Text, Audio, Images and Video over a WDM Optical Channel with AES-GCM Encryption Using Extended-Length Quantum Key Distribution BB8",
+        "authors": [
+          "Mparany Randriamihajarison",
+          "Tianandrasana Rajaonarison",
+          "Radiarisainana Rakotondramanana"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.11648/j.ajset.20261104.42",
+        "venue": "American Journal of Science, Engineering and Technology",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.11648/j.ajset.20261104.42",
+        "published": "2026-12-09",
+        "summary": "Crossref publication record, dated 2026-12-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
         "id": "arxiv:2612.12420",
         "originalTitle": "Conditional disclosure of secrets with polynomial randomness and quantum communication",
         "catchyTitle": "Conditional disclosure of secrets with polynomial randomness and quantum communication",
@@ -1933,7 +1956,7 @@
         "openAccess": true,
         "summary": "In the conditional disclosure of secrets (CDS) setting, two players, Alice and Bob, jointly control the disclosure of a secret to a… In this article, we give an exposition of a recent AI-driven breakthrough showing that every function can be implemented in the CDS…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
           "goal": "In the conditional disclosure of secrets (CDS) setting, two players, Alice and Bob, jointly control the disclosure of a secret to a…",
           "method": "In this article, we give an exposition of a recent AI-driven breakthrough showing that every function can be implemented in the CDS…"
@@ -1962,7 +1985,7 @@
         "openAccess": true,
         "summary": "Over the last decade, there has been a significant rise in online transactions, e-commerce activities and digital communication. This has questioned the security of sensitive information such as PINs, credit card numbers, etc. being exchanged over the public…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
           "goal": "Over the last decade, there has been a significant rise in online transactions, e-commerce activities and digital communication.",
           "method": "This has questioned the security of sensitive information such as PINs, credit card numbers, etc. being exchanged over the public…"
@@ -2334,32 +2357,6 @@
           "goal": "High-clock-rate operation is a major practical advantage of differential-phase-shift quantum key distribution (DPS QKD).",
           "finding": "For nearest-neighbor correlations, our numerical results indicate megabit-scale secret-key generation per hour over tens of kilometers."
         }
-      },
-      {
-        "id": "doi:10.1007/s11128-026-05423-7",
-        "originalTitle": "Quantum homomorphic encryption with (k,n) threshold secret sharing via quantum teleportation",
-        "catchyTitle": "Quantum homomorphic encryption with (k,n) threshold secret sharing via quantum teleportation",
-        "authors": [
-          "Chunliu Cai",
-          "Cheng Zhang",
-          "Feng Liu",
-          "Huige Li",
-          "Sibo Huang",
-          "Jing Li"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1007/s11128-026-05423-7",
-        "venue": "Quantum Information Processing",
-        "pdfUrl": null,
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1007/s11128-026-05423-7",
-        "published": "2026-12-04",
-        "summary": "Crossref publication record, dated 2026-12-04. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "surveillance-anomaly-detection": [
@@ -2611,7 +2608,7 @@
         "openAccess": true,
         "summary": "In embedding-based video anomaly detection (VAD), normal clips can have high similarity to anomalous descriptions, an anomaly bias… To address these limitations, we propose Visual Intrinsic Distribution Estimation (VIDE), a training-free framework that adapts…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
           "goal": "In embedding-based video anomaly detection (VAD), normal clips can have high similarity to anomalous descriptions, an anomaly bias…",
           "method": "To address these limitations, we propose Visual Intrinsic Distribution Estimation (VIDE), a training-free framework that adapts…"
@@ -3554,12 +3551,12 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-12T15:27:26.799Z",
+      "latestFetchedAt": "2026-12-12T15:31:16.755Z",
       "paperCount": 75
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-12T15:27:26.799Z",
+      "latestFetchedAt": "2026-12-12T15:31:16.755Z",
       "paperCount": 56
     }
   ]
