@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-12T15:31:16.755Z",
-  "digest": "26a3acc41ab7232b1f89f19bb46ea9f8741ad2d93cb085e017243835b639099f",
+  "generatedAt": "2026-12-13T05:37:31.537Z",
+  "digest": "634c0b7cbec61dd250b9164a1a84561b471adfc371eb59f4487ce8c64952bebf",
   "topics": {
     "ai-mental-health": [
       {
@@ -1312,7 +1312,7 @@
         "openAccess": true,
         "summary": "Datasets and machine learning (ML) models are often exchanged between organizations that do not fully trust each other. We propose a structure-aware Merkle tree that follows the artifact's own structure: tabular datasets are hashed column by column and…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
           "goal": "Datasets and machine learning (ML) models are often exchanged between organizations that do not fully trust each other.",
           "method": "We propose a structure-aware Merkle tree that follows the artifact's own structure: tabular datasets are hashed column by column and…"
@@ -1797,12 +1797,12 @@
         "published": "2026-12-10",
         "status": "preprint",
         "openAccess": true,
-        "summary": "Integrated photonics provides a promising platform for compact, robust, and scalable quantum key distribution (QKD) systems. In this work, we introduce a framework that enables the evaluation of components in chip-based QKD.",
+        "summary": "In this work, we introduce a framework that enables the evaluation of components in chip-based QKD. The framework combines device-level electromagnetic simulations with system-level compact modeling to characterize device…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
-          "goal": "Integrated photonics provides a promising platform for compact, robust, and scalable quantum key distribution (QKD) systems.",
-          "method": "In this work, we introduce a framework that enables the evaluation of components in chip-based QKD."
+          "goal": "In this work, we introduce a framework that enables the evaluation of components in chip-based QKD.",
+          "method": "The framework combines device-level electromagnetic simulations with system-level compact modeling to characterize device…"
         }
       },
       {
@@ -2573,12 +2573,12 @@
         "published": "2026-11-25",
         "status": "preprint",
         "openAccess": true,
-        "summary": "Video anomaly understanding (VAU) requires reasoning about event progression, interactions, and the contextual conditions that… In this paper, we present EvoVAU, a framework that evolves a reusable tool library for a frozen video solver.",
+        "summary": "In this paper, we present EvoVAU, a framework that evolves a reusable tool library for a frozen video solver. Using a small development set, EvoVAU alternates tool refinement with candidate evaluation and selection.",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
-          "goal": "Video anomaly understanding (VAU) requires reasoning about event progression, interactions, and the contextual conditions that…",
-          "method": "In this paper, we present EvoVAU, a framework that evolves a reusable tool library for a frozen video solver."
+          "goal": "In this paper, we present EvoVAU, a framework that evolves a reusable tool library for a frozen video solver.",
+          "method": "Using a small development set, EvoVAU alternates tool refinement with candidate evaluation and selection."
         }
       },
       {
@@ -3007,6 +3007,30 @@
       }
     ],
     "discovery": [
+      {
+        "id": "doi:10.48175/ijarsct-41823",
+        "originalTitle": "Deep Learning-Based Fake News Detection Using Natural Language Processing",
+        "catchyTitle": "Deep Learning-Based Fake News Detection Using Natural Language Processing",
+        "authors": [
+          "Prof. Ashmita Ghongade, Shrikant Panchagade",
+          "Pawan Bhasme, Ram Deshpande",
+          "Sameer Khadse, Swapnil Kumbhare",
+          "Vaibhav Gadkari"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.48175/ijarsct-41823",
+        "venue": "International Journal of Advanced Research in Science Communication and Technology",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.48175/ijarsct-41823",
+        "published": "2026-12-13",
+        "summary": "Crossref publication record, dated 2026-12-13. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
       {
         "id": "doi:10.2196/99795",
         "originalTitle": "Dataset-Specific Linguistic Correlates of COVID-19 Misinformation on Twitter: Leakage-Controlled Machine Learning Analysis of Fake News, Nonfake News, and Official Public Health Communication",
@@ -3524,39 +3548,18 @@
         "doi": "10.69888/ftsis.2026.000668",
         "published": "2026-03-07",
         "summary": "Crossref publication record, dated 2026-03-07. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.22214/ijraset.2026.77345",
-        "originalTitle": "Detection and Classification of Fake News Using Natural Language Processing and Deep Learning",
-        "catchyTitle": "Detection and Classification of Fake News Using Natural Language Processing and Deep Learning",
-        "authors": [
-          "Dr. P. K. Sharma"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.22214/ijraset.2026.77345",
-        "venue": "International Journal for Research in Applied Science and Engineering Technology",
-        "pdfUrl": null,
-        "topics": [
-          "discovery"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.22214/ijraset.2026.77345",
-        "published": "2026-02-28",
-        "summary": "Crossref publication record, dated 2026-02-28. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ]
   },
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-12T15:31:16.755Z",
+      "latestFetchedAt": "2026-12-13T05:37:31.537Z",
       "paperCount": 75
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-12T15:31:16.755Z",
+      "latestFetchedAt": "2026-12-13T05:37:31.537Z",
       "paperCount": 56
     }
   ]
