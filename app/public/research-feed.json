@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-13T05:37:31.537Z",
-  "digest": "634c0b7cbec61dd250b9164a1a84561b471adfc371eb59f4487ce8c64952bebf",
+  "generatedAt": "2026-12-15T11:25:17.777Z",
+  "digest": "ccb9d076a7435fd790eb7ea3a111a792037b190c45b72ddee36e26f13d8e2cfc",
   "topics": {
     "ai-mental-health": [
       {
@@ -889,6 +889,126 @@
     ],
     "blockchain": [
       {
+        "id": "doi:10.1145/3856305",
+        "originalTitle": "Smart Contract Termination in Blockchain Systems: Kill Switches, Emergency Stops, Pausing, and Halting Mechanisms",
+        "catchyTitle": "Smart Contract Termination in Blockchain Systems: Kill Switches, Emergency Stops, Pausing, and Halting Mechanisms",
+        "authors": [
+          "Luca Olivieri",
+          "Luca Pasetto",
+          "Luca Negrini",
+          "Pietro Ferrara"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3856305",
+        "venue": "Distributed Ledger Technologies: Research and Practice",
+        "pdfUrl": null,
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1145/3856305",
+        "published": "2026-12-15",
+        "summary": "Crossref publication record, dated 2026-12-15. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.20305",
+        "originalTitle": "A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection",
+        "catchyTitle": "A Lightweight Blockchain-Assisted Trust-Aware Federated Learning Framework for IoT Intrusion Detection",
+        "authors": [
+          "Chen Yuyin",
+          "Mohammad Riyaz Belgaum",
+          "Saad Ahmed Sazan",
+          "Mahdi H. Miraz"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.20305v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.20305v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": "10.47852/bonviewaia620211655",
+        "published": "2026-12-12",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Federated intrusion detection for Internet of Things (IoT) environments must address heterogeneous client data, malicious updates…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Federated intrusion detection for Internet of Things (IoT) environments must address heterogeneous client data, malicious updates…"
+        }
+      },
+      {
+        "id": "arxiv:2612.17901",
+        "originalTitle": "Semantics and Hoare Logic for Gas-Aware Recursive Smart Contracts",
+        "catchyTitle": "Semantics and Hoare Logic for Gas-Aware Recursive Smart Contracts",
+        "authors": [
+          "Xiang Li",
+          "Xin Sun",
+          "Piotr Kulicki",
+          "Mirek Sopek"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.17901v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.17901v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-11",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "We develop denotational and operational semantics and a Hoare logic for a variant of TinySol, a core calculus for Solidity smart… The Hoare logic features separate normal and exceptional postconditions, and we prove its soundness and relative completeness using…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "We develop denotational and operational semantics and a Hoare logic for a variant of TinySol, a core calculus for Solidity smart…",
+          "method": "The Hoare logic features separate normal and exceptional postconditions, and we prove its soundness and relative completeness using…"
+        }
+      },
+      {
+        "id": "arxiv:2612.18628",
+        "originalTitle": "ZOLTRAAK-SC: Adversarial Robustness of ML-Based Detection of Malicious Smart Contracts",
+        "catchyTitle": "ZOLTRAAK-SC: Adversarial Robustness of ML-Based Detection of Malicious Smart Contracts",
+        "authors": [
+          "Samy Bettaieb",
+          "Charles-Henry Bertrand Van Ouytsel",
+          "Simon Queyrut",
+          "Etienne Rivière",
+          "Valerio Schiavoni"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.18628v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.18628v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-11",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Millions of contracts are deployed on Ethereum every month, and some are malicious by design, e.g., to support rug pulls, phishing, or… We present ZOLTRAAK-SC, an adversarial evaluation framework for ML-based detectors of malicious smart contracts.",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Millions of contracts are deployed on Ethereum every month, and some are malicious by design, e.g., to support rug pulls, phishing, or…",
+          "method": "We present ZOLTRAAK-SC, an adversarial evaluation framework for ML-based detectors of malicious smart contracts."
+        }
+      },
+      {
         "id": "arxiv:2612.16180",
         "originalTitle": "Digital Transformation of Blockchain Technology Through Design Science Research in Information Systems",
         "catchyTitle": "Digital Transformation of Blockchain Technology Through Design Science Research in Information Systems",
@@ -1499,140 +1619,160 @@
           "goal": "In industrial prescriptive maintenance, an equipment supplier's model may recommend an intervention that a plant schedules, a…",
           "method": "On a four-organization Hyperledger Fabric testbed using a public engine benchmark, this stopped all nine contested or mis-operated…"
         }
-      },
-      {
-        "id": "arxiv:2611.31929",
-        "originalTitle": "Shuttle: Dependency-Attributed Workflow Evolution for Smart Contract Auditing",
-        "catchyTitle": "Shuttle: Dependency-Attributed Workflow Evolution for Smart Contract Auditing",
-        "authors": [
-          "Yue Xue",
-          "Yi Rong",
-          "Ziqiao Kong",
-          "Ronghui Gu",
-          "Dan She",
-          "Yuannan Yang",
-          "Zhiju Yang",
-          "Yuqiang Sun"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2611.31929v2",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2611.31929v2",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-11-24",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "In LLM-based smart contract auditing, detection quality depends on both model capability and workflow design. We present Shuttle, a constrained workflow-evolution system, and LucidScan, the auditing framework it evolves.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "In LLM-based smart contract auditing, detection quality depends on both model capability and workflow design.",
-          "method": "We present Shuttle, a constrained workflow-evolution system, and LucidScan, the auditing framework it evolves."
-        }
-      },
-      {
-        "id": "arxiv:2611.32389",
-        "originalTitle": "AgentBank: Banking on Blockchain Agentic Payments",
-        "catchyTitle": "AgentBank: Banking on Blockchain Agentic Payments",
-        "authors": [
-          "Yuexin Xiang",
-          "Martin Perešíni",
-          "Yuchen Lei",
-          "Yuquan Li",
-          "Yuanzhe Zhang",
-          "Andreas Deppeler",
-          "Tsz Hon Yuen",
-          "Shiping Chen",
-          "Qin Wang",
-          "Burkhard Stiller"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2611.32389v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2611.32389v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-11-24",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "AI agents increasingly pay for data and computation through protocols such as x402 and AP2, but individually funded wallets idle and… We present AgentBank, a smart-contract banking layer that lets agents spend bank liabilities under owner-issued mandates and on-chain…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "AI agents increasingly pay for data and computation through protocols such as x402 and AP2, but individually funded wallets idle and…",
-          "method": "We present AgentBank, a smart-contract banking layer that lets agents spend bank liabilities under owner-issued mandates and on-chain…"
-        }
-      },
-      {
-        "id": "arxiv:2611.33019",
-        "originalTitle": "Blockchain-IoT Convergence for Spatiotemporal Data Systems: Challenges, Solutions, and Research Gaps",
-        "catchyTitle": "Blockchain-IoT Convergence for Spatiotemporal Data Systems: Challenges, Solutions, and Research Gaps",
-        "authors": [
-          "Natalia Chaudhry",
-          "Muhammad Murtaza Yousaf"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2611.33019v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2611.33019v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-11-24",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Blockchain in conjunction with the Internet of Things (IoT) is changing the management of spatiotemporal data in a way that has never…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Blockchain in conjunction with the Internet of Things (IoT) is changing the management of spatiotemporal data in a way that has never…"
-        }
-      },
-      {
-        "id": "arxiv:2611.33413",
-        "originalTitle": "How Many Keys Must a Quantum Computer Break to Take Over a Blockchain? A Quantum Nakamoto Coefficient for Fifteen Proof-of-Stake Networks",
-        "catchyTitle": "How Many Keys Must a Quantum Computer Break to Take Over a Blockchain? A Quantum Nakamoto Coefficient for Fifteen Proof-of-Stake Networks",
-        "authors": [
-          "Seyyed Mohammad Hassan Halataei"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2611.33413v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2611.33413v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-11-24",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Blockchains that run on proof of stake, among them Ethereum and Solana, are secured by a vote: a transaction becomes irreversible once…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Blockchains that run on proof of stake, among them Ethereum and Solana, are secured by a vote: a transaction becomes irreversible once…"
-        }
       }
     ],
     "quantum-communication": [
+      {
+        "id": "arxiv:2612.22251",
+        "originalTitle": "QAHR: QBER-Budgeted Online Routing in Hybrid-QKD Networks",
+        "catchyTitle": "QAHR: QBER-Budgeted Online Routing in Hybrid-QKD Networks",
+        "authors": [
+          "Suvajyoti Biswas",
+          "Neel Kanth Kundu",
+          "Pankaj Kumar"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.22251v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.22251v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-14",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Hybrid Quantum Key Distribution (QKD) networks combine trusted-relay (TR), entanglement-swapping repeater (REP), and optical-bypass…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Hybrid Quantum Key Distribution (QKD) networks combine trusted-relay (TR), entanglement-swapping repeater (REP), and optical-bypass…"
+        }
+      },
+      {
+        "id": "arxiv:2612.22827",
+        "originalTitle": "Non-idealities and Multiparameter Estimation in Quantum Network Tomography",
+        "catchyTitle": "Non-idealities and Multiparameter Estimation in Quantum Network Tomography",
+        "authors": [
+          "Athira Kalavampara Raghunadhan",
+          "Matheus Guedes De Andrade",
+          "Don Towsley",
+          "Indrakshi Dey",
+          "Daniel Kilper",
+          "Nicola Marchetti"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.22827v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.22827v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-14",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Quantum network tomography (QNT) estimates internal network parameters from measurements at accessible monitor nodes. We develop a two-step protocol for monitors with different calibrated memory rates and intermediate nodes with a common unknown rate.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Quantum network tomography (QNT) estimates internal network parameters from measurements at accessible monitor nodes.",
+          "method": "We develop a two-step protocol for monitors with different calibrated memory rates and intermediate nodes with a common unknown rate."
+        }
+      },
+      {
+        "id": "doi:10.1038/s41534-026-01442-5",
+        "originalTitle": "Fault-tolerant measurement-device-independent quantum key distribution with noisy non-Gaussian error correction",
+        "catchyTitle": "Fault-tolerant measurement-device-independent quantum key distribution with noisy non-Gaussian error correction",
+        "authors": [
+          "Zhiyue Zuo",
+          "Stefano Pirandola"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1038/s41534-026-01442-5",
+        "venue": "npj Quantum Information",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1038/s41534-026-01442-5",
+        "published": "2026-12-14",
+        "summary": "Crossref publication record, dated 2026-12-14. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.20900",
+        "originalTitle": "Optimal interferometer delays for key rate estimation in high-dimensional QKD",
+        "catchyTitle": "Optimal interferometer delays for key rate estimation in high-dimensional QKD",
+        "authors": [
+          "Roman Solař",
+          "Matej Pivoluska",
+          "Marcus Huber",
+          "Florian Kanitschar"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.20900v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.20900v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-13",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "High-dimensional quantum systems offer attractive theoretical advantages, including improved noise tolerance and potentially higher… We show that useful high-dimensional QKD does not require anything close to full high-dimensional tomography.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "High-dimensional quantum systems offer attractive theoretical advantages, including improved noise tolerance and potentially higher…",
+          "finding": "We show that useful high-dimensional QKD does not require anything close to full high-dimensional tomography."
+        }
+      },
+      {
+        "id": "arxiv:2612.18752",
+        "originalTitle": "Postprocessing of Trojan-Horse Back-Reflections in High-Dimensional Time-Bin Quantum Key Distribution",
+        "catchyTitle": "Postprocessing of Trojan-Horse Back-Reflections in High-Dimensional Time-Bin Quantum Key Distribution",
+        "authors": [
+          "Beatriz Lopes da Costa",
+          "Carlos Andres Melo Luna",
+          "Karin Burger",
+          "Fabian Steinlechner",
+          "Christopher Spiess"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.18752v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.18752v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-11",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "High-dimensional quantum states are a promising resource for quantum key distribution (QKD), offering increased secure key rates and… We propose countermeasures to mitigate Trojan-horse attacks in time-bin setups.",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "High-dimensional quantum states are a promising resource for quantum key distribution (QKD), offering increased secure key rates and…",
+          "method": "We propose countermeasures to mitigate Trojan-horse attacks in time-bin setups."
+        }
+      },
       {
         "id": "doi:10.1088/1402-4896/aebf04",
         "originalTitle": "Quantum teleportation in a noisy Bell pair quantum channel",
@@ -1694,9 +1834,9 @@
         ],
         "source": "arxiv",
         "year": 2026,
-        "url": "https://arxiv.org/abs/2612.16409v1",
+        "url": "https://arxiv.org/abs/2612.16409v2",
         "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.16409v1",
+        "pdfUrl": "https://arxiv.org/pdf/2612.16409v2",
         "topics": [
           "quantum-communication"
         ],
@@ -2196,170 +2336,114 @@
           "goal": "Twin-field quantum key distribution replaces the linear loss scaling of direct transmission with a square-root law by interfering two…",
           "finding": "These results demonstrate that the twin-field advantage extends to continuous-variable quantum cryptography."
         }
-      },
-      {
-        "id": "arxiv:2612.09687",
-        "originalTitle": "Modeling continuous variable quantum key distribution over space-division multiplexed multicore fibers",
-        "catchyTitle": "Modeling continuous variable quantum key distribution over space-division multiplexed multicore fibers",
-        "authors": [
-          "Ivana Gasulla",
-          "Francisco Javier Fraile-Pelaez",
-          "José Capmany"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.09687v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.09687v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-06",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "We extend a crosstalk aware model of space division multiplexed quantum key distribution in multicore fibers, previously developed for…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "We extend a crosstalk aware model of space division multiplexed quantum key distribution in multicore fibers, previously developed for…"
-        }
-      },
-      {
-        "id": "arxiv:2612.09938",
-        "originalTitle": "QNSat: A Discrete-Event Simulator for Satellite Quantum Networks with Orbital Dynamics and a Full Classical Network Stack",
-        "catchyTitle": "QNSat: A Discrete-Event Simulator for Satellite Quantum Networks with Orbital Dynamics and a Full Classical Network Stack",
-        "authors": [
-          "Joan A. Ruiz-de-Azua",
-          "Gerard García",
-          "Antoine Quetineau",
-          "Roger Méndez",
-          "Paula Martínez",
-          "Umberto Paganelli",
-          "Anna C. Gravenhorst",
-          "David F. Marín",
-          "Pol Gálvez"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.09938v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.09938v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-06",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "We present QNSat, a discrete-event simulator for satellite quantum networks built as an extension of DSS-SIM on ns-3.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "method": "We present QNSat, a discrete-event simulator for satellite quantum networks built as an extension of DSS-SIM on ns-3."
-        }
-      },
-      {
-        "id": "arxiv:2612.11843",
-        "originalTitle": "Hidden side-channels in Decoy-State Quantum Key Distribution",
-        "catchyTitle": "Hidden side-channels in Decoy-State Quantum Key Distribution",
-        "authors": [
-          "Yu Hao Lin",
-          "Wen-Bin Luo",
-          "Hoi-Kwong Lo"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.11843v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.11843v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-06",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "The decoy-state method is central to practical quantum key distribution with weak coherent pulses.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "method": "The decoy-state method is central to practical quantum key distribution with weak coherent pulses."
-        }
-      },
-      {
-        "id": "arxiv:2612.08866",
-        "originalTitle": "Adaptive mitigation of non-Kolmogorov atmospheric turbulence in free-space biphoton quantum communication",
-        "catchyTitle": "Adaptive mitigation of non-Kolmogorov atmospheric turbulence in free-space biphoton quantum communication",
-        "authors": [
-          "Vikas Kumar Prajapati",
-          "Aviral Kumar Pandey",
-          "Ravi Kama Pandey",
-          "Manoj Kumar Mishra",
-          "Devendra Kumar Mishra"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.08866v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.08866v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-05",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "We study this effect in a generalized non-Kolmogorov atmospheric turbulence channel and how the distortion can be mitigated by using… In free-space quantum communication, secure and efficient communication is achieved by using entangled photon pairs…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "We study this effect in a generalized non-Kolmogorov atmospheric turbulence channel and how the distortion can be mitigated by using…",
-          "method": "In free-space quantum communication, secure and efficient communication is achieved by using entangled photon pairs…"
-        }
-      },
-      {
-        "id": "arxiv:2612.07228",
-        "originalTitle": "Differential-phase-shift QKD with correlated sources characterized by vacuum-state emission probabilities",
-        "catchyTitle": "Differential-phase-shift QKD with correlated sources characterized by vacuum-state emission probabilities",
-        "authors": [
-          "Akihiro Mizutani",
-          "Guillermo Currás-Lorenzo",
-          "Álvaro Navarrete",
-          "Margarida Pereira"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.07228v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.07228v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-04",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "High-clock-rate operation is a major practical advantage of differential-phase-shift quantum key distribution (DPS QKD). For nearest-neighbor correlations, our numerical results indicate megabit-scale secret-key generation per hour over tens of kilometers.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "High-clock-rate operation is a major practical advantage of differential-phase-shift quantum key distribution (DPS QKD).",
-          "finding": "For nearest-neighbor correlations, our numerical results indicate megabit-scale secret-key generation per hour over tens of kilometers."
-        }
       }
     ],
     "surveillance-anomaly-detection": [
+      {
+        "id": "arxiv:2612.19716",
+        "originalTitle": "FlexVAD: Flexible Video Anomaly Detection with a Mixture of Anomaly Experts",
+        "catchyTitle": "FlexVAD: Flexible Video Anomaly Detection with a Mixture of Anomaly Experts",
+        "authors": [
+          "Xiaohao Peng",
+          "Bingcan Chen",
+          "Chong Wang",
+          "Jiazhen Xu",
+          "Yuanbin Qian",
+          "Bolin Zhang",
+          "Jiangbo Qian"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.19716v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.19716v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-12",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Video anomaly detection (VAD) in real-world scenarios faces significant challenges… To this end, we propose FlexVAD, a novel weakly supervised framework that unifies generalization and specialization through effective…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Video anomaly detection (VAD) in real-world scenarios faces significant challenges…",
+          "method": "To this end, we propose FlexVAD, a novel weakly supervised framework that unifies generalization and specialization through effective…"
+        }
+      },
+      {
+        "id": "arxiv:2612.19737",
+        "originalTitle": "Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection",
+        "catchyTitle": "Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection",
+        "authors": [
+          "Zhanjie Wu",
+          "Mingpi Tan",
+          "Haowei Liu",
+          "Mengjingcheng Mo",
+          "Changjiang Kuang",
+          "Shuang Li",
+          "Jiaxu Leng",
+          "Xinbo Gao"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.19737v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.19737v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-12",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Existing methods based on traditional Multiple Instance Learning (MIL) typically focus on identifying the most salient anomalous… Weakly supervised fine-grained video anomaly detection (WS-FVAD) aims to temporally localize anomalous events and identify their…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Existing methods based on traditional Multiple Instance Learning (MIL) typically focus on identifying the most salient anomalous…",
+          "method": "Weakly supervised fine-grained video anomaly detection (WS-FVAD) aims to temporally localize anomalous events and identify their…"
+        }
+      },
+      {
+        "id": "arxiv:2612.20127",
+        "originalTitle": "SceneVAU-Bench: Benchmarking Scene-Specific Video Anomaly Understanding",
+        "catchyTitle": "SceneVAU-Bench: Benchmarking Scene-Specific Video Anomaly Understanding",
+        "authors": [
+          "Furkan Mumcu",
+          "Lokman Bekit",
+          "Nghia T. Nguyen",
+          "Michael J. Jones",
+          "Anoop Cherian",
+          "Yasin Yilmaz"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.20127v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.20127v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-12",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Video Anomaly Detection (VAD) has gained significant attention with the emergence of Large Language Models (LLMs) and Multimodal Large… To address these limitations, we introduce SceneVAU-Bench, a benchmark for scene-specific Video Anomaly Understanding (VAU).",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Video Anomaly Detection (VAD) has gained significant attention with the emergence of Large Language Models (LLMs) and Multimodal Large…",
+          "method": "To address these limitations, we introduce SceneVAU-Bench, a benchmark for scene-specific Video Anomaly Understanding (VAU)."
+        }
+      },
       {
         "id": "arxiv:2612.09472",
         "originalTitle": "Seeing Together, Reasoning Apart: Decoupled Key-Value Construction for Training-Free Video Anomaly Detection",
@@ -2931,79 +3015,6 @@
         "doi": "10.1038/s41598-026-42823-2",
         "published": "2026-03-04",
         "summary": "Crossref publication record, dated 2026-03-04. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.3390/technologies14020085",
-        "originalTitle": "Contamination-Reduced Multi-View Reconstruction for Graph Anomaly Detection",
-        "catchyTitle": "Contamination-Reduced Multi-View Reconstruction for Graph Anomaly Detection",
-        "authors": [
-          "Qiang Li",
-          "Peng Zhang",
-          "Qingfeng Tan"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.3390/technologies14020085",
-        "venue": "Technologies",
-        "pdfUrl": null,
-        "topics": [
-          "surveillance-anomaly-detection"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.3390/technologies14020085",
-        "published": "2026-02-01",
-        "summary": "Crossref publication record, dated 2026-02-01. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1109/iceic69189.2026.11386302",
-        "originalTitle": "View Fusion Based Zero-shot Multi-view Anomaly Detection",
-        "catchyTitle": "View Fusion Based Zero-shot Multi-view Anomaly Detection",
-        "authors": [
-          "Geonwoo Kim",
-          "Jimin Roh",
-          "Jaejung Yoon",
-          "Sukju Kang"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1109/iceic69189.2026.11386302",
-        "venue": "2026 International Conference on Electronics, Information, and Communication (ICEIC)",
-        "pdfUrl": null,
-        "topics": [
-          "surveillance-anomaly-detection"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1109/iceic69189.2026.11386302",
-        "published": "2026-01-18",
-        "summary": "Crossref publication record, dated 2026-01-18. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.29284/ijasis.12.1.2026.83-103",
-        "originalTitle": "A Hybrid Deep Learning Framework for Multi-Camera Object Tracking and Anomaly Detection in Surveillance",
-        "catchyTitle": "A Hybrid Deep Learning Framework for Multi-Camera Object Tracking and Anomaly Detection in Surveillance",
-        "authors": [
-          "M. Mohan",
-          "K. Sivakami",
-          "A. Nesarani",
-          "A. Roopasree",
-          "Arun G",
-          "K. Kalpana"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.29284/ijasis.12.1.2026.83-103",
-        "venue": "INTERNATIONAL JOURNAL OF ADVANCES IN SIGNAL AND IMAGE SCIENCES",
-        "pdfUrl": null,
-        "topics": [
-          "surveillance-anomaly-detection"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.29284/ijasis.12.1.2026.83-103",
-        "published": "2026-01-15",
-        "summary": "Crossref publication record, dated 2026-01-15. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "discovery": [
@@ -3554,13 +3565,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-13T05:37:31.537Z",
-      "paperCount": 75
+      "latestFetchedAt": "2026-12-15T11:25:17.777Z",
+      "paperCount": 74
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-13T05:37:31.537Z",
-      "paperCount": 56
+      "latestFetchedAt": "2026-12-15T11:25:17.777Z",
+      "paperCount": 57
     }
   ]
 }
