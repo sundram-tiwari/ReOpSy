@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-15T11:25:17.777Z",
-  "digest": "ccb9d076a7435fd790eb7ea3a111a792037b190c45b72ddee36e26f13d8e2cfc",
+  "generatedAt": "2026-12-16T06:58:05.861Z",
+  "digest": "64fe429f71393195b9028966d02221b720205bf4b41eb8a657b7cc821eadb9eb",
   "topics": {
     "ai-mental-health": [
       {
@@ -528,6 +528,28 @@
         "summary": "Crossref publication record, dated 2026-11-18. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       },
       {
+        "id": "doi:10.59261/jequi.v8i5.441",
+        "originalTitle": "Multimodal Hybrid Deep Learning for the Detection of Autism Spectrum Disorder (ASD) Using Eye-Tracking Data",
+        "catchyTitle": "Multimodal Hybrid Deep Learning for the Detection of Autism Spectrum Disorder (ASD) Using Eye-Tracking Data",
+        "authors": [
+          "Citra Wanodya Prameswari",
+          "Erwin Budi Setiawan"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.59261/jequi.v8i5.441",
+        "venue": "Equivalent: Jurnal Ilmiah Sosial Teknik",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.59261/jequi.v8i5.441",
+        "published": "2026-11-05",
+        "summary": "Crossref publication record, dated 2026-11-05. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
         "id": "doi:10.23960/komputasi.v14i2.370",
         "originalTitle": "Perbandingan Model Machine Learning untuk Klasifikasi Autism Spectrum Disorder pada Toddler Screening Dataset",
         "catchyTitle": "Perbandingan Model Machine Learning untuk Klasifikasi Autism Spectrum Disorder pada Toddler Screening Dataset",
@@ -864,30 +886,40 @@
         "doi": "10.1109/ic-icns68863.2026.11537568",
         "published": "2026-03-26",
         "summary": "Crossref publication record, dated 2026-03-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.5114/aoms/218492",
-        "originalTitle": "Early screening of autism spectrum disorder in toddlers using machine learning",
-        "catchyTitle": "Early screening of autism spectrum disorder in toddlers using machine learning",
-        "authors": [
-          "Darin Mansor Mathkor"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.5114/aoms/218492",
-        "venue": "Archives of Medical Science",
-        "pdfUrl": null,
-        "topics": [
-          "autism-diagnosis"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.5114/aoms/218492",
-        "published": "2026-03-20",
-        "summary": "Crossref publication record, dated 2026-03-20. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "blockchain": [
+      {
+        "id": "arxiv:2612.24681",
+        "originalTitle": "A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification",
+        "catchyTitle": "A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification",
+        "authors": [
+          "Brian Yim Tam",
+          "Talgar Bayan",
+          "Richard Banach"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.24681v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.24681v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-15",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Electronic voting systems face critical security challenges, including ballot privacy, coercion resistance, and trust centralisation. Voters authenticate using electronic ID credentials and can submit multiple votes to prevent coercion, with only the final vote counted.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Electronic voting systems face critical security challenges, including ballot privacy, coercion resistance, and trust centralisation.",
+          "method": "Voters authenticate using electronic ID credentials and can submit multiple votes to prevent coercion, with only the final vote counted."
+        }
+      },
       {
         "id": "doi:10.1145/3856305",
         "originalTitle": "Smart Contract Termination in Blockchain Systems: Kill Switches, Emergency Stops, Pausing, and Halting Mechanisms",
@@ -955,9 +987,9 @@
         ],
         "source": "arxiv",
         "year": 2026,
-        "url": "https://arxiv.org/abs/2612.17901v1",
+        "url": "https://arxiv.org/abs/2612.17901v2",
         "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.17901v1",
+        "pdfUrl": "https://arxiv.org/pdf/2612.17901v2",
         "topics": [
           "blockchain"
         ],
@@ -1588,40 +1620,202 @@
           "goal": "Advances in quantum computing pose a long-term threat to blockchain systems that rely on classical digital signature schemes such as…",
           "method": "We present an empirical evaluation of 13 signature configurations in a common simulated blockchain framework: ECDSA, ML-DSA-44/65/87…"
         }
-      },
+      }
+    ],
+    "quantum-communication": [
       {
-        "id": "arxiv:2611.34662",
-        "originalTitle": "Multi-Party Authorization of Maintenance Prescriptions on a Permissioned Blockchain",
-        "catchyTitle": "Multi-Party Authorization of Maintenance Prescriptions on a Permissioned Blockchain",
+        "id": "arxiv:2612.24387",
+        "originalTitle": "QKD System with Inevitable Alert for Detector-Control Attacks",
+        "catchyTitle": "QKD System with Inevitable Alert for Detector-Control Attacks",
         "authors": [
-          "Siyuan Chen",
-          "Ebru Turanoglu Bekar",
-          "Anders Skoogh"
+          "Salem F. Hegazy",
+          "Bahaa E. A. Saleh"
         ],
         "source": "arxiv",
         "year": 2026,
-        "url": "https://arxiv.org/abs/2611.34662v1",
+        "url": "https://arxiv.org/abs/2612.24387v1",
         "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2611.34662v1",
+        "pdfUrl": "https://arxiv.org/pdf/2612.24387v1",
         "topics": [
-          "blockchain"
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": "10.1364/cleo_fs.2025.ff114_2",
+        "published": "2026-12-15",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "A quantum key distribution system is shown to produce count rate on an alert detector that consistently surpasses the eavesdropper's…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "A quantum key distribution system is shown to produce count rate on an alert detector that consistently surpasses the eavesdropper's…"
+        }
+      },
+      {
+        "id": "arxiv:2612.24505",
+        "originalTitle": "Practical phase-noise considerations for deployed twin-field quantum key distribution",
+        "catchyTitle": "Practical phase-noise considerations for deployed twin-field quantum key distribution",
+        "authors": [
+          "Hilma Karlsson",
+          "Vaishali Adya",
+          "Giulio Foletto",
+          "Katia Gallo"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.24505v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.24505v1",
+        "topics": [
+          "quantum-communication"
         ],
         "likes": 0,
         "summaryBasis": "abstract",
         "doi": null,
-        "published": "2026-11-25",
+        "published": "2026-12-15",
         "status": "preprint",
         "openAccess": true,
-        "summary": "In industrial prescriptive maintenance, an equipment supplier's model may recommend an intervention that a plant schedules, a… On a four-organization Hyperledger Fabric testbed using a public engine benchmark, this stopped all nine contested or mis-operated…",
+        "summary": "Twin-field quantum key distribution allows a repeater-like rate-distance scaling by interfering phase-coherent weak fields at an… We evaluate the complete chain over symmetric and asymmetric fiber spools and over an asymmetric deployed configuration with a total…",
         "summarySource": "arxiv",
         "summaryKind": "extractive",
         "summaryParts": {
-          "goal": "In industrial prescriptive maintenance, an equipment supplier's model may recommend an intervention that a plant schedules, a…",
-          "method": "On a four-organization Hyperledger Fabric testbed using a public engine benchmark, this stopped all nine contested or mis-operated…"
+          "goal": "Twin-field quantum key distribution allows a repeater-like rate-distance scaling by interfering phase-coherent weak fields at an…",
+          "method": "We evaluate the complete chain over symmetric and asymmetric fiber spools and over an asymmetric deployed configuration with a total…"
         }
-      }
-    ],
-    "quantum-communication": [
+      },
+      {
+        "id": "arxiv:2612.24964",
+        "originalTitle": "Tight Analytical Bounds for Decoy-State Quantum Key Distribution",
+        "catchyTitle": "Tight Analytical Bounds for Decoy-State Quantum Key Distribution",
+        "authors": [
+          "Vaisakh Mannalath",
+          "Víctor Zapatero",
+          "Xoel Sixto",
+          "Marcos Curty"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.24964v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.24964v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-15",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "In standard analyses, the secret key rate of decoy-state BB84 quantum key distribution is limited by how tightly one can upper bound…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "In standard analyses, the secret key rate of decoy-state BB84 quantum key distribution is limited by how tightly one can upper bound…"
+        }
+      },
+      {
+        "id": "arxiv:2612.25149",
+        "originalTitle": "Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks",
+        "catchyTitle": "Purification-Aware Entanglement Distribution in Multi-Connected Wireless Quantum Networks",
+        "authors": [
+          "Kavini Thenuwara",
+          "Shiva Kazemi Taskooh",
+          "Ekram Hossain"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.25149v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.25149v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-15",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Entanglement distribution over wireless free-space optical (FSO) links is limited by photon-delivery losses, finite… Specifically, we develop a purification-aware model that captures memory dephasing, flying-qubit depolarization, multi-round…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Entanglement distribution over wireless free-space optical (FSO) links is limited by photon-delivery losses, finite…",
+          "method": "Specifically, we develop a purification-aware model that captures memory dephasing, flying-qubit depolarization, multi-round…"
+        }
+      },
+      {
+        "id": "doi:10.1002/qute.70562",
+        "originalTitle": "The Fidelity of Controlled Quantum Teleportation in a Noisy Environment",
+        "catchyTitle": "The Fidelity of Controlled Quantum Teleportation in a Noisy Environment",
+        "authors": [
+          "Wen‐Jing Wei",
+          "Ting Gao",
+          "Feng‐Li Yan"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1002/qute.70562",
+        "venue": "Advanced Quantum Technologies",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1002/qute.70562",
+        "published": "2026-12-15",
+        "summary": "Crossref publication record, dated 2026-12-15. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1002/qute.70570",
+        "originalTitle": "Acceleration‐Parameterized Noise in CV‐MDI Quantum Key Distribution",
+        "catchyTitle": "Acceleration‐Parameterized Noise in CV‐MDI Quantum Key Distribution",
+        "authors": [
+          "Yongxi He",
+          "Jian Zhou"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1002/qute.70570",
+        "venue": "Advanced Quantum Technologies",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1002/qute.70570",
+        "published": "2026-12-15",
+        "summary": "Crossref publication record, dated 2026-12-15. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1103/rvrf-btb1",
+        "originalTitle": "Asymptotically tight security analysis of quantum key distribution based on universal source compression",
+        "catchyTitle": "Asymptotically tight security analysis of quantum key distribution based on universal source compression",
+        "authors": [
+          "Takaya Matsuura",
+          "Shinichiro Yamano",
+          "Yui Kuramochi",
+          "Toshihiko Sasaki",
+          "Masato Koashi"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1103/rvrf-btb1",
+        "venue": "PRX Quantum",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1103/rvrf-btb1",
+        "published": "2026-12-15",
+        "summary": "Crossref publication record, dated 2026-12-15. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
       {
         "id": "arxiv:2612.22251",
         "originalTitle": "QAHR: QBER-Budgeted Online Routing in Hybrid-QKD Networks",
@@ -2129,212 +2323,6 @@
         "summaryParts": {
           "goal": "Over the last decade, there has been a significant rise in online transactions, e-commerce activities and digital communication.",
           "method": "This has questioned the security of sensitive information such as PINs, credit card numbers, etc. being exchanged over the public…"
-        }
-      },
-      {
-        "id": "arxiv:2612.12793",
-        "originalTitle": "Deployment of O-band Polarization-Entanglement Quantum Key Distribution with Co-Propagating Classical Channel",
-        "catchyTitle": "Deployment of O-band Polarization-Entanglement Quantum Key Distribution with Co-Propagating Classical Channel",
-        "authors": [
-          "JustinYu Xiang Peh",
-          "SyedAbdullah Aljunid",
-          "Hou Shun Poh",
-          "Darren Ming Zhi Koh",
-          "W. Cyrus Proctor",
-          "Lijiong Shen",
-          "Christian Kurtsiefer"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.12793v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.12793v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-08",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "We demonstrate polarization-entanglement-based QKD using the BBM92 protocol over 29.5 km of deployed metropolitan telecommunication…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "method": "We demonstrate polarization-entanglement-based QKD using the BBM92 protocol over 29.5 km of deployed metropolitan telecommunication…"
-        }
-      },
-      {
-        "id": "arxiv:2612.13352",
-        "originalTitle": "Optimal characterization of graph-diagonal states for quantum networks",
-        "catchyTitle": "Optimal characterization of graph-diagonal states for quantum networks",
-        "authors": [
-          "Matheus Moreno",
-          "David Elkouss",
-          "Akihito Soeda"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.13352v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.13352v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-08",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Efficiently characterizing resources is essential for achieving large-scale quantum communication. We also review a lightweight version of the method, devised to learn a single diagonal entry (including the state's fidelity) with…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Efficiently characterizing resources is essential for achieving large-scale quantum communication.",
-          "method": "We also review a lightweight version of the method, devised to learn a single diagonal entry (including the state's fidelity) with…"
-        }
-      },
-      {
-        "id": "arxiv:2612.13883",
-        "originalTitle": "To Probe or To Serve: Online Monitoring-Service Control in Quantum Networks",
-        "catchyTitle": "To Probe or To Serve: Online Monitoring-Service Control in Quantum Networks",
-        "authors": [
-          "Jiachen Shen",
-          "Hui Zhong"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.13883v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.13883v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-08",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Entanglement is a quantum network's commodity, yet the fidelity that prices it cannot be read without destroying it: learning costs…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Entanglement is a quantum network's commodity, yet the fidelity that prices it cannot be read without destroying it: learning costs…"
-        }
-      },
-      {
-        "id": "doi:10.1364/opticaq.616175",
-        "originalTitle": "Proof-of-principle long-distance Sagnac twin-field quantum key distribution network",
-        "catchyTitle": "Proof-of-principle long-distance Sagnac twin-field quantum key distribution network",
-        "authors": [
-          "Reem Mandil",
-          "Yen-An Shih",
-          "Abhay Verma",
-          "Li Qian",
-          "Hoi-Kwong Lo"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1364/opticaq.616175",
-        "venue": "Optica Quantum",
-        "pdfUrl": null,
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1364/opticaq.616175",
-        "published": "2026-12-08",
-        "summary": "Crossref publication record, dated 2026-12-08. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "arxiv:2612.12137",
-        "originalTitle": "High-Capacity Multi-Copy Quantum Key Distribution via Hypercontractive Complexity Games",
-        "catchyTitle": "High-Capacity Multi-Copy Quantum Key Distribution via Hypercontractive Complexity Games",
-        "authors": [
-          "Nilesh Vyas"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.12137v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.12137v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-07",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "The model delays Eve's access to the measurement coset and restricts her effective quantum storage.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "The model delays Eve's access to the measurement coset and restricts her effective quantum storage."
-        }
-      },
-      {
-        "id": "doi:10.1002/qute.70541",
-        "originalTitle": "A Fidelity Criterion for Network Nonlocality in Multihop Quantum Teleportation",
-        "catchyTitle": "A Fidelity Criterion for Network Nonlocality in Multihop Quantum Teleportation",
-        "authors": [
-          "Mengxuan Bai",
-          "Fenzhuo Guo",
-          "Yanning Jia",
-          "Haifeng Dong",
-          "Sujuan Qin"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1002/qute.70541",
-        "venue": "Advanced Quantum Technologies",
-        "pdfUrl": null,
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1002/qute.70541",
-        "published": "2026-12-07",
-        "summary": "Crossref publication record, dated 2026-12-07. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "arxiv:2612.09679",
-        "originalTitle": "Twin-Field Quantum Key Distribution using Gaussian-Modulated Coherent States",
-        "catchyTitle": "Twin-Field Quantum Key Distribution using Gaussian-Modulated Coherent States",
-        "authors": [
-          "Mingze Wu",
-          "Jiale Mi",
-          "Junhui Li",
-          "Song Yu",
-          "Bingjie Xu",
-          "Yichen Zhang"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.09679v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.09679v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-06",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Twin-field quantum key distribution replaces the linear loss scaling of direct transmission with a square-root law by interfering two… These results demonstrate that the twin-field advantage extends to continuous-variable quantum cryptography.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Twin-field quantum key distribution replaces the linear loss scaling of direct transmission with a square-root law by interfering two…",
-          "finding": "These results demonstrate that the twin-field advantage extends to continuous-variable quantum cryptography."
         }
       }
     ],
@@ -3565,13 +3553,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-15T11:25:17.777Z",
-      "paperCount": 74
+      "latestFetchedAt": "2026-12-16T06:58:05.861Z",
+      "paperCount": 75
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-15T11:25:17.777Z",
-      "paperCount": 57
+      "latestFetchedAt": "2026-12-16T06:58:05.861Z",
+      "paperCount": 56
     }
   ]
 }
