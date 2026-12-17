@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-16T06:58:05.861Z",
-  "digest": "64fe429f71393195b9028966d02221b720205bf4b41eb8a657b7cc821eadb9eb",
+  "generatedAt": "2026-12-17T08:23:57.240Z",
+  "digest": "aec4d674ad9106474fcd3caa58be4abee81e1cc9ac95f5a4bce2a9aee5309a03",
   "topics": {
     "ai-mental-health": [
       {
@@ -890,6 +890,27 @@
     ],
     "blockchain": [
       {
+        "id": "doi:10.13052/jwe1540-9589.2581",
+        "originalTitle": "A Blockchain-Based Decentralized Web Service Framework with Smart-Contract APIs for Cross-Organizational Digital Trade",
+        "catchyTitle": "A Blockchain-Based Decentralized Web Service Framework with Smart-Contract APIs for Cross-Organizational Digital Trade",
+        "authors": [
+          "Qingtao Yu"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.13052/jwe1540-9589.2581",
+        "venue": "Journal of Web Engineering",
+        "pdfUrl": null,
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.13052/jwe1540-9589.2581",
+        "published": "2026-12-16",
+        "summary": "Crossref publication record, dated 2026-12-16. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
         "id": "arxiv:2612.24681",
         "originalTitle": "A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification",
         "catchyTitle": "A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with Negligible-Knowledge Verification",
@@ -1590,36 +1611,6 @@
           "method": "This paper presents a blockchain-based access control framework for P2P networks using Ethereum smart contracts to offer an adaptable…",
           "finding": "Experimental results show gas costs of up to 1.4 million gas and execution times of 80-550 ms."
         }
-      },
-      {
-        "id": "arxiv:2611.34229",
-        "originalTitle": "Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth",
-        "catchyTitle": "Evaluating Post-Quantum and Hybrid Signatures for Blockchains: Performance, Storage and Ledger Growth",
-        "authors": [
-          "Anthony Mikhaiel",
-          "Essam Ghadafi"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2611.34229v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2611.34229v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-11-25",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Advances in quantum computing pose a long-term threat to blockchain systems that rely on classical digital signature schemes such as… We present an empirical evaluation of 13 signature configurations in a common simulated blockchain framework: ECDSA, ML-DSA-44/65/87…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Advances in quantum computing pose a long-term threat to blockchain systems that rely on classical digital signature schemes such as…",
-          "method": "We present an empirical evaluation of 13 signature configurations in a common simulated blockchain framework: ECDSA, ML-DSA-44/65/87…"
-        }
       }
     ],
     "quantum-communication": [
@@ -1744,6 +1735,40 @@
         "summaryParts": {
           "goal": "Entanglement distribution over wireless free-space optical (FSO) links is limited by photon-delivery losses, finite…",
           "method": "Specifically, we develop a purification-aware model that captures memory dephasing, flying-qubit depolarization, multi-round…"
+        }
+      },
+      {
+        "id": "arxiv:2612.25427",
+        "originalTitle": "A Telecom Photon-Pair Source from a PPLN Micro-Ring Resonator for Quantum Networks",
+        "catchyTitle": "A Telecom Photon-Pair Source from a PPLN Micro-Ring Resonator for Quantum Networks",
+        "authors": [
+          "J. Petrovic",
+          "M. Wu",
+          "N. Kuznetsov",
+          "Z. Li",
+          "T. Kippenberg",
+          "T. Brydges"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.25427v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.25427v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-15",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Integrated photonics is a highly promising avenue for the development of compact, field-deployable photon sources for quantum networks. This work demonstrates the utility of these devices as entangled photon-pair sources for deployed quantum networks through a simple…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Integrated photonics is a highly promising avenue for the development of compact, field-deployable photon sources for quantum networks.",
+          "method": "This work demonstrates the utility of these devices as entangled photon-pair sources for deployed quantum networks through a simple…"
         }
       },
       {
@@ -2295,38 +2320,39 @@
           "goal": "In the conditional disclosure of secrets (CDS) setting, two players, Alice and Bob, jointly control the disclosure of a secret to a…",
           "method": "In this article, we give an exposition of a recent AI-driven breakthrough showing that every function can be implemented in the CDS…"
         }
-      },
+      }
+    ],
+    "surveillance-anomaly-detection": [
       {
-        "id": "arxiv:2612.12728",
-        "originalTitle": "Design and Analysis of Quantum Key Distribution Protocols",
-        "catchyTitle": "Design and Analysis of Quantum Key Distribution Protocols",
+        "id": "arxiv:2612.26062",
+        "originalTitle": "CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift",
+        "catchyTitle": "CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift",
         "authors": [
-          "Rashi Jain"
+          "Juhyun Park",
+          "Giyeol Kim",
+          "Chanho Eom"
         ],
         "source": "arxiv",
         "year": 2026,
-        "url": "https://arxiv.org/abs/2612.12728v1",
+        "url": "https://arxiv.org/abs/2612.26062v1",
         "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.12728v1",
+        "pdfUrl": "https://arxiv.org/pdf/2612.26062v1",
         "topics": [
-          "quantum-communication"
+          "surveillance-anomaly-detection"
         ],
         "likes": 0,
         "summaryBasis": "abstract",
         "doi": null,
-        "published": "2026-12-08",
+        "published": "2026-12-16",
         "status": "preprint",
         "openAccess": true,
-        "summary": "Over the last decade, there has been a significant rise in online transactions, e-commerce activities and digital communication. This has questioned the security of sensitive information such as PINs, credit card numbers, etc. being exchanged over the public…",
+        "summary": "We propose CORE-VAD, a context-aware WSVAD framework that leverages a pre-trained multimodal large language model (MLLM) as a…",
         "summarySource": "arxiv",
-        "summaryKind": "ai",
+        "summaryKind": "extractive",
         "summaryParts": {
-          "goal": "Over the last decade, there has been a significant rise in online transactions, e-commerce activities and digital communication.",
-          "method": "This has questioned the security of sensitive information such as PINs, credit card numbers, etc. being exchanged over the public…"
+          "method": "We propose CORE-VAD, a context-aware WSVAD framework that leverages a pre-trained multimodal large language model (MLLM) as a…"
         }
-      }
-    ],
-    "surveillance-anomaly-detection": [
+      },
       {
         "id": "arxiv:2612.19716",
         "originalTitle": "FlexVAD: Flexible Video Anomaly Detection with a Mixture of Anomaly Experts",
@@ -2979,30 +3005,6 @@
         "doi": "10.1609/aaai.v40i4.37299",
         "published": "2026-03-14",
         "summary": "Crossref publication record, dated 2026-03-14. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1038/s41598-026-42823-2",
-        "originalTitle": "HyMSS-GAD: a hybrid multi-stage framework for multi-view graph anomaly detection with structural, contextual, and geometric reasoning",
-        "catchyTitle": "HyMSS-GAD: a hybrid multi-stage framework for multi-view graph anomaly detection with structural, contextual, and geometric reasoning",
-        "authors": [
-          "Wasim Khan",
-          "Nadhem Ebrahim",
-          "Mourad Elloumi",
-          "Kamel Brahim"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1038/s41598-026-42823-2",
-        "venue": "Scientific Reports",
-        "pdfUrl": null,
-        "topics": [
-          "surveillance-anomaly-detection"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1038/s41598-026-42823-2",
-        "published": "2026-03-04",
-        "summary": "Crossref publication record, dated 2026-03-04. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "discovery": [
@@ -3553,12 +3555,12 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-16T06:58:05.861Z",
+      "latestFetchedAt": "2026-12-17T08:23:57.240Z",
       "paperCount": 75
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-16T06:58:05.861Z",
+      "latestFetchedAt": "2026-12-17T08:23:57.240Z",
       "paperCount": 56
     }
   ]
