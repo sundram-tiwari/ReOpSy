@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-17T08:23:57.240Z",
-  "digest": "aec4d674ad9106474fcd3caa58be4abee81e1cc9ac95f5a4bce2a9aee5309a03",
+  "generatedAt": "2026-12-17T18:59:27.628Z",
+  "digest": "2e301ff5f4228bfb41f9fc2bc6f9d5c39da484a4b083927a71d7207f479a33f8",
   "topics": {
     "ai-mental-health": [
       {
@@ -890,6 +890,27 @@
     ],
     "blockchain": [
       {
+        "id": "doi:10.5377/ryr.vi64.24438",
+        "originalTitle": "La transformación del derecho contractual: smart legal contracts, inteligencia artificial y blockchain",
+        "catchyTitle": "La transformación del derecho contractual: smart legal contracts, inteligencia artificial y blockchain",
+        "authors": [
+          "Gerardo Enrique Lupián Morfín"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.5377/ryr.vi64.24438",
+        "venue": "Realidad y Reflexión",
+        "pdfUrl": null,
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.5377/ryr.vi64.24438",
+        "published": "2026-12-17",
+        "summary": "Crossref publication record, dated 2026-12-17. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
         "id": "doi:10.13052/jwe1540-9589.2581",
         "originalTitle": "A Blockchain-Based Decentralized Web Service Framework with Smart-Contract APIs for Cross-Organizational Digital Trade",
         "catchyTitle": "A Blockchain-Based Decentralized Web Service Framework with Smart-Contract APIs for Cross-Organizational Digital Trade",
@@ -1577,40 +1598,6 @@
         "doi": "10.30521/jes.2042749",
         "published": "2026-11-27",
         "summary": "Crossref publication record, dated 2026-11-27. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "arxiv:2611.35553",
-        "originalTitle": "Incentive-Driven Access Control Framework with Smart Contracts for Secure P2P Networks",
-        "catchyTitle": "Incentive-Driven Access Control Framework with Smart Contracts for Secure P2P Networks",
-        "authors": [
-          "Saurav Ghosh",
-          "Batuhan Tanrikulu",
-          "Reshmi Mitra",
-          "Indranil Roy",
-          "Bidyut Gupta"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2611.35553v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2611.35553v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": "10.1016/j.bcra.2025.100426",
-        "published": "2026-11-26",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Access control in P2P networks is extremely challenging due to decentralization, anonymous connectivity, high churn, resource… Experimental results show gas costs of up to 1.4 million gas and execution times of 80-550 ms.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Access control in P2P networks is extremely challenging due to decentralization, anonymous connectivity, high churn, resource…",
-          "method": "This paper presents a blockchain-based access control framework for P2P networks using Ethereum smart contracts to offer an adaptable…",
-          "finding": "Experimental results show gas costs of up to 1.4 million gas and execution times of 80-550 ms."
-        }
       }
     ],
     "quantum-communication": [
@@ -3555,13 +3542,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-17T08:23:57.240Z",
-      "paperCount": 75
+      "latestFetchedAt": "2026-12-17T18:59:27.628Z",
+      "paperCount": 76
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-17T08:23:57.240Z",
-      "paperCount": 56
+      "latestFetchedAt": "2026-12-17T18:59:27.628Z",
+      "paperCount": 55
     }
   ]
 }
