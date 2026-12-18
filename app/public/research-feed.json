@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-17T18:59:27.628Z",
-  "digest": "2e301ff5f4228bfb41f9fc2bc6f9d5c39da484a4b083927a71d7207f479a33f8",
+  "generatedAt": "2026-12-18T08:10:22.338Z",
+  "digest": "29464597f19720761e186896292c20bae1169174a15b48cb35e4345911f6a9d9",
   "topics": {
     "ai-mental-health": [
       {
@@ -890,6 +890,75 @@
     ],
     "blockchain": [
       {
+        "id": "arxiv:2612.28331",
+        "originalTitle": "Paired int8 Secure Aggregation for Blockchain-Auditable BLE Federated Learning",
+        "catchyTitle": "Paired int8 Secure Aggregation for Blockchain-Auditable BLE Federated Learning",
+        "authors": [
+          "Md Newaz Alam",
+          "Jing Huey Khor",
+          "Nicholas Cheah Yet P'ng",
+          "Siow Yong Low",
+          "Michail Sidorov"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.28331v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.28331v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-17",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Combining update confidentiality with public-ledger provenance in TinyML federated learning (FL) over Bluetooth Low Energy (BLE)… We present Paired Epoch-Keyed int8 Secure Aggregation with three-stage server validation and bounded nonce recovery.",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Combining update confidentiality with public-ledger provenance in TinyML federated learning (FL) over Bluetooth Low Energy (BLE)…",
+          "method": "We present Paired Epoch-Keyed int8 Secure Aggregation with three-stage server validation and bounded nonce recovery."
+        }
+      },
+      {
+        "id": "arxiv:2612.28332",
+        "originalTitle": "A Semantic Taxonomy of Code-Comment Inconsistencies in Smart Contracts",
+        "catchyTitle": "A Semantic Taxonomy of Code-Comment Inconsistencies in Smart Contracts",
+        "authors": [
+          "Ermanno Francesco Sannini",
+          "Francesco Salzano",
+          "Fiorella Zampetti",
+          "Simone Scalabrino",
+          "Rocco Oliveto",
+          "Remo Pareschi",
+          "Corrado Aaron Visaggio",
+          "Andrea Di Sorbo"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.28332v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.28332v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-17",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "In immutable blockchain environments, accurate smart contract documentation is as critical as flawless code. Our results provide an empirical foundation for semantic-aware CCI detection tools in smart contracts.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "In immutable blockchain environments, accurate smart contract documentation is as critical as flawless code.",
+          "finding": "Our results provide an empirical foundation for semantic-aware CCI detection tools in smart contracts."
+        }
+      },
+      {
         "id": "doi:10.5377/ryr.vi64.24438",
         "originalTitle": "La transformación del derecho contractual: smart legal contracts, inteligencia artificial y blockchain",
         "catchyTitle": "La transformación del derecho contractual: smart legal contracts, inteligencia artificial y blockchain",
@@ -1547,60 +1616,39 @@
           "goal": "Smart contract vulnerabilities pose serious security risks to decentralized applications.",
           "method": "To address these challenges, we present LineageForge, a framework that leverages Large Language Models (LLMs) to construct verifiable…"
         }
-      },
+      }
+    ],
+    "quantum-communication": [
       {
-        "id": "arxiv:2611.37435",
-        "originalTitle": "The Impact of Blockchain Governance on Network Scaling",
-        "catchyTitle": "The Impact of Blockchain Governance on Network Scaling",
+        "id": "arxiv:2612.29332",
+        "originalTitle": "Exact Rank-One Inversion for Nonequilibrium Steady States of Source-Driven Open Quantum Networks",
+        "catchyTitle": "Exact Rank-One Inversion for Nonequilibrium Steady States of Source-Driven Open Quantum Networks",
         "authors": [
-          "Alex Lynham",
-          "Tomaso Aste",
-          "Geoffrey Goodell"
+          "Shmuel Lorber",
+          "Yonatan Dubi"
         ],
         "source": "arxiv",
         "year": 2026,
-        "url": "https://arxiv.org/abs/2611.37435v1",
+        "url": "https://arxiv.org/abs/2612.29332v1",
         "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2611.37435v1",
+        "pdfUrl": "https://arxiv.org/pdf/2612.29332v1",
         "topics": [
-          "blockchain"
+          "quantum-communication"
         ],
         "likes": 0,
         "summaryBasis": "abstract",
         "doi": null,
-        "published": "2026-11-27",
+        "published": "2026-12-17",
         "status": "preprint",
         "openAccess": true,
-        "summary": "We apply value and cost analysis to blockchain network scaling, describing a network's dominant costs as replication, in its network…",
+        "summary": "In many open quantum networks, the Hamiltonian and the environment are fixed, and only the state into which excitations are injected… Eliminating the vacuum removes the injection rate from the matrix to be inverted, so the method is free of stiffness and stays at…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
-          "method": "We apply value and cost analysis to blockchain network scaling, describing a network's dominant costs as replication, in its network…"
+          "goal": "In many open quantum networks, the Hamiltonian and the environment are fixed, and only the state into which excitations are injected…",
+          "method": "Eliminating the vacuum removes the injection rate from the matrix to be inverted, so the method is free of stiffness and stays at…"
         }
       },
-      {
-        "id": "doi:10.30521/jes.2042749",
-        "originalTitle": "A permissioned blockchain-based transactive architecture for smart contract-driven P2P energy trading in prosumer communities",
-        "catchyTitle": "A permissioned blockchain-based transactive architecture for smart contract-driven P2P energy trading in prosumer communities",
-        "authors": [
-          "Tuncay Sevindik"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.30521/jes.2042749",
-        "venue": "Journal of Energy Systems",
-        "pdfUrl": null,
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.30521/jes.2042749",
-        "published": "2026-11-27",
-        "summary": "Crossref publication record, dated 2026-11-27. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      }
-    ],
-    "quantum-communication": [
       {
         "id": "arxiv:2612.24387",
         "originalTitle": "QKD System with Inevitable Alert for Detector-Control Attacks",
@@ -2166,9 +2214,9 @@
         ],
         "source": "arxiv",
         "year": 2026,
-        "url": "https://arxiv.org/abs/2612.14286v1",
+        "url": "https://arxiv.org/abs/2612.14286v2",
         "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.14286v1",
+        "pdfUrl": "https://arxiv.org/pdf/2612.14286v2",
         "topics": [
           "quantum-communication"
         ],
@@ -2278,35 +2326,6 @@
         "doi": "10.11648/j.ajset.20261104.42",
         "published": "2026-12-09",
         "summary": "Crossref publication record, dated 2026-12-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "arxiv:2612.12420",
-        "originalTitle": "Conditional disclosure of secrets with polynomial randomness and quantum communication",
-        "catchyTitle": "Conditional disclosure of secrets with polynomial randomness and quantum communication",
-        "authors": [
-          "Alex May"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.12420v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.12420v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-08",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "In the conditional disclosure of secrets (CDS) setting, two players, Alice and Bob, jointly control the disclosure of a secret to a… In this article, we give an exposition of a recent AI-driven breakthrough showing that every function can be implemented in the CDS…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "In the conditional disclosure of secrets (CDS) setting, two players, Alice and Bob, jointly control the disclosure of a secret to a…",
-          "method": "In this article, we give an exposition of a recent AI-driven breakthrough showing that every function can be implemented in the CDS…"
-        }
       }
     ],
     "surveillance-anomaly-detection": [
@@ -3542,13 +3561,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-17T18:59:27.628Z",
-      "paperCount": 76
+      "latestFetchedAt": "2026-12-18T08:10:22.338Z",
+      "paperCount": 75
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-17T18:59:27.628Z",
-      "paperCount": 55
+      "latestFetchedAt": "2026-12-18T08:10:22.338Z",
+      "paperCount": 56
     }
   ]
 }
