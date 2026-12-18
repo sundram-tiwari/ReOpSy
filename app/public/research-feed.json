@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-18T08:10:22.338Z",
-  "digest": "29464597f19720761e186896292c20bae1169174a15b48cb35e4345911f6a9d9",
+  "generatedAt": "2026-12-18T18:51:56.083Z",
+  "digest": "b3424e6360139d7add806b8437c7083b78657739fcab27d83ed9ead72375ae84",
   "topics": {
     "ai-mental-health": [
       {
@@ -1620,6 +1620,28 @@
     ],
     "quantum-communication": [
       {
+        "id": "doi:10.1038/s41598-026-80598-8",
+        "originalTitle": "Attack fingerprinting in discrete-variable quantum key distribution via tomographic channel structure",
+        "catchyTitle": "Attack fingerprinting in discrete-variable quantum key distribution via tomographic channel structure",
+        "authors": [
+          "Lavanya R",
+          "Kanaga Suba Raja S"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1038/s41598-026-80598-8",
+        "venue": "Scientific Reports",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1038/s41598-026-80598-8",
+        "published": "2026-12-18",
+        "summary": "Crossref publication record, dated 2026-12-18. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
         "id": "arxiv:2612.29332",
         "originalTitle": "Exact Rank-One Inversion for Nonequilibrium Steady States of Source-Driven Open Quantum Networks",
         "catchyTitle": "Exact Rank-One Inversion for Nonequilibrium Steady States of Source-Driven Open Quantum Networks",
@@ -2303,29 +2325,6 @@
         "summaryParts": {
           "goal": "The security of quantum key distribution rests on the principle that information gain entails disturbance."
         }
-      },
-      {
-        "id": "doi:10.11648/j.ajset.20261104.42",
-        "originalTitle": "Secure Transmission of Text, Audio, Images and Video over a WDM Optical Channel with AES-GCM Encryption Using Extended-Length Quantum Key Distribution BB8",
-        "catchyTitle": "Secure Transmission of Text, Audio, Images and Video over a WDM Optical Channel with AES-GCM Encryption Using Extended-Length Quantum Key Distribution BB8",
-        "authors": [
-          "Mparany Randriamihajarison",
-          "Tianandrasana Rajaonarison",
-          "Radiarisainana Rakotondramanana"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.11648/j.ajset.20261104.42",
-        "venue": "American Journal of Science, Engineering and Technology",
-        "pdfUrl": null,
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.11648/j.ajset.20261104.42",
-        "published": "2026-12-09",
-        "summary": "Crossref publication record, dated 2026-12-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "surveillance-anomaly-detection": [
@@ -3561,12 +3560,12 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-18T08:10:22.338Z",
+      "latestFetchedAt": "2026-12-18T18:51:56.083Z",
       "paperCount": 75
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-18T08:10:22.338Z",
+      "latestFetchedAt": "2026-12-18T18:51:56.083Z",
       "paperCount": 56
     }
   ]
