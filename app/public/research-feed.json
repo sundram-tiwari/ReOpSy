@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-18T18:51:56.083Z",
-  "digest": "b3424e6360139d7add806b8437c7083b78657739fcab27d83ed9ead72375ae84",
+  "generatedAt": "2026-12-19T07:50:48.018Z",
+  "digest": "a9fe27da3580849d6e7825c492411eeeaaa0d2ae33aedaf8a6e6d9ab4a824d08",
   "topics": {
     "ai-mental-health": [
       {
@@ -421,6 +421,30 @@
         "likes": 0,
         "summaryBasis": "metadata",
         "doi": "10.1007/s44163-026-02891-9",
+        "published": "2026-12-01",
+        "summary": "Crossref publication record, dated 2026-12-01. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.22271/27103919.2026.v6.i12a.95094",
+        "originalTitle": "Predictors of recovery time from autistic burnout in autistic university students",
+        "catchyTitle": "Predictors of recovery time from autistic burnout in autistic university students",
+        "authors": [
+          "Henrik Møgelvang",
+          "Freja Nordentoft",
+          "Esben Overgaard",
+          "Grete Munksgaard"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.22271/27103919.2026.v6.i12a.95094",
+        "venue": "International Journal of Autism",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.22271/27103919.2026.v6.i12a.95094",
         "published": "2026-12-01",
         "summary": "Crossref publication record, dated 2026-12-01. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       },
@@ -863,29 +887,6 @@
         "doi": "10.63254/acsse.v2i1.17",
         "published": "2026-03-28",
         "summary": "Crossref publication record, dated 2026-03-28. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1109/ic-icns68863.2026.11537568",
-        "originalTitle": "A Comparison of Deep Learning and Machine Learning Models for Toddler Autism Spectrum Disorder Screening",
-        "catchyTitle": "A Comparison of Deep Learning and Machine Learning Models for Toddler Autism Spectrum Disorder Screening",
-        "authors": [
-          "Dipak Mishra",
-          "Rakesh Ranjan Kumar",
-          "Subhadra Mishra"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1109/ic-icns68863.2026.11537568",
-        "venue": "2026 International Conference on Intelligent Computing, Networks, and Security (IC-ICNS)",
-        "pdfUrl": null,
-        "topics": [
-          "autism-diagnosis"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1109/ic-icns68863.2026.11537568",
-        "published": "2026-03-26",
-        "summary": "Crossref publication record, dated 2026-03-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "blockchain": [
@@ -3560,12 +3561,12 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-18T18:51:56.083Z",
+      "latestFetchedAt": "2026-12-19T07:50:48.018Z",
       "paperCount": 75
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-18T18:51:56.083Z",
+      "latestFetchedAt": "2026-12-19T07:50:48.018Z",
       "paperCount": 56
     }
   ]
