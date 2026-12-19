@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-19T07:50:48.018Z",
-  "digest": "a9fe27da3580849d6e7825c492411eeeaaa0d2ae33aedaf8a6e6d9ab4a824d08",
+  "generatedAt": "2026-12-19T18:23:02.569Z",
+  "digest": "c181e89f98334274f34513b94aeb4ee7289243675e3871f93b19a1f16b2ec0e9",
   "topics": {
     "ai-mental-health": [
       {
@@ -449,6 +449,29 @@
         "summary": "Crossref publication record, dated 2026-12-01. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       },
       {
+        "id": "doi:10.22271/27103919.2026.v6.i12a.95100",
+        "originalTitle": "Teacher–parent reporting discrepancies in camouflaging behaviours among autistic girls and their effect on age at diagnosis",
+        "catchyTitle": "Teacher–parent reporting discrepancies in camouflaging behaviours among autistic girls and their effect on age at diagnosis",
+        "authors": [
+          "Harriet Mulgrave",
+          "Elspeth Narracott",
+          "Fletcher Onslow"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.22271/27103919.2026.v6.i12a.95100",
+        "venue": "International Journal of Autism",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.22271/27103919.2026.v6.i12a.95100",
+        "published": "2026-12-01",
+        "summary": "Crossref publication record, dated 2026-12-01. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
         "id": "doi:10.18203/2320-6012.ijrms20264459",
         "originalTitle": "Machine learning–based screening for autism spectrum disorder in early childhood: diagnostic accuracy and feasibility",
         "catchyTitle": "Machine learning–based screening for autism spectrum disorder in early childhood: diagnostic accuracy and feasibility",
@@ -865,28 +888,6 @@
         "doi": "10.1109/ecmi68341.2026.11603046",
         "published": "2026-04-09",
         "summary": "Crossref publication record, dated 2026-04-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.63254/acsse.v2i1.17",
-        "originalTitle": "Clinical Decision Support System for Autism Spectrum Disorder Screening Using Ensemble Machine Learning",
-        "catchyTitle": "Clinical Decision Support System for Autism Spectrum Disorder Screening Using Ensemble Machine Learning",
-        "authors": [
-          "Aftina Zahrayani",
-          "Ades Tikaningsih"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.63254/acsse.v2i1.17",
-        "venue": "Applied Computer Science and Software Engineering",
-        "pdfUrl": null,
-        "topics": [
-          "autism-diagnosis"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.63254/acsse.v2i1.17",
-        "published": "2026-03-28",
-        "summary": "Crossref publication record, dated 2026-03-28. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "blockchain": [
@@ -3561,12 +3562,12 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-19T07:50:48.018Z",
+      "latestFetchedAt": "2026-12-19T18:23:02.569Z",
       "paperCount": 75
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-19T07:50:48.018Z",
+      "latestFetchedAt": "2026-12-19T18:23:02.569Z",
       "paperCount": 56
     }
   ]
