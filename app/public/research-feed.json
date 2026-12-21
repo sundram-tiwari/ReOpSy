@@ -1,10 +1,49 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-19T18:23:02.569Z",
-  "digest": "c181e89f98334274f34513b94aeb4ee7289243675e3871f93b19a1f16b2ec0e9",
+  "generatedAt": "2026-12-21T08:50:33.397Z",
+  "digest": "c1aea05e285200843b44d05587d875d7ffddfeb4ff48c7b54b32ee2ee0486ae9",
   "topics": {
     "ai-mental-health": [
+      {
+        "id": "arxiv:2612.30217",
+        "originalTitle": "Bridges to Support: Understanding Practical Opportunities and Boundaries for AI during Mental Health Crisis",
+        "catchyTitle": "Bridges to Support: Understanding Practical Opportunities and Boundaries for AI during Mental Health Crisis",
+        "authors": [
+          "Keertana Namuduri",
+          "Teresa Rexin",
+          "Benjamin T. Kaveladze",
+          "Peter M. Gutierrez",
+          "Jetta Hanson",
+          "Ebele Okoli",
+          "Arka Ghosh",
+          "Amy M. Brausch",
+          "Laura Shannonhouse",
+          "Eugenia Kim",
+          "Denae Ford",
+          "Jina Suh"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.30217v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.30217v1",
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-18",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "As the use of AI chatbots for mental health support increases, AI systems remain constrained in their ability to deliver safe and…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "As the use of AI chatbots for mental health support increases, AI systems remain constrained in their ability to deliver safe and…"
+        }
+      },
       {
         "id": "arxiv:2612.07871",
         "originalTitle": "Beyond the Helpline Number: How College Students Envision Safer Use of General-Purpose AI Chatbots in Mental Health Contexts",
@@ -306,6 +345,37 @@
       }
     ],
     "autism-diagnosis": [
+      {
+        "id": "arxiv:2612.29984",
+        "originalTitle": "Is It the Brain or the Scanner? Virtual Rescanning Audits AI-Based Autism Diagnosis Across Hospitals",
+        "catchyTitle": "Is It the Brain or the Scanner? Virtual Rescanning Audits AI-Based Autism Diagnosis Across Hospitals",
+        "authors": [
+          "Parham Shafie",
+          "John Cumby",
+          "Matthew Hamilton"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.29984v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.29984v1",
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-18",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Would an AI model give the same prediction if another hospital scanned the same person? First, Riemannian virtual rescanning (RVR) simulates each participant's scan at every other hospital, using parallel transport between…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Would an AI model give the same prediction if another hospital scanned the same person?",
+          "method": "First, Riemannian virtual rescanning (RVR) simulates each participant's scan at every other hospital, using parallel transport between…"
+        }
+      },
       {
         "id": "doi:10.1186/s12916-026-05478-4",
         "originalTitle": "Augmenting autism screening with electronic health record data using machine learning",
@@ -865,29 +935,6 @@
         "doi": "10.62110/sciencein.jist.2026.v14.1597",
         "published": "2026-05-20",
         "summary": "Crossref publication record, dated 2026-05-20. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1109/ecmi68341.2026.11603046",
-        "originalTitle": "Explainable Machine Learning for Autism Spectrum Disorder Detection Using P300 EEG Signals",
-        "catchyTitle": "Explainable Machine Learning for Autism Spectrum Disorder Detection Using P300 EEG Signals",
-        "authors": [
-          "Shashank M P",
-          "Shashidhar R",
-          "Jayashree C Shanbal"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1109/ecmi68341.2026.11603046",
-        "venue": "2026 International Conference on Emerging Research in Smart Electronics and Machine Informatics (ECMI)",
-        "pdfUrl": null,
-        "topics": [
-          "autism-diagnosis"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1109/ecmi68341.2026.11603046",
-        "published": "2026-04-09",
-        "summary": "Crossref publication record, dated 2026-04-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "blockchain": [
@@ -1622,6 +1669,104 @@
     ],
     "quantum-communication": [
       {
+        "id": "arxiv:2612.30233",
+        "originalTitle": "Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine",
+        "catchyTitle": "Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine",
+        "authors": [
+          "Elias X. Huber",
+          "Becca Verghese",
+          "Matthieu Croci",
+          "Michael Kasper",
+          "Marco Tomamichel",
+          "Ernest Y. -Z. Tan",
+          "Ian George"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.30233v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.30233v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-18",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Certifying a quantum key distribution (QKD) system requires a key rate backed by a complete security proof accounting for device… We propose and implement three main design choices.",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Certifying a quantum key distribution (QKD) system requires a key rate backed by a complete security proof accounting for device…",
+          "method": "We propose and implement three main design choices."
+        }
+      },
+      {
+        "id": "arxiv:2612.30662",
+        "originalTitle": "Variational Certification of Randomness in Quantum Networks",
+        "catchyTitle": "Variational Certification of Randomness in Quantum Networks",
+        "authors": [
+          "Diogo Duarte",
+          "Alberto Palhares",
+          "Tailan S. Sarubi",
+          "Jonatan Bohr Brask",
+          "João Medeiros de Araújo",
+          "Rafael Chaves"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.30662v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.30662v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-18",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Certifying randomness requires determining how well an eavesdropper can guess the outcomes while remaining compatible with the… Here, we introduce a complementary variational approach in which quantum states, measurements, and adversarial operations are…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Certifying randomness requires determining how well an eavesdropper can guess the outcomes while remaining compatible with the…",
+          "method": "Here, we introduce a complementary variational approach in which quantum states, measurements, and adversarial operations are…"
+        }
+      },
+      {
+        "id": "arxiv:2612.31034",
+        "originalTitle": "Quantum Networks beyond Graph States",
+        "catchyTitle": "Quantum Networks beyond Graph States",
+        "authors": [
+          "Alexander Pirker"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.31034v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.31034v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-18",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "As an application we study distributed quantum computing (DQC), and find that the overall storage in the network scales quadratically… We present a protocol to distribute any quantum state in a quantum network.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "As an application we study distributed quantum computing (DQC), and find that the overall storage in the network scales quadratically…",
+          "method": "We present a protocol to distribute any quantum state in a quantum network."
+        }
+      },
+      {
         "id": "doi:10.1038/s41598-026-80598-8",
         "originalTitle": "Attack fingerprinting in discrete-variable quantum key distribution via tomographic channel structure",
         "catchyTitle": "Attack fingerprinting in discrete-variable quantum key distribution via tomographic channel structure",
@@ -1671,6 +1816,105 @@
         "summaryParts": {
           "goal": "In many open quantum networks, the Hamiltonian and the environment are fixed, and only the state into which excitations are injected…",
           "method": "Eliminating the vacuum removes the injection rate from the matrix to be inverted, so the method is free of stiffness and stays at…"
+        }
+      },
+      {
+        "id": "arxiv:2612.29498",
+        "originalTitle": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
+        "catchyTitle": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
+        "authors": [
+          "Maciej Wiśniewski",
+          "Artur Czerwinski"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.29498v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.29498v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-17",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Sharing optical fibers with classical traffic requires quantum key distribution (QKD) systems to balance signal acceptance against… We develop an analytical framework for optimizing the spectral and temporal properties of single-photon QKD in the presence of…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Sharing optical fibers with classical traffic requires quantum key distribution (QKD) systems to balance signal acceptance against…",
+          "method": "We develop an analytical framework for optimizing the spectral and temporal properties of single-photon QKD in the presence of…"
+        }
+      },
+      {
+        "id": "arxiv:2612.29768",
+        "originalTitle": "Robust Quantum Communication with Energy-Time Entanglement",
+        "catchyTitle": "Robust Quantum Communication with Energy-Time Entanglement",
+        "authors": [
+          "Markus Leipe",
+          "Manasa Vannadil Surendran",
+          "Nicolas Tangarife Villamizar",
+          "Yugant Hadiyal",
+          "Sebastiano Cocchi",
+          "Carlos Sevilla-Gutiérrez",
+          "Karin Burger",
+          "Carlos Andres Melo Luna",
+          "Meritxell Cabrejo-Ponce",
+          "Fabian Steinlechner"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.29768v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.29768v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-17",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Scaling quantum networks requires protocols that tolerate environmental fluctuations with minimal alignment.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Scaling quantum networks requires protocols that tolerate environmental fluctuations with minimal alignment."
+        }
+      },
+      {
+        "id": "arxiv:2612.29908",
+        "originalTitle": "Physics Informed Neural Surrogate of Henon Heiles Dynamics for QKD Assisted Pseudo-Random Number Generation and Its Application to Cross Image Encryption",
+        "catchyTitle": "Physics Informed Neural Surrogate of Henon Heiles Dynamics for QKD Assisted Pseudo-Random Number Generation and Its Application to Cross Image Encryption",
+        "authors": [
+          "Subhadip Rana",
+          "Arinjay Bhowmick",
+          "Abhipsa Paul",
+          "Mrinal Kanti Mandal"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.29908v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.29908v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-16",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Random numbers play a critical role in cryptography and are essential for ensuring the security of consumer multimedia data, including… Physics Informed Neural Networks (PINNs) provide a framework for incorporating physical knowledge into the learning process.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Random numbers play a critical role in cryptography and are essential for ensuring the security of consumer multimedia data, including…",
+          "method": "Physics Informed Neural Networks (PINNs) provide a framework for incorporating physical knowledge into the learning process."
         }
       },
       {
@@ -1810,9 +2054,9 @@
         ],
         "source": "arxiv",
         "year": 2026,
-        "url": "https://arxiv.org/abs/2612.25427v1",
+        "url": "https://arxiv.org/abs/2612.25427v2",
         "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.25427v1",
+        "pdfUrl": "https://arxiv.org/pdf/2612.25427v2",
         "topics": [
           "quantum-communication"
         ],
@@ -2130,202 +2374,6 @@
         "summaryParts": {
           "goal": "Fidelity benchmarking of quantum networks suffers from measurement artifacts scaling with node count.",
           "method": "Experimentally, using two settings, we verify telecom-wavelength four-photon entanglement surpassing classical limits, and we…"
-        }
-      },
-      {
-        "id": "arxiv:2612.16702",
-        "originalTitle": "Decoupling physical and key dimensions in quantum key distribution",
-        "catchyTitle": "Decoupling physical and key dimensions in quantum key distribution",
-        "authors": [
-          "Anubhav Chaturvedi",
-          "Gustavo H. dos Santos",
-          "Carlos Jara",
-          "Gustavo Lima",
-          "Marcin Pawłowski"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.16702v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.16702v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-10",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Quantum key distribution (QKD) creates cryptographic keys secured by the laws of physics. We introduce a second sifting step that decouples the key dimension from the physical dimension.",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "Quantum key distribution (QKD) creates cryptographic keys secured by the laws of physics.",
-          "method": "We introduce a second sifting step that decouples the key dimension from the physical dimension."
-        }
-      },
-      {
-        "id": "arxiv:2612.16951",
-        "originalTitle": "Single-copy deterministic entanglement concentration and routing in star quantum networks",
-        "catchyTitle": "Single-copy deterministic entanglement concentration and routing in star quantum networks",
-        "authors": [
-          "D. A. Kronberg"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.16951v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.16951v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": null,
-        "published": "2026-12-10",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "arXiv preprint record, dated 2026-12-10. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "arxiv:2612.17145",
-        "originalTitle": "Security evaluation framework for integrated photonic components in quantum key distribution",
-        "catchyTitle": "Security evaluation framework for integrated photonic components in quantum key distribution",
-        "authors": [
-          "Chenyu Xu",
-          "Zhenbin Zhang",
-          "Ziji Wang",
-          "Xinze Li",
-          "Zijian Li",
-          "Yongqiang Du",
-          "Kejin Wei"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.17145v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.17145v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-10",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "In this work, we introduce a framework that enables the evaluation of components in chip-based QKD. The framework combines device-level electromagnetic simulations with system-level compact modeling to characterize device…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "In this work, we introduce a framework that enables the evaluation of components in chip-based QKD.",
-          "method": "The framework combines device-level electromagnetic simulations with system-level compact modeling to characterize device…"
-        }
-      },
-      {
-        "id": "arxiv:2612.14286",
-        "originalTitle": "Machine-learning-enabled predictive polarization channel stabilization in fiber-optic quantum networks",
-        "catchyTitle": "Machine-learning-enabled predictive polarization channel stabilization in fiber-optic quantum networks",
-        "authors": [
-          "Edward W. Steele",
-          "Jacob E. Humberd",
-          "Priya Drashni",
-          "Mohmad Junaid Ul Haq",
-          "Ike Deitch",
-          "Donald R. Reising",
-          "Tian Li"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.14286v2",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.14286v2",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-09",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Preserving the integrity of photonic quantum states transmitted through dynamically fluctuating optical fibers remains a fundamental… Using photon pairs generated via type-II spontaneous parametric down-conversion at 1570 nm, we characterize the temporal evolution of…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Preserving the integrity of photonic quantum states transmitted through dynamically fluctuating optical fibers remains a fundamental…",
-          "method": "Using photon pairs generated via type-II spontaneous parametric down-conversion at 1570 nm, we characterize the temporal evolution of…"
-        }
-      },
-      {
-        "id": "arxiv:2612.14841",
-        "originalTitle": "Integrated quantum key distribution:devices to networks",
-        "catchyTitle": "Integrated quantum key distribution:devices to networks",
-        "authors": [
-          "Yanni Ou",
-          "Xin Hua",
-          "Shang Gao",
-          "Xu Yan",
-          "Qianhui Guo",
-          "Xun Zhu",
-          "Yanxin Han",
-          "Zhikai Lu",
-          "Kai Jin",
-          "Xi Xiao",
-          "Kun Xu"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.14841v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.14841v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-09",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Quantum key distribution (QKD) is widely recognized as a foundational technology for future quantum-secure communications systems and…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Quantum key distribution (QKD) is widely recognized as a foundational technology for future quantum-secure communications systems and…"
-        }
-      },
-      {
-        "id": "arxiv:2612.15380",
-        "originalTitle": "Tight error tolerance thresholds for quantum key distribution",
-        "catchyTitle": "Tight error tolerance thresholds for quantum key distribution",
-        "authors": [
-          "Zhenghang Shi",
-          "Xiao Ling",
-          "Quan Gu",
-          "Zhenyu Du",
-          "Xiongfeng Ma"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.15380v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.15380v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-09",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "The security of quantum key distribution rests on the principle that information gain entails disturbance.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "The security of quantum key distribution rests on the principle that information gain entails disturbance."
         }
       }
     ],
@@ -3562,13 +3610,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-19T18:23:02.569Z",
-      "paperCount": 75
+      "latestFetchedAt": "2026-12-21T08:50:33.397Z",
+      "paperCount": 74
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-19T18:23:02.569Z",
-      "paperCount": 56
+      "latestFetchedAt": "2026-12-21T08:50:33.397Z",
+      "paperCount": 58
     }
   ]
 }
