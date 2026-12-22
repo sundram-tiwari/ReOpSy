@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-22T08:50:02.331Z",
-  "digest": "c95d644953e8b10f0f590296f0a975a2232806259252f8a840b34bc535ebe82a",
+  "generatedAt": "2026-12-22T20:25:06.420Z",
+  "digest": "191857ebe2be3a4d4f02ec42cb32aa7b2e5ef3ca2ebfa0f06872f45ea2e8bbb3",
   "topics": {
     "ai-mental-health": [
       {
@@ -1051,6 +1051,37 @@
     ],
     "blockchain": [
       {
+        "id": "arxiv:2612.35465",
+        "originalTitle": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
+        "catchyTitle": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
+        "authors": [
+          "Markus Jakobsson",
+          "Chanathip Namprempre",
+          "Keir Finlow-Bates"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.35465v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.35465v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-21",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "We describe Winter Solstice, a quantum-secure signature scheme in the Winternitz One-Time Signature (WOTS) family, whose length and… Using a structure in which hash outputs are truncated to a length corresponding to a security parameter, and where public keys are…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "We describe Winter Solstice, a quantum-secure signature scheme in the Winternitz One-Time Signature (WOTS) family, whose length and…",
+          "method": "Using a structure in which hash outputs are truncated to a length corresponding to a security parameter, and where public keys are…"
+        }
+      },
+      {
         "id": "doi:10.3389/fbloc.2026.2009615",
         "originalTitle": "Reg2Chain: bridging regulations to blockchain through automated smart contract generation",
         "catchyTitle": "Reg2Chain: bridging regulations to blockchain through automated smart contract generation",
@@ -1740,34 +1771,6 @@
           "goal": "Blockchain-based services rely on oracles to incorporate external information into on-chain execution.",
           "method": "In this paper, we evaluate C-LLM, a representative LLM-based oracle, under scenarios in which malicious nodes generate factually…"
         }
-      },
-      {
-        "id": "arxiv:2612.02245",
-        "originalTitle": "Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
-        "catchyTitle": "Exposure of Virtual Asset Service Providers to Quantum Cryptanalysis: A Comparative Analysis with the Banking System and Public Blockchains in Brazil and the United",
-        "authors": [
-          "Luciano Juvinski"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.02245v2",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.02245v2",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-01",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "This paper examines the risk that quantum computing poses to public-key cryptography from the perspective of virtual asset service…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "This paper examines the risk that quantum computing poses to public-key cryptography from the perspective of virtual asset service…"
-        }
       }
     ],
     "quantum-communication": [
@@ -1867,6 +1870,75 @@
         "summaryParts": {
           "goal": "We introduce a novel QKD protocol in which information is encoded in the permutation structure of multi-qudit states rather than in…",
           "method": "Our results demonstrate that permutation-based encoding, combined with Haar-randomization and circuit-level implementability, unifies…"
+        }
+      },
+      {
+        "id": "arxiv:2612.35384",
+        "originalTitle": "Scaling the Resource-Centric, Task-based (ReCeTa) Framework for Quantum Network Control",
+        "catchyTitle": "Scaling the Resource-Centric, Task-based (ReCeTa) Framework for Quantum Network Control",
+        "authors": [
+          "Alexander Pirker",
+          "Belen Munoz",
+          "Igor Kadota",
+          "Robert J. Hayek",
+          "Alexander Kolar",
+          "Joaquin Chung",
+          "Rajkumar Kettimuthu"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.35384v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.35384v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-21",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Layered network architectures are a powerful abstraction to organize the functionalities of classical networks. The resource-centric, task-based (ReCeTa) framework for quantum network control puts resources and tasks at its core operational…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Layered network architectures are a powerful abstraction to organize the functionalities of classical networks.",
+          "method": "The resource-centric, task-based (ReCeTa) framework for quantum network control puts resources and tasks at its core operational…"
+        }
+      },
+      {
+        "id": "arxiv:2612.35472",
+        "originalTitle": "Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks",
+        "catchyTitle": "Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks",
+        "authors": [
+          "Surabhi Luthra",
+          "Tenzan Araki",
+          "Armands Strikis",
+          "Dan E. Browne",
+          "Joseph F. Goodwin"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.35472v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.35472v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-21",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Maximally-modular quantum architectures, in which each module hosts a minimal number of physical qubits, are a promising route towards… We find that the best strategy depends on how long the local operations used to measure each check take.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Maximally-modular quantum architectures, in which each module hosts a minimal number of physical qubits, are a promising route towards…",
+          "method": "To address this, we introduce a multi-level framework for scheduling the syndrome extraction of qLDPC codes in such architectures.",
+          "finding": "We find that the best strategy depends on how long the local operations used to measure each check take."
         }
       },
       {
@@ -2434,62 +2506,6 @@
         "summaryParts": {
           "goal": "Hybrid Quantum Key Distribution (QKD) networks combine trusted-relay (TR), entanglement-swapping repeater (REP), and optical-bypass…"
         }
-      },
-      {
-        "id": "arxiv:2612.22827",
-        "originalTitle": "Non-idealities and Multiparameter Estimation in Quantum Network Tomography",
-        "catchyTitle": "Non-idealities and Multiparameter Estimation in Quantum Network Tomography",
-        "authors": [
-          "Athira Kalavampara Raghunadhan",
-          "Matheus Guedes De Andrade",
-          "Don Towsley",
-          "Indrakshi Dey",
-          "Daniel Kilper",
-          "Nicola Marchetti"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.22827v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.22827v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-14",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Quantum network tomography (QNT) estimates internal network parameters from measurements at accessible monitor nodes. We develop a two-step protocol for monitors with different calibrated memory rates and intermediate nodes with a common unknown rate.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Quantum network tomography (QNT) estimates internal network parameters from measurements at accessible monitor nodes.",
-          "method": "We develop a two-step protocol for monitors with different calibrated memory rates and intermediate nodes with a common unknown rate."
-        }
-      },
-      {
-        "id": "doi:10.1038/s41534-026-01442-5",
-        "originalTitle": "Fault-tolerant measurement-device-independent quantum key distribution with noisy non-Gaussian error correction",
-        "catchyTitle": "Fault-tolerant measurement-device-independent quantum key distribution with noisy non-Gaussian error correction",
-        "authors": [
-          "Zhiyue Zuo",
-          "Stefano Pirandola"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1038/s41534-026-01442-5",
-        "venue": "npj Quantum Information",
-        "pdfUrl": null,
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1038/s41534-026-01442-5",
-        "published": "2026-12-14",
-        "summary": "Crossref publication record, dated 2026-12-14. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "surveillance-anomaly-detection": [
@@ -3745,13 +3761,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-22T08:50:02.331Z",
-      "paperCount": 70
+      "latestFetchedAt": "2026-12-22T20:25:06.420Z",
+      "paperCount": 69
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-22T08:50:02.331Z",
-      "paperCount": 65
+      "latestFetchedAt": "2026-12-22T20:25:06.420Z",
+      "paperCount": 66
     }
   ]
 }
