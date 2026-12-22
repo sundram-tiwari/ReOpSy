@@ -1,10 +1,75 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-21T08:50:33.397Z",
-  "digest": "c1aea05e285200843b44d05587d875d7ffddfeb4ff48c7b54b32ee2ee0486ae9",
+  "generatedAt": "2026-12-22T08:50:02.331Z",
+  "digest": "c95d644953e8b10f0f590296f0a975a2232806259252f8a840b34bc535ebe82a",
   "topics": {
     "ai-mental-health": [
+      {
+        "id": "arxiv:2612.34799",
+        "originalTitle": "Conditional Gains from Large Language Model Responses in Estimating Depressive Symptoms among Older Adults",
+        "catchyTitle": "Conditional Gains from Large Language Model Responses in Estimating Depressive Symptoms among Older Adults",
+        "authors": [
+          "Namwoo Kim",
+          "Yoonjin Yoon"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.34799v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.34799v1",
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-21",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "As populations age, understanding how depressive symptoms vary across demographic subgroups is increasingly important for public… When only demographic attributes were available, modeling them directly sometimes yielded more accurate estimates.",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "As populations age, understanding how depressive symptoms vary across demographic subgroups is increasingly important for public…",
+          "method": "Using a large health survey of older adults in Korea, we generated PHQ-9 responses from individual demographic and health profiles and…",
+          "finding": "When only demographic attributes were available, modeling them directly sometimes yielded more accurate estimates."
+        }
+      },
+      {
+        "id": "arxiv:2612.33290",
+        "originalTitle": "Fusing Audio-Text Models with Large Language Models for Multimodal Depression Screening",
+        "catchyTitle": "Fusing Audio-Text Models with Large Language Models for Multimodal Depression Screening",
+        "authors": [
+          "Yuan Zhou",
+          "Changsong Liu",
+          "Jinhan Zou",
+          "Minggui Huang",
+          "Jinghui Qin",
+          "Rumin Zhang"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.33290v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.33290v1",
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-20",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Adolescent depression is a major public-health concern, yet timely screening remains difficult to provide at scale. Using the depression subset of MMPsy, we evaluate Mental-Perceiver ensembles at the participant level, compare their predictions with…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Adolescent depression is a major public-health concern, yet timely screening remains difficult to provide at scale.",
+          "method": "Using the depression subset of MMPsy, we evaluate Mental-Perceiver ensembles at the participant level, compare their predictions with…"
+        }
+      },
       {
         "id": "arxiv:2612.30217",
         "originalTitle": "Bridges to Support: Understanding Practical Opportunities and Boundaries for AI during Mental Health Crisis",
@@ -42,6 +107,42 @@
         "summaryKind": "extractive",
         "summaryParts": {
           "goal": "As the use of AI chatbots for mental health support increases, AI systems remain constrained in their ability to deliver safe and…"
+        }
+      },
+      {
+        "id": "arxiv:2612.31555",
+        "originalTitle": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+        "catchyTitle": "Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures",
+        "authors": [
+          "Ruiheng Yu",
+          "Martin Katzman",
+          "Alexandria Greifenberger",
+          "Elssa Toumeh",
+          "Sachinthya Lokuge",
+          "Tia Sternat",
+          "Xinyu Qin",
+          "Lu Wang"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.31555v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.31555v1",
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-18",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming… We evaluate multimodal decision-level fusion that combines resting-state fMRI connectivity graphs with clinical measures (sleep…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Population-based screening for Major Depressive Disorder requires balancing sensitivity against specificity to avoid overwhelming…",
+          "method": "We evaluate multimodal decision-level fusion that combines resting-state fMRI connectivity graphs with clinical measures (sleep…"
         }
       },
       {
@@ -345,6 +446,39 @@
       }
     ],
     "autism-diagnosis": [
+      {
+        "id": "arxiv:2612.34492",
+        "originalTitle": "What Drives Near-Perfect Accuracy in Autism-Labeled Face Classification? An Interventional Study of Benchmark Confounding",
+        "catchyTitle": "What Drives Near-Perfect Accuracy in Autism-Labeled Face Classification? An Interventional Study of Benchmark Confounding",
+        "authors": [
+          "Yassine Himeur",
+          "Khadija Slimani",
+          "Shadi Atalla",
+          "Hussain Al-Ahmad",
+          "Faycal Bensaali"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.34492v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.34492v1",
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-21",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Deep networks are reported to separate autistic from typically developing (TD) children in face photographs with 90--99% accuracy. We audit FADC, to our knowledge the largest public autism-labeled face set (7,921 images) and the one with the highest reported…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Deep networks are reported to separate autistic from typically developing (TD) children in face photographs with 90--99% accuracy.",
+          "method": "We audit FADC, to our knowledge the largest public autism-labeled face set (7,921 images) and the one with the highest reported…"
+        }
+      },
       {
         "id": "arxiv:2612.29984",
         "originalTitle": "Is It the Brain or the Scanner? Virtual Rescanning Audits AI-Based Autism Diagnosis Across Hospitals",
@@ -913,31 +1047,98 @@
         "doi": "10.1109/icssas68835.2026.11559416",
         "published": "2026-05-28",
         "summary": "Crossref publication record, dated 2026-05-28. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.62110/sciencein.jist.2026.v14.1597",
-        "originalTitle": "Machine learning and Deep learning approaches for the early diagnosis of Autism spectrum disorder: A review",
-        "catchyTitle": "Machine learning and Deep learning approaches for the early diagnosis of Autism spectrum disorder: A review",
-        "authors": [
-          "Anupama N",
-          "Chandrashekar M Patil"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.62110/sciencein.jist.2026.v14.1597",
-        "venue": "Journal of Integrated Science and Technology",
-        "pdfUrl": null,
-        "topics": [
-          "autism-diagnosis"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.62110/sciencein.jist.2026.v14.1597",
-        "published": "2026-05-20",
-        "summary": "Crossref publication record, dated 2026-05-20. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "blockchain": [
+      {
+        "id": "doi:10.3389/fbloc.2026.2009615",
+        "originalTitle": "Reg2Chain: bridging regulations to blockchain through automated smart contract generation",
+        "catchyTitle": "Reg2Chain: bridging regulations to blockchain through automated smart contract generation",
+        "authors": [
+          "Sarah Kohail",
+          "Rima Grati",
+          "Khouloud Boukadi",
+          "Francesca De Luzi",
+          "Massimo Mecella"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.3389/fbloc.2026.2009615",
+        "venue": "Frontiers in Blockchain",
+        "pdfUrl": null,
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.3389/fbloc.2026.2009615",
+        "published": "2026-12-21",
+        "summary": "Crossref publication record, dated 2026-12-21. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.32360",
+        "originalTitle": "NEAT: A Decentralized High-Performance Cross-Chain Bridge",
+        "catchyTitle": "NEAT: A Decentralized High-Performance Cross-Chain Bridge",
+        "authors": [
+          "Liangrong Chen",
+          "Ru Cheng",
+          "Maofan Yin",
+          "Lizan Zhou",
+          "Chenyuan Wu"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.32360v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.32360v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-19",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Cross-chain bridges are used extensively in the blockchain industry, yet they still suffer from high latency and their design… To address these challenges, we present NEAT, a decentralized cross-chain bridge combining self-governed verification with efficient…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Cross-chain bridges are used extensively in the blockchain industry, yet they still suffer from high latency and their design…",
+          "method": "To address these challenges, we present NEAT, a decentralized cross-chain bridge combining self-governed verification with efficient…"
+        }
+      },
+      {
+        "id": "arxiv:2612.32533",
+        "originalTitle": "Who Should Deliver? Delivery Governance and Blockchain Adoption in a Restaurant-Platform Supply Chain",
+        "catchyTitle": "Who Should Deliver? Delivery Governance and Blockchain Adoption in a Restaurant-Platform Supply Chain",
+        "authors": [
+          "Enhui Ding",
+          "Ran Gu",
+          "Shigui Ma"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.32533v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.32533v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-19",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Online food-delivery platforms allocate delivery authority, commissions, technology costs, and investment returns between restaurants… We develop a continuous-time Stackelberg game in which the restaurant invests in dish quality, the platform invests in…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Online food-delivery platforms allocate delivery authority, commissions, technology costs, and investment returns between restaurants…",
+          "method": "We develop a continuous-time Stackelberg game in which the restaurant invests in dish quality, the platform invests in…"
+        }
+      },
       {
         "id": "arxiv:2612.28331",
         "originalTitle": "Paired int8 Secure Aggregation for Blockchain-Auditable BLE Federated Learning",
@@ -1567,107 +1768,167 @@
         "summaryParts": {
           "goal": "This paper examines the risk that quantum computing poses to public-key cryptography from the perspective of virtual asset service…"
         }
-      },
-      {
-        "id": "arxiv:2611.38874",
-        "originalTitle": "Confidential Model Sharing Protocol for Distributed Transfer Learning and Blockchain-Governed Access",
-        "catchyTitle": "Confidential Model Sharing Protocol for Distributed Transfer Learning and Blockchain-Governed Access",
-        "authors": [
-          "Zeeshan Ali",
-          "Walter Tiberti",
-          "Andrea Marotta",
-          "Dajana Cassioli"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2611.38874v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2611.38874v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-11-28",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "One of the main challenges of collaborative transfer learning (TL) is the secure model sharing across distributed edge nodes. In this paper, we propose a novel protocol for the secure publication of models and controlled access in distributed environments.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "One of the main challenges of collaborative transfer learning (TL) is the secure model sharing across distributed edge nodes.",
-          "method": "In this paper, we propose a novel protocol for the secure publication of models and controlled access in distributed environments."
-        }
-      },
-      {
-        "id": "arxiv:2611.38890",
-        "originalTitle": "Structure-Aware Merkle Trees for Tamper-Localizable Dataset and Model Integrity on Blockchain and Distributed Storage",
-        "catchyTitle": "Structure-Aware Merkle Trees for Tamper-Localizable Dataset and Model Integrity on Blockchain and Distributed Storage",
-        "authors": [
-          "Zeeshan Ali",
-          "Dajana Cassioli"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2611.38890v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2611.38890v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-11-28",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Datasets and machine learning (ML) models are often exchanged between organizations that do not fully trust each other. We propose a structure-aware Merkle tree that follows the artifact's own structure: tabular datasets are hashed column by column and…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "Datasets and machine learning (ML) models are often exchanged between organizations that do not fully trust each other.",
-          "method": "We propose a structure-aware Merkle tree that follows the artifact's own structure: tabular datasets are hashed column by column and…"
-        }
-      },
-      {
-        "id": "arxiv:2611.37105",
-        "originalTitle": "LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale",
-        "catchyTitle": "LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale",
-        "authors": [
-          "Yucheng Huang",
-          "Jinbo Wen",
-          "Jiawen Kang",
-          "Tenghui Huang",
-          "Ming Li",
-          "Chengjun Cai",
-          "Hongfa Ding",
-          "Shuyuan Lin"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2611.37105v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2611.37105v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-11-27",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Smart contract vulnerabilities pose serious security risks to decentralized applications. To address these challenges, we present LineageForge, a framework that leverages Large Language Models (LLMs) to construct verifiable…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Smart contract vulnerabilities pose serious security risks to decentralized applications.",
-          "method": "To address these challenges, we present LineageForge, a framework that leverages Large Language Models (LLMs) to construct verifiable…"
-        }
       }
     ],
     "quantum-communication": [
+      {
+        "id": "arxiv:2612.34371",
+        "originalTitle": "Noise-protected quantum state transfer between distant nodes in a quantum network",
+        "catchyTitle": "Noise-protected quantum state transfer between distant nodes in a quantum network",
+        "authors": [
+          "Syeda Aliya Batool",
+          "Iñigo Arrazola",
+          "Peter Rabl"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.34371v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.34371v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-21",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Low-frequency noise and slow parameter drifts represent a major practical limitation for many quantum information processing… The two approaches target different experimental regimes and, taken together, provide a broadly applicable framework to protect…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Low-frequency noise and slow parameter drifts represent a major practical limitation for many quantum information processing…",
+          "method": "The two approaches target different experimental regimes and, taken together, provide a broadly applicable framework to protect…"
+        }
+      },
+      {
+        "id": "arxiv:2612.34449",
+        "originalTitle": "A self-monitoring CV-QKD transceiver architecture with integrated quantum random number generation",
+        "catchyTitle": "A self-monitoring CV-QKD transceiver architecture with integrated quantum random number generation",
+        "authors": [
+          "Thomas Liege",
+          "Tommaso Bertapelle",
+          "Alexis Rosio",
+          "Giuseppe Vallone",
+          "Eleni Diamanti",
+          "Paolo Villoresi",
+          "Marco Avesani",
+          "Yoann Piétri"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.34449v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.34449v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-21",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "With the rapid development of continuous-variable quantum key distribution (CV-QKD) systems, it is necessary to improve scalability… To this end, we propose a CV-QKD transceiver architecture, based on a coherent detection at Alice's side, allowing to precisely…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "With the rapid development of continuous-variable quantum key distribution (CV-QKD) systems, it is necessary to improve scalability…",
+          "method": "To this end, we propose a CV-QKD transceiver architecture, based on a coherent detection at Alice's side, allowing to precisely…"
+        }
+      },
+      {
+        "id": "arxiv:2612.34552",
+        "originalTitle": "A Permutation-Aware Deterministic Quantum Key Distribution Protocol in High-Dimensional Multi-Qudit Systems",
+        "catchyTitle": "A Permutation-Aware Deterministic Quantum Key Distribution Protocol in High-Dimensional Multi-Qudit Systems",
+        "authors": [
+          "Neha Bag",
+          "Rohit Sarma Sarkar",
+          "Avishek Adhikari"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.34552v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.34552v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-21",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "We introduce a novel QKD protocol in which information is encoded in the permutation structure of multi-qudit states rather than in… Our results demonstrate that permutation-based encoding, combined with Haar-randomization and circuit-level implementability, unifies…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "We introduce a novel QKD protocol in which information is encoded in the permutation structure of multi-qudit states rather than in…",
+          "method": "Our results demonstrate that permutation-based encoding, combined with Haar-randomization and circuit-level implementability, unifies…"
+        }
+      },
+      {
+        "id": "arxiv:2612.32305",
+        "originalTitle": "Device independent quantum key activation with nonlocality dilution",
+        "catchyTitle": "Device independent quantum key activation with nonlocality dilution",
+        "authors": [
+          "Subhendu B. Ghosh",
+          "Ranendu Adhikary",
+          "Ram Krishna Patra"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.32305v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.32305v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-19",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Nonlocal correlations are the fundamental resource for device-independent quantum key distribution (DIQKD). In this work, we demonstrate that DIQKD key activation can occur even with a strict decrease in the degree of nonlocality.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Nonlocal correlations are the fundamental resource for device-independent quantum key distribution (DIQKD).",
+          "finding": "In this work, we demonstrate that DIQKD key activation can occur even with a strict decrease in the degree of nonlocality."
+        }
+      },
+      {
+        "id": "arxiv:2612.32491",
+        "originalTitle": "Sending-or-not-sending quantum key distribution: An effective-measurement approach",
+        "catchyTitle": "Sending-or-not-sending quantum key distribution: An effective-measurement approach",
+        "authors": [
+          "Georgi Bebrov"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.32491v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.32491v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-19",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "We investigate sending-or-not-sending (SNS) quantum key distribution using an effective-measurement approach. Using the source-replacement scheme, we express the conditional entropy of Alice's raw bit given Eve's quantum information in terms of…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "We investigate sending-or-not-sending (SNS) quantum key distribution using an effective-measurement approach.",
+          "method": "Using the source-replacement scheme, we express the conditional entropy of Alice's raw bit given Eve's quantum information in terms of…"
+        }
+      },
       {
         "id": "arxiv:2612.30233",
         "originalTitle": "Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine",
@@ -2229,155 +2490,78 @@
         "doi": "10.1038/s41534-026-01442-5",
         "published": "2026-12-14",
         "summary": "Crossref publication record, dated 2026-12-14. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "arxiv:2612.20900",
-        "originalTitle": "Optimal interferometer delays for key rate estimation in high-dimensional QKD",
-        "catchyTitle": "Optimal interferometer delays for key rate estimation in high-dimensional QKD",
-        "authors": [
-          "Roman Solař",
-          "Matej Pivoluska",
-          "Marcus Huber",
-          "Florian Kanitschar"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.20900v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.20900v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-13",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "High-dimensional quantum systems offer attractive theoretical advantages, including improved noise tolerance and potentially higher… We show that useful high-dimensional QKD does not require anything close to full high-dimensional tomography.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "High-dimensional quantum systems offer attractive theoretical advantages, including improved noise tolerance and potentially higher…",
-          "finding": "We show that useful high-dimensional QKD does not require anything close to full high-dimensional tomography."
-        }
-      },
-      {
-        "id": "arxiv:2612.18752",
-        "originalTitle": "Postprocessing of Trojan-Horse Back-Reflections in High-Dimensional Time-Bin Quantum Key Distribution",
-        "catchyTitle": "Postprocessing of Trojan-Horse Back-Reflections in High-Dimensional Time-Bin Quantum Key Distribution",
-        "authors": [
-          "Beatriz Lopes da Costa",
-          "Carlos Andres Melo Luna",
-          "Karin Burger",
-          "Fabian Steinlechner",
-          "Christopher Spiess"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.18752v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.18752v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-11",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "High-dimensional quantum states are a promising resource for quantum key distribution (QKD), offering increased secure key rates and… We propose countermeasures to mitigate Trojan-horse attacks in time-bin setups.",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "High-dimensional quantum states are a promising resource for quantum key distribution (QKD), offering increased secure key rates and…",
-          "method": "We propose countermeasures to mitigate Trojan-horse attacks in time-bin setups."
-        }
-      },
-      {
-        "id": "doi:10.1088/1402-4896/aebf04",
-        "originalTitle": "Quantum teleportation in a noisy Bell pair quantum channel",
-        "catchyTitle": "Quantum teleportation in a noisy Bell pair quantum channel",
-        "authors": [
-          "Chamss Eddoha Touhami Kadiri",
-          "Hamid Ez-Zahraouy"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1088/1402-4896/aebf04",
-        "venue": "Physica Scripta",
-        "pdfUrl": null,
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1088/1402-4896/aebf04",
-        "published": "2026-12-11",
-        "summary": "Crossref publication record, dated 2026-12-11. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1142/s0219749926500309",
-        "originalTitle": "A Bell-State Extension of Loop-Back Quantum Key Distribution with Noncommuting Channel Encoding",
-        "catchyTitle": "A Bell-State Extension of Loop-Back Quantum Key Distribution with Noncommuting Channel Encoding",
-        "authors": [
-          "Luis Adrin Lizama-Perez"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1142/s0219749926500309",
-        "venue": "International Journal of Quantum Information",
-        "pdfUrl": null,
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1142/s0219749926500309",
-        "published": "2026-12-11",
-        "summary": "Crossref publication record, dated 2026-12-11. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "arxiv:2612.16409",
-        "originalTitle": "System-Size-Independent Entanglement Benchmarking in Untrusted Quantum Networks",
-        "catchyTitle": "System-Size-Independent Entanglement Benchmarking in Untrusted Quantum Networks",
-        "authors": [
-          "Che-Ming Li",
-          "Chien-Ying Huang",
-          "Shih-Hsuan Chen",
-          "Zhi-En Lu",
-          "Cheng-Hsin Yu",
-          "Teh-Lu Liao",
-          "Hsin-Pin Lo",
-          "Hiroki Takesue",
-          "Chih-Sung Chuu",
-          "Yueh-Nan Chen"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.16409v2",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.16409v2",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-10",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Fidelity benchmarking of quantum networks suffers from measurement artifacts scaling with node count. Experimentally, using two settings, we verify telecom-wavelength four-photon entanglement surpassing classical limits, and we…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "Fidelity benchmarking of quantum networks suffers from measurement artifacts scaling with node count.",
-          "method": "Experimentally, using two settings, we verify telecom-wavelength four-photon entanglement surpassing classical limits, and we…"
-        }
       }
     ],
     "surveillance-anomaly-detection": [
+      {
+        "id": "arxiv:2612.33025",
+        "originalTitle": "EvoVAD: Data-Centric Recursive Self-Improvement for Video Anomaly Detection",
+        "catchyTitle": "EvoVAD: Data-Centric Recursive Self-Improvement for Video Anomaly Detection",
+        "authors": [
+          "Zihao Liu",
+          "Yulin Li",
+          "Li Jiang",
+          "Jian Zhao",
+          "Zhuotao Tian"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.33025v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.33025v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-20",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Real-world Video Anomaly Detection (VAD) requires detectors to adapt to dynamic environments, yet conventional models remain static… To overcome these limitations, we propose the first model-agnostic, data-centric RSI framework for VAD, EvoVAD, which shifts the…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Real-world Video Anomaly Detection (VAD) requires detectors to adapt to dynamic environments, yet conventional models remain static…",
+          "method": "To overcome these limitations, we propose the first model-agnostic, data-centric RSI framework for VAD, EvoVAD, which shifts the…"
+        }
+      },
+      {
+        "id": "arxiv:2612.33103",
+        "originalTitle": "Linguistic Continual Learning for Video Anomaly Detection",
+        "catchyTitle": "Linguistic Continual Learning for Video Anomaly Detection",
+        "authors": [
+          "Zhanjie Wu",
+          "Mingpi Tan",
+          "Miaoqing Wang",
+          "Haowei Liu",
+          "Shuai Huang",
+          "Jiankang Zheng",
+          "Jiaxu Leng",
+          "Xinbo Gao"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.33103v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.33103v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-20",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Existing video anomaly detection (VAD) methods are predominantly developed under static data distributions, limiting their ability to… Motivated by the potential of linguistic learning to explicitly extract transferable anomaly experiences, we introduce a Linguistic…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Existing video anomaly detection (VAD) methods are predominantly developed under static data distributions, limiting their ability to…",
+          "method": "Motivated by the potential of linguistic learning to explicitly extract transferable anomaly experiences, we introduce a Linguistic…"
+        }
+      },
       {
         "id": "arxiv:2612.26062",
         "originalTitle": "CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift",
@@ -3011,55 +3195,6 @@
         "doi": "10.3390/s26196107",
         "published": "2026-09-26",
         "summary": "Crossref publication record, dated 2026-09-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.3390/s26113298",
-        "originalTitle": "Crash-Test Curve Anomaly Detection via Multi-View Context Augmentation",
-        "catchyTitle": "Crash-Test Curve Anomaly Detection via Multi-View Context Augmentation",
-        "authors": [
-          "Chang Zhou",
-          "Boqin Zhang",
-          "Zhao Liu",
-          "Ping Zhu"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.3390/s26113298",
-        "venue": "Sensors",
-        "pdfUrl": null,
-        "topics": [
-          "surveillance-anomaly-detection"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.3390/s26113298",
-        "published": "2026-05-22",
-        "summary": "Crossref publication record, dated 2026-05-22. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1609/aaai.v40i4.37299",
-        "originalTitle": "Unsupervised Multi-View Visual Anomaly Detection via Progressive Homography-Guided Alignment",
-        "catchyTitle": "Unsupervised Multi-View Visual Anomaly Detection via Progressive Homography-Guided Alignment",
-        "authors": [
-          "Xintao Chen",
-          "Xiaohao Xu",
-          "Bozhong Zheng",
-          "Yun Liu",
-          "Yingna Wu"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1609/aaai.v40i4.37299",
-        "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
-        "pdfUrl": null,
-        "topics": [
-          "surveillance-anomaly-detection"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1609/aaai.v40i4.37299",
-        "published": "2026-03-14",
-        "summary": "Crossref publication record, dated 2026-03-14. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "discovery": [
@@ -3610,13 +3745,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-21T08:50:33.397Z",
-      "paperCount": 74
+      "latestFetchedAt": "2026-12-22T08:50:02.331Z",
+      "paperCount": 70
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-21T08:50:33.397Z",
-      "paperCount": 58
+      "latestFetchedAt": "2026-12-22T08:50:02.331Z",
+      "paperCount": 65
     }
   ]
 }
