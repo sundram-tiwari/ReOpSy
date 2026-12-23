@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-22T20:25:06.420Z",
-  "digest": "191857ebe2be3a4d4f02ec42cb32aa7b2e5ef3ca2ebfa0f06872f45ea2e8bbb3",
+  "generatedAt": "2026-12-23T08:44:39.756Z",
+  "digest": "51dbf1018fed86eb115ed4e623deb0a182a01dbd33958fe10f1798c6d75fc639",
   "topics": {
     "ai-mental-health": [
       {
@@ -1051,6 +1051,35 @@
     ],
     "blockchain": [
       {
+        "id": "arxiv:2612.37242",
+        "originalTitle": "When Does a Filtered Finding Count as a Miss? A Case Study of AI-Assisted Smart Contract Auditing",
+        "catchyTitle": "When Does a Filtered Finding Count as a Miss? A Case Study of AI-Assisted Smart Contract Auditing",
+        "authors": [
+          "Mingrui Li"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.37242v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.37242v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-22",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "An issue can be absent from a final audit queue because the system never described its mechanism or because review failed to retain a… For each reference issue, we propose recording whether the tool recognized it, whether its recorded action label matched the…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "An issue can be absent from a final audit queue because the system never described its mechanism or because review failed to retain a…",
+          "method": "For each reference issue, we propose recording whether the tool recognized it, whether its recorded action label matched the…"
+        }
+      },
+      {
         "id": "arxiv:2612.35465",
         "originalTitle": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
         "catchyTitle": "Winter Solstice: A Compact Constant-Sum Winternitz One-Time Signature for Quantum-Secure Blockchains",
@@ -1739,41 +1768,106 @@
         "summaryParts": {
           "goal": "Multilateral data marketplaces were expected to underpin the data economy, yet many have stayed thin or closed."
         }
-      },
-      {
-        "id": "arxiv:2612.04147",
-        "originalTitle": "Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services",
-        "catchyTitle": "Assessing the Robustness of LLM-Based Oracles for Blockchain-Based Services",
-        "authors": [
-          "Gianluca Di Paola",
-          "Alessandro Vitobello",
-          "Elisabetta Di Nitto",
-          "Giovanni Quattrocchi"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.04147v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.04147v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": "10.1007/978-981-92-8606-5_24",
-        "published": "2026-12-02",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Blockchain-based services rely on oracles to incorporate external information into on-chain execution. In this paper, we evaluate C-LLM, a representative LLM-based oracle, under scenarios in which malicious nodes generate factually…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "Blockchain-based services rely on oracles to incorporate external information into on-chain execution.",
-          "method": "In this paper, we evaluate C-LLM, a representative LLM-based oracle, under scenarios in which malicious nodes generate factually…"
-        }
       }
     ],
     "quantum-communication": [
+      {
+        "id": "arxiv:2612.36806",
+        "originalTitle": "Generation of High-Fidelity W States and Qutrit Encoding for Quantum Key Distribution",
+        "catchyTitle": "Generation of High-Fidelity W States and Qutrit Encoding for Quantum Key Distribution",
+        "authors": [
+          "Abhishek Mandal",
+          "Joy Ghosh",
+          "Sougato Bose",
+          "Maruthi Manoj Brundavanam",
+          "Shailendra K. Varshney"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.36806v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.36806v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-22",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "High-dimensional quantum systems require W class states and qutrits, which serve as essential resources for multipartite quantum… Additionally, we propose an interferometric detection scheme that maps the excitation onto accessible photonic modes, allowing the…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "High-dimensional quantum systems require W class states and qutrits, which serve as essential resources for multipartite quantum…",
+          "method": "Additionally, we propose an interferometric detection scheme that maps the excitation onto accessible photonic modes, allowing the…"
+        }
+      },
+      {
+        "id": "arxiv:2612.37332",
+        "originalTitle": "Long-distance secure communication in a peer-to-peer network integrating heterogeneous QKD links and DSKE",
+        "catchyTitle": "Long-distance secure communication in a peer-to-peer network integrating heterogeneous QKD links and DSKE",
+        "authors": [
+          "Jacob Johannsson",
+          "Reem Mandil",
+          "Taleen Abraham",
+          "Jie Lin",
+          "Yen-An Shih",
+          "Abhay Verma",
+          "Jeongwan Jin",
+          "Hoi-Kwong Lo",
+          "Li Qian"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.37332v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.37332v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-22",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Quantum key distribution is information-theoretically secure, but its rates fall sharply with distance; symmetric pre-shared key… We combine them, using the distributed symmetric key establishment protocol.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Quantum key distribution is information-theoretically secure, but its rates fall sharply with distance; symmetric pre-shared key…",
+          "method": "We combine them, using the distributed symmetric key establishment protocol."
+        }
+      },
+      {
+        "id": "doi:10.22331/q-2026-12-22-2313",
+        "originalTitle": "Modeling and Characterization of Arbitrary Order Pulse Correlations for Quantum Key Distribution",
+        "catchyTitle": "Modeling and Characterization of Arbitrary Order Pulse Correlations for Quantum Key Distribution",
+        "authors": [
+          "Ainhoa Agulleiro",
+          "Fadri Grünenfelder",
+          "Margarida Pereira",
+          "Guillermo Currás-Lorenzo",
+          "Hugo Zbinden",
+          "Marcos Curty",
+          "Davide Rusca"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.22331/q-2026-12-22-2313",
+        "venue": "Quantum",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.22331/q-2026-12-22-2313",
+        "published": "2026-12-22",
+        "summary": "Crossref publication record, dated 2026-12-22. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
       {
         "id": "arxiv:2612.34371",
         "originalTitle": "Noise-protected quantum state transfer between distant nodes in a quantum network",
@@ -1939,6 +2033,80 @@
           "goal": "Maximally-modular quantum architectures, in which each module hosts a minimal number of physical qubits, are a promising route towards…",
           "method": "To address this, we introduce a multi-level framework for scheduling the syndrome extraction of qLDPC codes in such architectures.",
           "finding": "We find that the best strategy depends on how long the local operations used to measure each check take."
+        }
+      },
+      {
+        "id": "arxiv:2612.35733",
+        "originalTitle": "Dual-band gigahertz-clocked quantum key distribution with quantum-dot single-photon sources",
+        "catchyTitle": "Dual-band gigahertz-clocked quantum key distribution with quantum-dot single-photon sources",
+        "authors": [
+          "Koray Kaymazlar",
+          "Mareike Schmitz",
+          "Robert Behrends",
+          "Lucas Rickert",
+          "Felix Scheunemann",
+          "Martin von Helversen",
+          "Hanqing Liu",
+          "Shulun Li",
+          "Haiqiao Ni",
+          "Jochen Kaupp",
+          "Yorick Reum",
+          "Tobias Huber-Loyola",
+          "Sven Höfling",
+          "Andreas Pfenning",
+          "Zhichuan Niu",
+          "Tobias Heindel"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.35733v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.35733v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-21",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Semiconductor quantum dots have matured into a leading platform for deterministic single-photon sources and have recently shown an… Here we implement polarization-encoded BB84 QKD at gigahertz system clock rates using quantum-dot single-photon sources in two…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Semiconductor quantum dots have matured into a leading platform for deterministic single-photon sources and have recently shown an…",
+          "method": "Here we implement polarization-encoded BB84 QKD at gigahertz system clock rates using quantum-dot single-photon sources in two…"
+        }
+      },
+      {
+        "id": "arxiv:2612.35934",
+        "originalTitle": "Gravity as a side channel in quantum key distribution",
+        "catchyTitle": "Gravity as a side channel in quantum key distribution",
+        "authors": [
+          "Moustafa Ismail",
+          "David Mattingly"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.35934v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.35934v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-21",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Security proofs for quantum key distribution usually assume that an eavesdropper, Eve, knows nothing about the basis or the bit chosen… Using the BB84 protocol as a testing ground, we ask how much Eve can learn about Alice's bit solely from gravitational leakage…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Security proofs for quantum key distribution usually assume that an eavesdropper, Eve, knows nothing about the basis or the bit chosen…",
+          "method": "Using the BB84 protocol as a testing ground, we ask how much Eve can learn about Alice's bit solely from gravitational leakage…"
         }
       },
       {
@@ -2372,143 +2540,39 @@
           "goal": "Entanglement distribution over wireless free-space optical (FSO) links is limited by photon-delivery losses, finite…",
           "method": "Specifically, we develop a purification-aware model that captures memory dephasing, flying-qubit depolarization, multi-round…"
         }
-      },
-      {
-        "id": "arxiv:2612.25427",
-        "originalTitle": "A Telecom Photon-Pair Source from a PPLN Micro-Ring Resonator for Quantum Networks",
-        "catchyTitle": "A Telecom Photon-Pair Source from a PPLN Micro-Ring Resonator for Quantum Networks",
-        "authors": [
-          "J. Petrovic",
-          "M. Wu",
-          "N. Kuznetsov",
-          "Z. Li",
-          "T. Kippenberg",
-          "T. Brydges"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.25427v2",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.25427v2",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-15",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Integrated photonics is a highly promising avenue for the development of compact, field-deployable photon sources for quantum networks. This work demonstrates the utility of these devices as entangled photon-pair sources for deployed quantum networks through a simple…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Integrated photonics is a highly promising avenue for the development of compact, field-deployable photon sources for quantum networks.",
-          "method": "This work demonstrates the utility of these devices as entangled photon-pair sources for deployed quantum networks through a simple…"
-        }
-      },
-      {
-        "id": "doi:10.1002/qute.70562",
-        "originalTitle": "The Fidelity of Controlled Quantum Teleportation in a Noisy Environment",
-        "catchyTitle": "The Fidelity of Controlled Quantum Teleportation in a Noisy Environment",
-        "authors": [
-          "Wen‐Jing Wei",
-          "Ting Gao",
-          "Feng‐Li Yan"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1002/qute.70562",
-        "venue": "Advanced Quantum Technologies",
-        "pdfUrl": null,
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1002/qute.70562",
-        "published": "2026-12-15",
-        "summary": "Crossref publication record, dated 2026-12-15. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1002/qute.70570",
-        "originalTitle": "Acceleration‐Parameterized Noise in CV‐MDI Quantum Key Distribution",
-        "catchyTitle": "Acceleration‐Parameterized Noise in CV‐MDI Quantum Key Distribution",
-        "authors": [
-          "Yongxi He",
-          "Jian Zhou"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1002/qute.70570",
-        "venue": "Advanced Quantum Technologies",
-        "pdfUrl": null,
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1002/qute.70570",
-        "published": "2026-12-15",
-        "summary": "Crossref publication record, dated 2026-12-15. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1103/rvrf-btb1",
-        "originalTitle": "Asymptotically tight security analysis of quantum key distribution based on universal source compression",
-        "catchyTitle": "Asymptotically tight security analysis of quantum key distribution based on universal source compression",
-        "authors": [
-          "Takaya Matsuura",
-          "Shinichiro Yamano",
-          "Yui Kuramochi",
-          "Toshihiko Sasaki",
-          "Masato Koashi"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1103/rvrf-btb1",
-        "venue": "PRX Quantum",
-        "pdfUrl": null,
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1103/rvrf-btb1",
-        "published": "2026-12-15",
-        "summary": "Crossref publication record, dated 2026-12-15. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "arxiv:2612.22251",
-        "originalTitle": "QAHR: QBER-Budgeted Online Routing in Hybrid-QKD Networks",
-        "catchyTitle": "QAHR: QBER-Budgeted Online Routing in Hybrid-QKD Networks",
-        "authors": [
-          "Suvajyoti Biswas",
-          "Neel Kanth Kundu",
-          "Pankaj Kumar"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.22251v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.22251v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-14",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Hybrid Quantum Key Distribution (QKD) networks combine trusted-relay (TR), entanglement-swapping repeater (REP), and optical-bypass…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Hybrid Quantum Key Distribution (QKD) networks combine trusted-relay (TR), entanglement-swapping repeater (REP), and optical-bypass…"
-        }
       }
     ],
     "surveillance-anomaly-detection": [
+      {
+        "id": "arxiv:2612.36624",
+        "originalTitle": "FoVDet3D: Multi-Camera 3D Object Detection from UAVs without a Fixed 3D Output Region",
+        "catchyTitle": "FoVDet3D: Multi-Camera 3D Object Detection from UAVs without a Fixed 3D Output Region",
+        "authors": [
+          "Sungjun Shin"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.36624v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.36624v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-22",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "In oblique aerial images, vehicles can remain visible well beyond the boundaries of a detector's 3D output region. On the official UAV3D task, our single-frame model achieves 0.684 validation mAP and 0.678 test mAP.",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "In oblique aerial images, vehicles can remain visible well beyond the boundaries of a detector's 3D output region.",
+          "method": "We present FoVDet3D, a multi-camera detector for unmanned aerial vehicles (UAVs) that predicts 3D box centers without specifying this…",
+          "finding": "On the official UAV3D task, our single-frame model achieves 0.684 validation mAP and 0.678 test mAP."
+        }
+      },
       {
         "id": "arxiv:2612.33025",
         "originalTitle": "EvoVAD: Data-Centric Recursive Self-Improvement for Video Anomaly Detection",
@@ -3188,29 +3252,6 @@
         "doi": "10.1007/s11760-026-05759-8",
         "published": "2026-09-30",
         "summary": "Crossref publication record, dated 2026-09-30. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.3390/s26196107",
-        "originalTitle": "Semi-Supervised Multi-View SVDD via Manifold-Regularized Dictionary Learning for Anomaly Detection",
-        "catchyTitle": "Semi-Supervised Multi-View SVDD via Manifold-Regularized Dictionary Learning for Anomaly Detection",
-        "authors": [
-          "Yong Tang",
-          "Bo Liu",
-          "Yanshan Xiao"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.3390/s26196107",
-        "venue": "Sensors",
-        "pdfUrl": null,
-        "topics": [
-          "surveillance-anomaly-detection"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.3390/s26196107",
-        "published": "2026-09-26",
-        "summary": "Crossref publication record, dated 2026-09-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "discovery": [
@@ -3761,13 +3802,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-22T20:25:06.420Z",
-      "paperCount": 69
+      "latestFetchedAt": "2026-12-23T08:44:39.756Z",
+      "paperCount": 66
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-22T20:25:06.420Z",
-      "paperCount": 66
+      "latestFetchedAt": "2026-12-23T08:44:39.756Z",
+      "paperCount": 69
     }
   ]
 }
