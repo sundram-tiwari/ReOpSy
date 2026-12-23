@@ -1,10 +1,54 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-23T08:44:39.756Z",
-  "digest": "51dbf1018fed86eb115ed4e623deb0a182a01dbd33958fe10f1798c6d75fc639",
+  "generatedAt": "2026-12-23T19:56:48.367Z",
+  "digest": "7a95951c3d2a921c28066a45cb7f5a21189e438b3eb8c172f6a8ddc40a9107b4",
   "topics": {
     "ai-mental-health": [
+      {
+        "id": "doi:10.1177/09287329261515518",
+        "originalTitle": "Music listening habits and self-reported depression and anxiety across the age span: An exploratory machine learning study",
+        "catchyTitle": "Music listening habits and self-reported depression and anxiety across the age span: An exploratory machine learning study",
+        "authors": [
+          "Gözde Özsezer",
+          "Özüm Erkin"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1177/09287329261515518",
+        "venue": "Technology and Health Care",
+        "pdfUrl": null,
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1177/09287329261515518",
+        "published": "2026-12-23",
+        "summary": "Crossref publication record, dated 2026-12-23. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.1371/journal.pone.0349270",
+        "originalTitle": "Predicting unmet mental health treatment need in adolescents with anxiety or depression: Cross-year temporal validation of interpretable machine learning models",
+        "catchyTitle": "Predicting unmet mental health treatment need in adolescents with anxiety or depression: Cross-year temporal validation of interpretable machine learning models",
+        "authors": [
+          "Yu Zhang",
+          "GuangZheng Wan"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1371/journal.pone.0349270",
+        "venue": "PLOS One",
+        "pdfUrl": null,
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1371/journal.pone.0349270",
+        "published": "2026-12-23",
+        "summary": "Crossref publication record, dated 2026-12-23. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
       {
         "id": "arxiv:2612.34799",
         "originalTitle": "Conditional Gains from Large Language Model Responses in Estimating Depressive Symptoms among Older Adults",
@@ -64,7 +108,7 @@
         "openAccess": true,
         "summary": "Adolescent depression is a major public-health concern, yet timely screening remains difficult to provide at scale. Using the depression subset of MMPsy, we evaluate Mental-Perceiver ensembles at the participant level, compare their predictions with…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
           "goal": "Adolescent depression is a major public-health concern, yet timely screening remains difficult to provide at scale.",
           "method": "Using the depression subset of MMPsy, we evaluate Mental-Perceiver ensembles at the participant level, compare their predictions with…"
@@ -1051,6 +1095,33 @@
     ],
     "blockchain": [
       {
+        "id": "doi:10.3389/fbloc.2026.2029415",
+        "originalTitle": "SatDSL: satellite data trading domain-specific language for secure smart contract generation",
+        "catchyTitle": "SatDSL: satellite data trading domain-specific language for secure smart contract generation",
+        "authors": [
+          "Bin Peng",
+          "Yuanhao Wu",
+          "Yi Lu",
+          "Yuhao Jiang",
+          "Yibei Wang",
+          "Xi Li",
+          "Bin Wen"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.3389/fbloc.2026.2029415",
+        "venue": "Frontiers in Blockchain",
+        "pdfUrl": null,
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.3389/fbloc.2026.2029415",
+        "published": "2026-12-23",
+        "summary": "Crossref publication record, dated 2026-12-23. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
         "id": "arxiv:2612.37242",
         "originalTitle": "When Does a Filtered Finding Count as a Miss? A Case Study of AI-Assisted Smart Contract Auditing",
         "catchyTitle": "When Does a Filtered Finding Count as a Miss? A Case Study of AI-Assisted Smart Contract Auditing",
@@ -1737,36 +1808,6 @@
         "summaryParts": {
           "goal": "Web3 has evolved into a multi-chain ecosystem, yet identity and trust remain fragmented: verified users and reputable entities cannot…",
           "method": "To address this gap, we present DIDBridge, a dynamic and verifiable framework for cross-chain identity governance that enables target…"
-        }
-      },
-      {
-        "id": "arxiv:2612.03030",
-        "originalTitle": "Decentralized in design, concentrated in operation: Why a blockchain-based data marketplace did not become a sustained market",
-        "catchyTitle": "Decentralized in design, concentrated in operation: Why a blockchain-based data marketplace did not become a sustained market",
-        "authors": [
-          "Teruaki Hayashi",
-          "Takumi Shimizu",
-          "Hiroyasu Matsushima"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.03030v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.03030v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-02",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Multilateral data marketplaces were expected to underpin the data economy, yet many have stayed thin or closed.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Multilateral data marketplaces were expected to underpin the data economy, yet many have stayed thin or closed."
         }
       }
     ],
@@ -3802,13 +3843,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-23T08:44:39.756Z",
-      "paperCount": 66
+      "latestFetchedAt": "2026-12-23T19:56:48.367Z",
+      "paperCount": 69
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-23T08:44:39.756Z",
-      "paperCount": 69
+      "latestFetchedAt": "2026-12-23T19:56:48.367Z",
+      "paperCount": 68
     }
   ]
 }
