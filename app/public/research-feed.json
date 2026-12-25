@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-25T08:57:49.919Z",
-  "digest": "16432f4333843924cae429df7ddf294857c9ebe475d97fde5fa656ba953b07b9",
+  "generatedAt": "2026-12-25T19:48:46.601Z",
+  "digest": "83cab80cdd85bffd42b39f20c60bc801ee5fbcbfb4e0b4fdbffb97936734a488",
   "topics": {
     "ai-mental-health": [
       {
@@ -2006,11 +2006,11 @@
         "published": "2026-12-21",
         "status": "preprint",
         "openAccess": true,
-        "summary": "Low-frequency noise and slow parameter drifts represent a major practical limitation for many quantum information processing… The two approaches target different experimental regimes and, taken together, provide a broadly applicable framework to protect…",
+        "summary": "To address this open problem, we investigate two complementary noise-mitigation strategies based on continuous and pulsed dynamical… The two approaches target different experimental regimes and, taken together, provide a broadly applicable framework to protect…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
-          "goal": "Low-frequency noise and slow parameter drifts represent a major practical limitation for many quantum information processing…",
+          "goal": "To address this open problem, we investigate two complementary noise-mitigation strategies based on continuous and pulsed dynamical…",
           "method": "The two approaches target different experimental regimes and, taken together, provide a broadly applicable framework to protect…"
         }
       },
@@ -3843,12 +3843,12 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-25T08:57:49.919Z",
+      "latestFetchedAt": "2026-12-25T19:48:46.601Z",
       "paperCount": 68
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-25T08:57:49.919Z",
+      "latestFetchedAt": "2026-12-25T19:48:46.601Z",
       "paperCount": 69
     }
   ]
