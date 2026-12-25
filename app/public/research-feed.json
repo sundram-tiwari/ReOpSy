@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-24T08:48:10.128Z",
-  "digest": "84db36900f0c5d76612938ed5be871fb4dc76e6cd6ae6d8bac403544de207d00",
+  "generatedAt": "2026-12-25T08:57:49.919Z",
+  "digest": "16432f4333843924cae429df7ddf294857c9ebe475d97fde5fa656ba953b07b9",
   "topics": {
     "ai-mental-health": [
       {
@@ -1095,6 +1095,66 @@
     ],
     "blockchain": [
       {
+        "id": "arxiv:2612.40408",
+        "originalTitle": "An Empirical Study of Blockchain Application Attacks",
+        "catchyTitle": "An Empirical Study of Blockchain Application Attacks",
+        "authors": [
+          "Rui Xi",
+          "Zehua Wang",
+          "Karthik Pattabiraman"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.40408v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.40408v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-24",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Blockchain application attacks exploit weaknesses in financial services and their interactions.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Blockchain application attacks exploit weaknesses in financial services and their interactions."
+        }
+      },
+      {
+        "id": "arxiv:2612.40962",
+        "originalTitle": "A Permissioned Blockchain-Based Decentralised Land Registry System Using Hyperledger Fabric and IPFS",
+        "catchyTitle": "A Permissioned Blockchain-Based Decentralised Land Registry System Using Hyperledger Fabric and IPFS",
+        "authors": [
+          "Tuğçe Erdoğan",
+          "Hüseyin Bodur"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.40962v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.40962v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-24",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Land registry systems are critical e-government services for protecting property rights and ensuring transaction security. The results demonstrate that the proposed approach offers a secure and feasible digital land registry infrastructure.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Land registry systems are critical e-government services for protecting property rights and ensuring transaction security.",
+          "finding": "The results demonstrate that the proposed approach offers a secure and feasible digital land registry infrastructure."
+        }
+      },
+      {
         "id": "arxiv:2612.38960",
         "originalTitle": "Deanonymizing Blockchain RPC Users via Transaction Behavior Patterns",
         "catchyTitle": "Deanonymizing Blockchain RPC Users via Transaction Behavior Patterns",
@@ -1741,77 +1801,41 @@
           "goal": "LHashMov is a linear-hash-based spatiotemporal index that supports amortized O(1) insertion and update for moving objects, but cannot…",
           "method": "We show that timestamp-based deferral causes false negatives under commit lag and enables attacks using modified timestamps or forged…"
         }
-      },
-      {
-        "id": "arxiv:2612.07467",
-        "originalTitle": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
-        "catchyTitle": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
-        "authors": [
-          "Leo Brunswic",
-          "Jinhua Wang",
-          "Prajakt Tagalpallewar",
-          "Biswa Sengupta"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.07467v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.07467v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-04",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "As recent results in mathematics show, Lean has become a first-class language for language-model agents, dramatically changing the… We propose Lean-Blockchain Agentic Coding: each version is a block that the Lean kernel accepts with the proofs of what it changes…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "As recent results in mathematics show, Lean has become a first-class language for language-model agents, dramatically changing the…",
-          "method": "We propose Lean-Blockchain Agentic Coding: each version is a block that the Lean kernel accepts with the proofs of what it changes…"
-        }
-      },
-      {
-        "id": "arxiv:2612.05445",
-        "originalTitle": "CrossDID: Privacy-preserving and Accountable Cross-chain Decentralized Identity Management with Proactive Committees",
-        "catchyTitle": "CrossDID: Privacy-preserving and Accountable Cross-chain Decentralized Identity Management with Proactive Committees",
-        "authors": [
-          "Jie Yin",
-          "Fuyi Wang",
-          "Yang Xiao",
-          "Qingqi Pei",
-          "Lichuan Ma",
-          "Bowen Zhao",
-          "Jianfeng Ma",
-          "Jianying Zhou"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.05445v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.05445v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-03",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Decentralized identity (DID) deployments remain fragmented across heterogeneous blockchains, so a verifier in one domain cannot… We propose CrossDID, a privacy-preserving and accountable framework for cross-chain DID and verifiable credential (VC) state…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "Decentralized identity (DID) deployments remain fragmented across heterogeneous blockchains, so a verifier in one domain cannot…",
-          "method": "We propose CrossDID, a privacy-preserving and accountable framework for cross-chain DID and verifiable credential (VC) state…"
-        }
       }
     ],
     "quantum-communication": [
+      {
+        "id": "arxiv:2612.40384",
+        "originalTitle": "A systematic framework for constructing explicit Bell inequalities in general quantum networks",
+        "catchyTitle": "A systematic framework for constructing explicit Bell inequalities in general quantum networks",
+        "authors": [
+          "Yanning Jia",
+          "Mengyan Li",
+          "Fenzhuo Guo",
+          "Haifeng Dong",
+          "Fei Gao"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.40384v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.40384v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-24",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "We develop a unified framework based on the universal exclusivity of local linear combinations that offers considerable flexibility in…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "method": "We develop a unified framework based on the universal exclusivity of local linear combinations that offers considerable flexibility in…"
+        }
+      },
       {
         "id": "doi:10.1142/s0219749926500309",
         "originalTitle": "A bell-state extension of loop-back quantum key distribution with noncommuting channel encoding",
@@ -2537,41 +2561,43 @@
         "summaryParts": {
           "goal": "A quantum key distribution system is shown to produce count rate on an alert detector that consistently surpasses the eavesdropper's…"
         }
-      },
+      }
+    ],
+    "surveillance-anomaly-detection": [
       {
-        "id": "arxiv:2612.24505",
-        "originalTitle": "Practical phase-noise considerations for deployed twin-field quantum key distribution",
-        "catchyTitle": "Practical phase-noise considerations for deployed twin-field quantum key distribution",
+        "id": "arxiv:2612.41140",
+        "originalTitle": "Contextualized Hypotheses for Real-Time Online Video Anomaly Detection",
+        "catchyTitle": "Contextualized Hypotheses for Real-Time Online Video Anomaly Detection",
         "authors": [
-          "Hilma Karlsson",
-          "Vaishali Adya",
-          "Giulio Foletto",
-          "Katia Gallo"
+          "Riccardo Benevelli",
+          "Benedetta Liberatori",
+          "Alberto Ancilotto",
+          "Elisabetta Farella",
+          "Elisa Ricci",
+          "Lorenzo Vaquero"
         ],
         "source": "arxiv",
         "year": 2026,
-        "url": "https://arxiv.org/abs/2612.24505v1",
+        "url": "https://arxiv.org/abs/2612.41140v1",
         "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.24505v1",
+        "pdfUrl": "https://arxiv.org/pdf/2612.41140v1",
         "topics": [
-          "quantum-communication"
+          "surveillance-anomaly-detection"
         ],
         "likes": 0,
         "summaryBasis": "abstract",
         "doi": null,
-        "published": "2026-12-15",
+        "published": "2026-12-24",
         "status": "preprint",
         "openAccess": true,
-        "summary": "Twin-field quantum key distribution allows a repeater-like rate-distance scaling by interfering phase-coherent weak fields at an… We evaluate the complete chain over symmetric and asymmetric fiber spools and over an asymmetric deployed configuration with a total…",
+        "summary": "Video Anomaly Detection (VAD) in streaming settings must identify rare, open-ended, and scene-dependent events while operating online… We propose CHAD (Contextualized Hypotheses for Anomaly Detection), a training-free VAD framework supporting online inference…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
-          "goal": "Twin-field quantum key distribution allows a repeater-like rate-distance scaling by interfering phase-coherent weak fields at an…",
-          "method": "We evaluate the complete chain over symmetric and asymmetric fiber spools and over an asymmetric deployed configuration with a total…"
+          "goal": "Video Anomaly Detection (VAD) in streaming settings must identify rare, open-ended, and scene-dependent events while operating online…",
+          "method": "We propose CHAD (Contextualized Hypotheses for Anomaly Detection), a training-free VAD framework supporting online inference…"
         }
-      }
-    ],
-    "surveillance-anomaly-detection": [
+      },
       {
         "id": "arxiv:2612.38336",
         "originalTitle": "ReCAP: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration",
@@ -3267,30 +3293,6 @@
         "doi": "10.1145/3767308.3836311",
         "published": "2026-11-09",
         "summary": "Crossref publication record, dated 2026-11-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1007/s10489-026-07549-8",
-        "originalTitle": "Spatiotemporal reverse distillation with memory-augmented pseudo-anomaly learning for unsupervised video anomaly detection",
-        "catchyTitle": "Spatiotemporal reverse distillation with memory-augmented pseudo-anomaly learning for unsupervised video anomaly detection",
-        "authors": [
-          "Guolong Li",
-          "Shifeng Li",
-          "Jinyu Wei",
-          "Shuai Guo"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1007/s10489-026-07549-8",
-        "venue": "Applied Intelligence",
-        "pdfUrl": null,
-        "topics": [
-          "surveillance-anomaly-detection"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1007/s10489-026-07549-8",
-        "published": "2026-10-22",
-        "summary": "Crossref publication record, dated 2026-10-22. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "discovery": [
@@ -3841,13 +3843,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-24T08:48:10.128Z",
-      "paperCount": 69
+      "latestFetchedAt": "2026-12-25T08:57:49.919Z",
+      "paperCount": 68
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-24T08:48:10.128Z",
-      "paperCount": 68
+      "latestFetchedAt": "2026-12-25T08:57:49.919Z",
+      "paperCount": 69
     }
   ]
 }
