@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-25T19:48:46.601Z",
-  "digest": "83cab80cdd85bffd42b39f20c60bc801ee5fbcbfb4e0b4fdbffb97936734a488",
+  "generatedAt": "2026-12-26T18:50:20.356Z",
+  "digest": "dcad388eee9c5e36412a9779ec583dc26e3a58dd8fee38ac4fcebbff94e715df",
   "topics": {
     "ai-mental-health": [
       {
@@ -1957,6 +1957,29 @@
         }
       },
       {
+        "id": "doi:10.11648/j.net.20261302.13",
+        "originalTitle": "End-to-End Modelling of NV-13C Quantum-Repeater Chains: Range, Secret-Key Rate and Control Tolerance",
+        "catchyTitle": "End-to-End Modelling of NV-13C Quantum-Repeater Chains: Range, Secret-Key Rate and Control Tolerance",
+        "authors": [
+          "Andry Ramanaharivony",
+          "Malalatiana Ramafiarisona",
+          "Radoniaina Rasoamanana"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.11648/j.net.20261302.13",
+        "venue": "Advances in Networks",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.11648/j.net.20261302.13",
+        "published": "2026-12-22",
+        "summary": "Crossref publication record, dated 2026-12-22. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
         "id": "doi:10.22331/q-2026-12-22-2313",
         "originalTitle": "Modeling and Characterization of Arbitrary Order Pulse Correlations for Quantum Key Distribution",
         "catchyTitle": "Modeling and Characterization of Arbitrary Order Pulse Correlations for Quantum Key Distribution",
@@ -2531,35 +2554,6 @@
         "summaryParts": {
           "goal": "Random numbers play a critical role in cryptography and are essential for ensuring the security of consumer multimedia data, including…",
           "method": "Physics Informed Neural Networks (PINNs) provide a framework for incorporating physical knowledge into the learning process."
-        }
-      },
-      {
-        "id": "arxiv:2612.24387",
-        "originalTitle": "QKD System with Inevitable Alert for Detector-Control Attacks",
-        "catchyTitle": "QKD System with Inevitable Alert for Detector-Control Attacks",
-        "authors": [
-          "Salem F. Hegazy",
-          "Bahaa E. A. Saleh"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.24387v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.24387v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": "10.1364/cleo_fs.2025.ff114_2",
-        "published": "2026-12-15",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "A quantum key distribution system is shown to produce count rate on an alert detector that consistently surpasses the eavesdropper's…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "A quantum key distribution system is shown to produce count rate on an alert detector that consistently surpasses the eavesdropper's…"
         }
       }
     ],
@@ -3843,13 +3837,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-25T19:48:46.601Z",
-      "paperCount": 68
+      "latestFetchedAt": "2026-12-26T18:50:20.356Z",
+      "paperCount": 69
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-25T19:48:46.601Z",
-      "paperCount": 69
+      "latestFetchedAt": "2026-12-26T18:50:20.356Z",
+      "paperCount": 68
     }
   ]
 }
