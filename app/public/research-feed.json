@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-26T18:50:20.356Z",
-  "digest": "dcad388eee9c5e36412a9779ec583dc26e3a58dd8fee38ac4fcebbff94e715df",
+  "generatedAt": "2026-12-28T09:45:13.315Z",
+  "digest": "88539fde24bfa17a672a4916101a0a0217ef04371e013d8a225de567c57fdc7a",
   "topics": {
     "ai-mental-health": [
       {
@@ -491,6 +491,33 @@
     ],
     "autism-diagnosis": [
       {
+        "id": "doi:10.84143/je0y6g96",
+        "originalTitle": "Early Detection of Autism Spectrum Disorder in Children Using Transfer Learning and Explainable Deep Learning",
+        "catchyTitle": "Early Detection of Autism Spectrum Disorder in Children Using Transfer Learning and Explainable Deep Learning",
+        "authors": [
+          "Bukola Bukola",
+          "Abimbola Ajibade",
+          "Isaac Aroyewun",
+          "Olutomisin Orogbemi",
+          "Toluwase Olowookere",
+          "Ponmile Daramola",
+          "Rukayat Oyewole"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.84143/je0y6g96",
+        "venue": "PROCEEDINGS OF THE AFRICAN SYMPOSIUM ON BIG DATA, ANALYTICS AND MACHINE INTELLIGENCE",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.84143/je0y6g96",
+        "published": "2026-12-27",
+        "summary": "Crossref publication record, dated 2026-12-27. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
         "id": "arxiv:2612.34492",
         "originalTitle": "What Drives Near-Perfect Accuracy in Autism-Labeled Face Classification? An Interventional Study of Benchmark Confounding",
         "catchyTitle": "What Drives Near-Perfect Accuracy in Autism-Labeled Face Classification? An Interventional Study of Benchmark Confounding",
@@ -765,6 +792,28 @@
         "likes": 0,
         "summaryBasis": "metadata",
         "doi": "10.3389/fpsyg.2026.2020782",
+        "published": "2026-11-26",
+        "summary": "Crossref publication record, dated 2026-11-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "doi:10.55549/epstem.1631",
+        "originalTitle": "The Impact of SMOTENC on Supervised Machine Learning Techniques for Age-Specific Autism Screening",
+        "catchyTitle": "The Impact of SMOTENC on Supervised Machine Learning Techniques for Age-Specific Autism Screening",
+        "authors": [
+          "Ali Hussein Abdulrasool",
+          "Ayad Hameed Mousa"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.55549/epstem.1631",
+        "venue": "The Eurasia Proceedings of Science, Technology, Engineering and Mathematics",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.55549/epstem.1631",
         "published": "2026-11-26",
         "summary": "Crossref publication record, dated 2026-11-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       },
@@ -1047,50 +1096,6 @@
         "doi": "10.63766/spujstmr.26.000078",
         "published": "2026-07-01",
         "summary": "Crossref publication record, dated 2026-07-01. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1109/iciics67880.2026.11483382",
-        "originalTitle": "Comprehensive Analysis of Machine Learning and Deep Learning Approaches for Autism Spectrum Disorder Detection",
-        "catchyTitle": "Comprehensive Analysis of Machine Learning and Deep Learning Approaches for Autism Spectrum Disorder Detection",
-        "authors": [
-          "Sucharitha Gowdiperu",
-          "Sheshikala Martha"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1109/iciics67880.2026.11483382",
-        "venue": "2026 3rd International Conference on Integrated Intelligence and Communication Systems (ICIICS)",
-        "pdfUrl": null,
-        "topics": [
-          "autism-diagnosis"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1109/iciics67880.2026.11483382",
-        "published": "2026-06-17",
-        "summary": "Crossref publication record, dated 2026-06-17. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1109/icssas68835.2026.11559416",
-        "originalTitle": "Analysis and Detection of Autism Spectrum Disorder Using Machine Learning and Deep Learning Techniques",
-        "catchyTitle": "Analysis and Detection of Autism Spectrum Disorder Using Machine Learning and Deep Learning Techniques",
-        "authors": [
-          "Bhavana V R",
-          "Ravi Kumar V"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1109/icssas68835.2026.11559416",
-        "venue": "2026 4th International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS)",
-        "pdfUrl": null,
-        "topics": [
-          "autism-diagnosis"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1109/icssas68835.2026.11559416",
-        "published": "2026-05-28",
-        "summary": "Crossref publication record, dated 2026-05-28. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "blockchain": [
@@ -3837,12 +3842,12 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-26T18:50:20.356Z",
+      "latestFetchedAt": "2026-12-28T09:45:13.315Z",
       "paperCount": 69
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-26T18:50:20.356Z",
+      "latestFetchedAt": "2026-12-28T09:45:13.315Z",
       "paperCount": 68
     }
   ]
