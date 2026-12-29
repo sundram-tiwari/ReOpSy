@@ -1,10 +1,53 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-28T09:45:13.315Z",
-  "digest": "88539fde24bfa17a672a4916101a0a0217ef04371e013d8a225de567c57fdc7a",
+  "generatedAt": "2026-12-29T09:28:54.441Z",
+  "digest": "61b5f41b68d77b0dc1de1589fe8402f8c8af792cdb2e3d40edee8897c2b05efb",
   "topics": {
     "ai-mental-health": [
+      {
+        "id": "arxiv:2612.41898",
+        "originalTitle": "A language model for eliciting evidence and identifying core concerns in depression counselling",
+        "catchyTitle": "A language model for eliciting evidence and identifying core concerns in depression counselling",
+        "authors": [
+          "Jiaxiang Liu",
+          "Dixuan Zhang",
+          "Mengting Jia",
+          "Feng Guo",
+          "Wen Zhang",
+          "Yang Li",
+          "Zijie Meng",
+          "Jiayi Liu",
+          "Yusong Wang",
+          "Xijian Deng",
+          "Shangyang Li",
+          "Jiawei Du",
+          "Zuozhu Liu",
+          "Yonggui Yuan",
+          "Song Tong",
+          "Mingkun Xu"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.41898v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.41898v1",
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-25",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "In depression counselling, clients often reveal their difficulties gradually.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "In depression counselling, clients often reveal their difficulties gradually."
+        }
+      },
       {
         "id": "doi:10.1177/09287329261515518",
         "originalTitle": "Music listening habits and self-reported depression and anxiety across the age span: An exploratory machine learning study",
@@ -490,6 +533,41 @@
       }
     ],
     "autism-diagnosis": [
+      {
+        "id": "arxiv:2612.44934",
+        "originalTitle": "Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder",
+        "catchyTitle": "Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder",
+        "authors": [
+          "Giuseppe Antonio Motisi",
+          "Gianmarco Tiddia",
+          "Francesca Lizzi",
+          "Francesca Mainas",
+          "Sara Calderoni",
+          "Alessandra Retico",
+          "Piernicola Oliva"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.44934v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.44934v1",
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-28",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Autism Spectrum Disorder (ASD) is a complex neurodevelopmental condition characterized by atypical social interaction, restricted and… Here, we introduce a joint fusion model that evaluates the integration of transformers and GNNs for binary ASD classification.",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Autism Spectrum Disorder (ASD) is a complex neurodevelopmental condition characterized by atypical social interaction, restricted and…",
+          "method": "Here, we introduce a joint fusion model that evaluates the integration of transformers and GNNs for binary ASD classification."
+        }
+      },
       {
         "id": "doi:10.84143/je0y6g96",
         "originalTitle": "Early Detection of Autism Spectrum Disorder in Children Using Transfer Learning and Explainable Deep Learning",
@@ -1073,36 +1151,48 @@
         "doi": "10.1038/s41598-026-59539-y",
         "published": "2026-07-11",
         "summary": "Crossref publication record, dated 2026-07-11. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.63766/spujstmr.26.000078",
-        "originalTitle": "Machine Learning and Deep Learning Techniques for the Prediction of Autism Spectrum Disorder: A Comprehensive Review",
-        "catchyTitle": "Machine Learning and Deep Learning Techniques for the Prediction of Autism Spectrum Disorder: A Comprehensive Review",
-        "authors": [
-          "Gaurangkumar Patel",
-          "H.B. Pandya",
-          "B.H. Trivedi"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.63766/spujstmr.26.000078",
-        "venue": "SPU - Journal of Science, Technology and Management Research",
-        "pdfUrl": null,
-        "topics": [
-          "autism-diagnosis"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.63766/spujstmr.26.000078",
-        "published": "2026-07-01",
-        "summary": "Crossref publication record, dated 2026-07-01. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "blockchain": [
       {
+        "id": "arxiv:2612.44604",
+        "originalTitle": "One Test is Enough: Blockchain-Enabled Trustworthy Distributed Computing",
+        "catchyTitle": "One Test is Enough: Blockchain-Enabled Trustworthy Distributed Computing",
+        "authors": [
+          "Yuwei Le",
+          "Xintong Ling",
+          "Kun Huang",
+          "Xiaoyang Zhou",
+          "Guilu Wu",
+          "Jiaheng Wang",
+          "Yongming Huang"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.44604v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.44604v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-28",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "In this work, we present a blockchain-enabled trustworthy distributed computing framework. In our proposed framework, a client delegates workloads to a pool of remote workers and verifies only a small, randomly sampled subset…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "In this work, we present a blockchain-enabled trustworthy distributed computing framework.",
+          "method": "In our proposed framework, a client delegates workloads to a pool of remote workers and verifies only a small, randomly sampled subset…"
+        }
+      },
+      {
         "id": "arxiv:2612.40408",
-        "originalTitle": "An Empirical Study of Blockchain Application Attacks",
-        "catchyTitle": "An Empirical Study of Blockchain Application Attacks",
+        "originalTitle": "Demystifying Blockchain Application Attacks",
+        "catchyTitle": "Demystifying Blockchain Application Attacks",
         "authors": [
           "Rui Xi",
           "Zehua Wang",
@@ -1110,9 +1200,9 @@
         ],
         "source": "arxiv",
         "year": 2026,
-        "url": "https://arxiv.org/abs/2612.40408v1",
+        "url": "https://arxiv.org/abs/2612.40408v2",
         "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.40408v1",
+        "pdfUrl": "https://arxiv.org/pdf/2612.40408v2",
         "topics": [
           "blockchain"
         ],
@@ -1776,39 +1866,72 @@
           "goal": "This paper proposes a privacy-preserving personalized federated learning framework for cyberattack detection in blockchain networks.",
           "method": "The proposed framework addresses the challenges of heterogeneous data distributions across mining nodes and protecting sensitive…"
         }
-      },
+      }
+    ],
+    "quantum-communication": [
       {
-        "id": "arxiv:2612.06898",
-        "originalTitle": "A Blockchain-Enabled Integrity Verification: A Framework for LHashMov Spatiotemporal Indexing",
-        "catchyTitle": "A Blockchain-Enabled Integrity Verification: A Framework for LHashMov Spatiotemporal Indexing",
+        "id": "arxiv:2612.43669",
+        "originalTitle": "Finite-Key Side-Channel-Secure Quantum Key Distribution with Asymptotically Optimal Privacy Entropy",
+        "catchyTitle": "Finite-Key Side-Channel-Secure Quantum Key Distribution with Asymptotically Optimal Privacy Entropy",
         "authors": [
-          "Natalia Chaudhry",
-          "Muhammad Murtaza Yousaf"
+          "Cong Jiang",
+          "Xiang-Bin Wang"
         ],
         "source": "arxiv",
         "year": 2026,
-        "url": "https://arxiv.org/abs/2612.06898v1",
+        "url": "https://arxiv.org/abs/2612.43669v1",
         "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.06898v1",
+        "pdfUrl": "https://arxiv.org/pdf/2612.43669v1",
         "topics": [
-          "blockchain"
+          "quantum-communication"
         ],
         "likes": 0,
         "summaryBasis": "abstract",
         "doi": null,
-        "published": "2026-12-04",
+        "published": "2026-12-27",
         "status": "preprint",
         "openAccess": true,
-        "summary": "LHashMov is a linear-hash-based spatiotemporal index that supports amortized O(1) insertion and update for moving objects, but cannot… We show that timestamp-based deferral causes false negatives under commit lag and enables attacks using modified timestamps or forged…",
+        "summary": "We propose a unified side-channel-secure quantum key distribution protocol with asymptotically optimal privacy entropy (AOPE-SCS).",
         "summarySource": "arxiv",
         "summaryKind": "extractive",
         "summaryParts": {
-          "goal": "LHashMov is a linear-hash-based spatiotemporal index that supports amortized O(1) insertion and update for moving objects, but cannot…",
-          "method": "We show that timestamp-based deferral causes false negatives under commit lag and enables attacks using modified timestamps or forged…"
+          "method": "We propose a unified side-channel-secure quantum key distribution protocol with asymptotically optimal privacy entropy (AOPE-SCS)."
         }
-      }
-    ],
-    "quantum-communication": [
+      },
+      {
+        "id": "arxiv:2612.41695",
+        "originalTitle": "Wideband Error-Feedback Quantization Noise Shaping for Pilot-Assisted Continuous-Variable Quantum Key Distribution with Low-Resolution Digital-to-Analog Converters",
+        "catchyTitle": "Wideband Error-Feedback Quantization Noise Shaping for Pilot-Assisted Continuous-Variable Quantum Key Distribution with Low-Resolution Digital-to-Analog Converters",
+        "authors": [
+          "Lu Fan",
+          "Yunsong Yin",
+          "Xuesong Xu",
+          "Zhengyu Li",
+          "Song Yu",
+          "Yichen Zhang"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.41695v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.41695v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-25",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "In high-speed continuous-variable quantum key distribution systems, pilot-assisted architectures are widely adopted to support… To overcome this bottleneck, we propose and experimentally demonstrate a wideband weighted least-squares error-feedback noise shaping…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "In high-speed continuous-variable quantum key distribution systems, pilot-assisted architectures are widely adopted to support…",
+          "method": "To overcome this bottleneck, we propose and experimentally demonstrate a wideband weighted least-squares error-feedback noise shaping…"
+        }
+      },
       {
         "id": "arxiv:2612.40384",
         "originalTitle": "A systematic framework for constructing explicit Bell inequalities in general quantum networks",
@@ -2491,78 +2614,41 @@
           "goal": "Sharing optical fibers with classical traffic requires quantum key distribution (QKD) systems to balance signal acceptance against…",
           "method": "We develop an analytical framework for optimizing the spectral and temporal properties of single-photon QKD in the presence of…"
         }
-      },
-      {
-        "id": "arxiv:2612.29768",
-        "originalTitle": "Robust Quantum Communication with Energy-Time Entanglement",
-        "catchyTitle": "Robust Quantum Communication with Energy-Time Entanglement",
-        "authors": [
-          "Markus Leipe",
-          "Manasa Vannadil Surendran",
-          "Nicolas Tangarife Villamizar",
-          "Yugant Hadiyal",
-          "Sebastiano Cocchi",
-          "Carlos Sevilla-Gutiérrez",
-          "Karin Burger",
-          "Carlos Andres Melo Luna",
-          "Meritxell Cabrejo-Ponce",
-          "Fabian Steinlechner"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.29768v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.29768v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-17",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Scaling quantum networks requires protocols that tolerate environmental fluctuations with minimal alignment.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Scaling quantum networks requires protocols that tolerate environmental fluctuations with minimal alignment."
-        }
-      },
-      {
-        "id": "arxiv:2612.29908",
-        "originalTitle": "Physics Informed Neural Surrogate of Henon Heiles Dynamics for QKD Assisted Pseudo-Random Number Generation and Its Application to Cross Image Encryption",
-        "catchyTitle": "Physics Informed Neural Surrogate of Henon Heiles Dynamics for QKD Assisted Pseudo-Random Number Generation and Its Application to Cross Image Encryption",
-        "authors": [
-          "Subhadip Rana",
-          "Arinjay Bhowmick",
-          "Abhipsa Paul",
-          "Mrinal Kanti Mandal"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.29908v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.29908v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-16",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Random numbers play a critical role in cryptography and are essential for ensuring the security of consumer multimedia data, including… Physics Informed Neural Networks (PINNs) provide a framework for incorporating physical knowledge into the learning process.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Random numbers play a critical role in cryptography and are essential for ensuring the security of consumer multimedia data, including…",
-          "method": "Physics Informed Neural Networks (PINNs) provide a framework for incorporating physical knowledge into the learning process."
-        }
       }
     ],
     "surveillance-anomaly-detection": [
+      {
+        "id": "arxiv:2612.44081",
+        "originalTitle": "VineVision: Mobile Multi-Camera Crop Monitoring for Mid-Size Greenhouse Tomato Production",
+        "catchyTitle": "VineVision: Mobile Multi-Camera Crop Monitoring for Mid-Size Greenhouse Tomato Production",
+        "authors": [
+          "Ayush Shah",
+          "Kayen Mehta",
+          "Deen Parak",
+          "Shushawn Saha",
+          "Yousuf Zia"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.44081v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.44081v1",
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-28",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Ontario accounted for 63.9% of Canada's greenhouse area in 2024, yet tomato growers in the province still rely in part on manual fruit…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Ontario accounted for 63.9% of Canada's greenhouse area in 2024, yet tomato growers in the province still rely in part on manual fruit…"
+        }
+      },
       {
         "id": "arxiv:2612.41140",
         "originalTitle": "Contextualized Hypotheses for Real-Time Online Video Anomaly Detection",
@@ -3269,29 +3355,6 @@
         "doi": "10.1145/3767308.3836202",
         "published": "2026-11-09",
         "summary": "Crossref publication record, dated 2026-11-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1145/3767308.3836311",
-        "originalTitle": "Perturb, Aggregate then Reconstruct: Consensus Aggregation and Fourier-Attended Multi-Decoders for Reconstruction-based Multi-View Anomaly Detection",
-        "catchyTitle": "Perturb, Aggregate then Reconstruct: Consensus Aggregation and Fourier-Attended Multi-Decoders for Reconstruction-based Multi-View Anomaly Detection",
-        "authors": [
-          "Yongho Son",
-          "Junyeong Yun",
-          "Je Hyeong Hong"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1145/3767308.3836311",
-        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
-        "pdfUrl": null,
-        "topics": [
-          "surveillance-anomaly-detection"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1145/3767308.3836311",
-        "published": "2026-11-09",
-        "summary": "Crossref publication record, dated 2026-11-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "discovery": [
@@ -3842,13 +3905,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-28T09:45:13.315Z",
-      "paperCount": 69
+      "latestFetchedAt": "2026-12-29T09:28:54.441Z",
+      "paperCount": 67
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-28T09:45:13.315Z",
-      "paperCount": 68
+      "latestFetchedAt": "2026-12-29T09:28:54.441Z",
+      "paperCount": 71
     }
   ]
 }
