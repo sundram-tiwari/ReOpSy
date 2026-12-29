@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-29T09:28:54.441Z",
-  "digest": "61b5f41b68d77b0dc1de1589fe8402f8c8af792cdb2e3d40edee8897c2b05efb",
+  "generatedAt": "2026-12-29T21:11:12.727Z",
+  "digest": "bbf896e54420f59c3c5d458a762364db6ee637e79c75da8d3d25d65634be27d5",
   "topics": {
     "ai-mental-health": [
       {
@@ -1870,6 +1870,30 @@
     ],
     "quantum-communication": [
       {
+        "id": "doi:10.55041/ijcope.v2i12.077",
+        "originalTitle": "Quantum Enhanced Secure Data Communication for Internet of Things Devices Using Quantum Key Distribution",
+        "catchyTitle": "Quantum Enhanced Secure Data Communication for Internet of Things Devices Using Quantum Key Distribution",
+        "authors": [
+          "Sivasubramanyam Medasani",
+          "Bhaskar S",
+          "Akhil Goutham K",
+          "H Vishnu"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.55041/ijcope.v2i12.077",
+        "venue": "INTERNATIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.55041/ijcope.v2i12.077",
+        "published": "2026-12-29",
+        "summary": "Crossref publication record, dated 2026-12-29. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
         "id": "arxiv:2612.43669",
         "originalTitle": "Finite-Key Side-Channel-Secure Quantum Key Distribution with Asymptotically Optimal Privacy Entropy",
         "catchyTitle": "Finite-Key Side-Channel-Secure Quantum Key Distribution with Asymptotically Optimal Privacy Entropy",
@@ -2583,36 +2607,6 @@
         "summaryParts": {
           "goal": "In many open quantum networks, the Hamiltonian and the environment are fixed, and only the state into which excitations are injected…",
           "method": "Eliminating the vacuum removes the injection rate from the matrix to be inverted, so the method is free of stiffness and stays at…"
-        }
-      },
-      {
-        "id": "arxiv:2612.29498",
-        "originalTitle": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
-        "catchyTitle": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
-        "authors": [
-          "Maciej Wiśniewski",
-          "Artur Czerwinski"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.29498v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.29498v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-17",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Sharing optical fibers with classical traffic requires quantum key distribution (QKD) systems to balance signal acceptance against… We develop an analytical framework for optimizing the spectral and temporal properties of single-photon QKD in the presence of…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "Sharing optical fibers with classical traffic requires quantum key distribution (QKD) systems to balance signal acceptance against…",
-          "method": "We develop an analytical framework for optimizing the spectral and temporal properties of single-photon QKD in the presence of…"
         }
       }
     ],
@@ -3905,13 +3899,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-29T09:28:54.441Z",
-      "paperCount": 67
+      "latestFetchedAt": "2026-12-29T21:11:12.727Z",
+      "paperCount": 68
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-29T09:28:54.441Z",
-      "paperCount": 71
+      "latestFetchedAt": "2026-12-29T21:11:12.727Z",
+      "paperCount": 70
     }
   ]
 }
