@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-29T21:11:12.727Z",
-  "digest": "bbf896e54420f59c3c5d458a762364db6ee637e79c75da8d3d25d65634be27d5",
+  "generatedAt": "2026-12-30T09:17:00.870Z",
+  "digest": "05860c8d99c50e658b465ccc08e536b8a3e835c2ceeb1debed4bb4d4e9142cba",
   "topics": {
     "ai-mental-health": [
       {
@@ -1155,6 +1155,104 @@
     ],
     "blockchain": [
       {
+        "id": "arxiv:2612.46232",
+        "originalTitle": "TS-HotIndex: Time-Series-Aware Predictive Query Indexing for Blockchain Data Retrieval",
+        "catchyTitle": "TS-HotIndex: Time-Series-Aware Predictive Query Indexing for Blockchain Data Retrieval",
+        "authors": [
+          "Chenchen Yan",
+          "Junchang Xin",
+          "Yusen Mao",
+          "Zhiqiong Wang"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.46232v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.46232v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-29",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Blockchain systems provide tamper-evident data management, and their historical data are queried repeatedly for verification…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Blockchain systems provide tamper-evident data management, and their historical data are queried repeatedly for verification…"
+        }
+      },
+      {
+        "id": "arxiv:2612.46375",
+        "originalTitle": "HotBC: A Data Hotness-Aware Blockchain Storage Mechanism through Off-Chain Offloading",
+        "catchyTitle": "HotBC: A Data Hotness-Aware Blockchain Storage Mechanism through Off-Chain Offloading",
+        "authors": [
+          "Chenchen Yan",
+          "Zhongming Yao",
+          "Zhiqiong Wang",
+          "Kun Hao",
+          "Yusen Mao",
+          "Yushuai Li",
+          "Tianyi Li",
+          "Junchang Xin"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.46375v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.46375v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-29",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Blockchain provides data security, transparency, and immutability through the synergy of decentralized ledgers, consensus protocols… To address these, we propose HotBC, a data hotness-aware blockchain storage mechanism that leverages off-chain offloading for high…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Blockchain provides data security, transparency, and immutability through the synergy of decentralized ledgers, consensus protocols…",
+          "method": "To address these, we propose HotBC, a data hotness-aware blockchain storage mechanism that leverages off-chain offloading for high…"
+        }
+      },
+      {
+        "id": "arxiv:2612.47003",
+        "originalTitle": "Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment",
+        "catchyTitle": "Parallel Jellyfish Merkle Tree Construction and Storage for Blockchain State Commitment",
+        "authors": [
+          "Parwat Singh Anjana",
+          "Rohit Kapoor"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.47003v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.47003v1",
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-29",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Work on blockchain throughput has mostly targeted execution and consensus, with parallel transaction execution, DAG-based ordering… We show that, when mainnet blocks are replayed, this step can cost more than execution.",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Work on blockchain throughput has mostly targeted execution and consensus, with parallel transaction execution, DAG-based ordering…",
+          "method": "In this paper, we present a parallel JMT (pJMT), a root-construction engine that parallelizes the standard batched update of the JMT…",
+          "finding": "We show that, when mainnet blocks are replayed, this step can cost more than execution."
+        }
+      },
+      {
         "id": "arxiv:2612.44604",
         "originalTitle": "One Test is Enough: Blockchain-Enabled Trustworthy Distributed Computing",
         "catchyTitle": "One Test is Enough: Blockchain-Enabled Trustworthy Distributed Computing",
@@ -1772,103 +1870,164 @@
         "doi": "10.48175/ijarsct-41716",
         "published": "2026-12-10",
         "summary": "Crossref publication record, dated 2026-12-10. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "arxiv:2612.15892",
-        "originalTitle": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
-        "catchyTitle": "Screening and Monitoring AI Agents in a Permissionless Market: Evidence from Two Snapshots of ERC-8004 on 13 Blockchains",
-        "authors": [
-          "Rischan Mafrur",
-          "Muhammad Syafrudin",
-          "Ganjar Alfian"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.15892v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.15892v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-09",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "ERC-8004 lets anyone register an AI agent on a public blockchain and publish a profile that advertises its services. We show that delivery is a property of the seller.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "ERC-8004 lets anyone register an AI agent on a public blockchain and publish a profile that advertises its services.",
-          "finding": "We show that delivery is a property of the seller."
-        }
-      },
-      {
-        "id": "arxiv:2612.13109",
-        "originalTitle": "Towards Post-Quantum Blockchain Migration: Benchmarking ML-DSA, FN-DSA, and SLH-DSA in Polkadot Substrate",
-        "catchyTitle": "Towards Post-Quantum Blockchain Migration: Benchmarking ML-DSA, FN-DSA, and SLH-DSA in Polkadot Substrate",
-        "authors": [
-          "Raman Singh",
-          "Hitesh Tewari"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.13109v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.13109v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-08",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "The advancement of post-quantum cryptography and the release of NIST-approved post-quantum digital signature algorithms are supporting… A burst of 1000 transactions was submitted to the running modified Solochain using a custom Subxt client.",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "The advancement of post-quantum cryptography and the release of NIST-approved post-quantum digital signature algorithms are supporting…",
-          "method": "A burst of 1000 transactions was submitted to the running modified Solochain using a custom Subxt client."
-        }
-      },
-      {
-        "id": "arxiv:2612.06675",
-        "originalTitle": "Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems",
-        "catchyTitle": "Privacy-Preserving Personalized Federated Learning for Cyberattack Detection in Blockchain Systems",
-        "authors": [
-          "Tran Viet Khoa",
-          "Do Hai Son",
-          "Mohammad Abu Alsheikh",
-          "Yibeltal F Alem",
-          "Dinh Thai Hoang"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.06675v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.06675v1",
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-04",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "This paper proposes a privacy-preserving personalized federated learning framework for cyberattack detection in blockchain networks. The proposed framework addresses the challenges of heterogeneous data distributions across mining nodes and protecting sensitive…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "This paper proposes a privacy-preserving personalized federated learning framework for cyberattack detection in blockchain networks.",
-          "method": "The proposed framework addresses the challenges of heterogeneous data distributions across mining nodes and protecting sensitive…"
-        }
       }
     ],
     "quantum-communication": [
+      {
+        "id": "arxiv:2612.46097",
+        "originalTitle": "Spatial Attack on Decoherence-Assisted Quantum Key Distribution",
+        "catchyTitle": "Spatial Attack on Decoherence-Assisted Quantum Key Distribution",
+        "authors": [
+          "Omid Yahyayi Monem",
+          "Hosein Mohammadzadeh"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.46097v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.46097v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-29",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Decoherence assisted quantum key distribution couples the polarization of each photon to its transverse position with a tunable beam… We show that the same coupling writes the rectilinear-basis bit onto the transverse position of the photon.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Decoherence assisted quantum key distribution couples the polarization of each photon to its transverse position with a tunable beam…",
+          "method": "We propose a knife-edge entangling probe that acts only on the spatial degree of freedom, and derive the quantum bit error rate and…",
+          "finding": "We show that the same coupling writes the rectilinear-basis bit onto the transverse position of the photon."
+        }
+      },
+      {
+        "id": "arxiv:2612.46584",
+        "originalTitle": "Quantum Key Distribution with Time-Bin Entangled Photons from Quantum Dots",
+        "catchyTitle": "Quantum Key Distribution with Time-Bin Entangled Photons from Quantum Dots",
+        "authors": [
+          "Prakhar Singh",
+          "Parvendra Kumar"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.46584v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.46584v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-29",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Controlled generation of entanglement between spatially separated qubits is essential for quantum information processing and…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Controlled generation of entanglement between spatially separated qubits is essential for quantum information processing and…"
+        }
+      },
+      {
+        "id": "arxiv:2612.46988",
+        "originalTitle": "Quantum key distribution using high-dimensional photonic entanglement in the presence of broadband noise",
+        "catchyTitle": "Quantum key distribution using high-dimensional photonic entanglement in the presence of broadband noise",
+        "authors": [
+          "Vera Uzunova",
+          "Konrad Banaszek",
+          "Marcin Jarzyna"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.46988v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.46988v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-29",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "We investigate the information-theoretic limits on the efficiency of entanglement-based quantum key distribution (QKD) protocols…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "We investigate the information-theoretic limits on the efficiency of entanglement-based quantum key distribution (QKD) protocols…"
+        }
+      },
+      {
+        "id": "arxiv:2612.46996",
+        "originalTitle": "Quantum Networks in Time",
+        "catchyTitle": "Quantum Networks in Time",
+        "authors": [
+          "Sudip Chakrabarty",
+          "Amit Kundu"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.46996v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.46996v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-29",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Quantum theory predicts correlations that no classical model can explain, both between distant particles and between measurements on… We show that the correlations of these temporal networks are determined by Jordan products of observables and states.",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Quantum theory predicts correlations that no classical model can explain, both between distant particles and between measurements on…",
+          "method": "Here we introduce networks whose links run through time.",
+          "finding": "We show that the correlations of these temporal networks are determined by Jordan products of observables and states."
+        }
+      },
+      {
+        "id": "arxiv:2612.47008",
+        "originalTitle": "Parallel Entanglement Buffering with Staged Purification for Quantum Networks",
+        "catchyTitle": "Parallel Entanglement Buffering with Staged Purification for Quantum Networks",
+        "authors": [
+          "Tanay Kale",
+          "Robert J. Hayek",
+          "Joaquin Chung",
+          "Prem Kumar",
+          "Rajkumar Kettimuthu",
+          "Igor Kadota"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.47008v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.47008v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-29",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Entanglement buffering can reduce application waiting times, but stored pairs lose fidelity and cannot be consumed during purification. We develop the mGnB architecture, which organizes quantum memories into parallel buffers, and staged DEJMPS, which purifies background…",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Entanglement buffering can reduce application waiting times, but stored pairs lose fidelity and cannot be consumed during purification.",
+          "method": "We develop the mGnB architecture, which organizes quantum memories into parallel buffers, and staged DEJMPS, which purifies background…"
+        }
+      },
       {
         "id": "doi:10.55041/ijcope.v2i12.077",
         "originalTitle": "Quantum Enhanced Secure Data Communication for Internet of Things Devices Using Quantum Key Distribution",
@@ -1892,6 +2051,66 @@
         "doi": "10.55041/ijcope.v2i12.077",
         "published": "2026-12-29",
         "summary": "Crossref publication record, dated 2026-12-29. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.45487",
+        "originalTitle": "Device-independent quantum key distribution secure against memory effects",
+        "catchyTitle": "Device-independent quantum key distribution secure against memory effects",
+        "authors": [
+          "Martin Sandfuchs",
+          "Renato Renner"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.45487v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.45487v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-28",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Device memory poses significant challenges to the security of device-independent quantum key distribution (DI-QKD) protocols. We show that this sampling procedure allows for an EAT which works without needing any Markov-chain assumption.",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "Device memory poses significant challenges to the security of device-independent quantum key distribution (DI-QKD) protocols.",
+          "method": "To overcome this limitation, we introduce an additional sampling step where the protocol rounds are split into blocks and only one…",
+          "finding": "We show that this sampling procedure allows for an EAT which works without needing any Markov-chain assumption."
+        }
+      },
+      {
+        "id": "arxiv:2612.45638",
+        "originalTitle": "Decoherence-based vulnerabilities in entanglement-based quantum networks",
+        "catchyTitle": "Decoherence-based vulnerabilities in entanglement-based quantum networks",
+        "authors": [
+          "Robert Okuła"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.45638v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.45638v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-28",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "We study environmental information leakage in entanglement-based quantum communication protocols, including E91 quantum key… Using a system-apparatus-environment model, we quantify leakage through optimal discrimination of environmental records.",
+        "summarySource": "arxiv",
+        "summaryKind": "ai",
+        "summaryParts": {
+          "goal": "We study environmental information leakage in entanglement-based quantum communication protocols, including E91 quantum key…",
+          "method": "Using a system-apparatus-environment model, we quantify leakage through optimal discrimination of environmental records."
+        }
       },
       {
         "id": "arxiv:2612.43669",
@@ -2398,219 +2617,31 @@
           "goal": "Security proofs for quantum key distribution usually assume that an eavesdropper, Eve, knows nothing about the basis or the bit chosen…",
           "method": "Using the BB84 protocol as a testing ground, we ask how much Eve can learn about Alice's bit solely from gravitational leakage…"
         }
-      },
-      {
-        "id": "arxiv:2612.32305",
-        "originalTitle": "Device independent quantum key activation with nonlocality dilution",
-        "catchyTitle": "Device independent quantum key activation with nonlocality dilution",
-        "authors": [
-          "Subhendu B. Ghosh",
-          "Ranendu Adhikary",
-          "Ram Krishna Patra"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.32305v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.32305v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-19",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Nonlocal correlations are the fundamental resource for device-independent quantum key distribution (DIQKD). In this work, we demonstrate that DIQKD key activation can occur even with a strict decrease in the degree of nonlocality.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "Nonlocal correlations are the fundamental resource for device-independent quantum key distribution (DIQKD).",
-          "finding": "In this work, we demonstrate that DIQKD key activation can occur even with a strict decrease in the degree of nonlocality."
-        }
-      },
-      {
-        "id": "arxiv:2612.32491",
-        "originalTitle": "Sending-or-not-sending quantum key distribution: An effective-measurement approach",
-        "catchyTitle": "Sending-or-not-sending quantum key distribution: An effective-measurement approach",
-        "authors": [
-          "Georgi Bebrov"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.32491v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.32491v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-19",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "We investigate sending-or-not-sending (SNS) quantum key distribution using an effective-measurement approach. Using the source-replacement scheme, we express the conditional entropy of Alice's raw bit given Eve's quantum information in terms of…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "We investigate sending-or-not-sending (SNS) quantum key distribution using an effective-measurement approach.",
-          "method": "Using the source-replacement scheme, we express the conditional entropy of Alice's raw bit given Eve's quantum information in terms of…"
-        }
-      },
-      {
-        "id": "arxiv:2612.30233",
-        "originalTitle": "Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine",
-        "catchyTitle": "Towards evaluation-ready QKD key rates: Lessons and open questions from an AI-developed QKD security proof and numerical key rate engine",
-        "authors": [
-          "Elias X. Huber",
-          "Becca Verghese",
-          "Matthieu Croci",
-          "Michael Kasper",
-          "Marco Tomamichel",
-          "Ernest Y. -Z. Tan",
-          "Ian George"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.30233v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.30233v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-18",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Certifying a quantum key distribution (QKD) system requires a key rate backed by a complete security proof accounting for device… We propose and implement three main design choices.",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "Certifying a quantum key distribution (QKD) system requires a key rate backed by a complete security proof accounting for device…",
-          "method": "We propose and implement three main design choices."
-        }
-      },
-      {
-        "id": "arxiv:2612.30662",
-        "originalTitle": "Variational Certification of Randomness in Quantum Networks",
-        "catchyTitle": "Variational Certification of Randomness in Quantum Networks",
-        "authors": [
-          "Diogo Duarte",
-          "Alberto Palhares",
-          "Tailan S. Sarubi",
-          "Jonatan Bohr Brask",
-          "João Medeiros de Araújo",
-          "Rafael Chaves"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.30662v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.30662v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-18",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Certifying randomness requires determining how well an eavesdropper can guess the outcomes while remaining compatible with the… Here, we introduce a complementary variational approach in which quantum states, measurements, and adversarial operations are…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "Certifying randomness requires determining how well an eavesdropper can guess the outcomes while remaining compatible with the…",
-          "method": "Here, we introduce a complementary variational approach in which quantum states, measurements, and adversarial operations are…"
-        }
-      },
-      {
-        "id": "arxiv:2612.31034",
-        "originalTitle": "Quantum Networks beyond Graph States",
-        "catchyTitle": "Quantum Networks beyond Graph States",
-        "authors": [
-          "Alexander Pirker"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.31034v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.31034v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-18",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "As an application we study distributed quantum computing (DQC), and find that the overall storage in the network scales quadratically… We present a protocol to distribute any quantum state in a quantum network.",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "As an application we study distributed quantum computing (DQC), and find that the overall storage in the network scales quadratically…",
-          "method": "We present a protocol to distribute any quantum state in a quantum network."
-        }
-      },
-      {
-        "id": "doi:10.1038/s41598-026-80598-8",
-        "originalTitle": "Attack fingerprinting in discrete-variable quantum key distribution via tomographic channel structure",
-        "catchyTitle": "Attack fingerprinting in discrete-variable quantum key distribution via tomographic channel structure",
-        "authors": [
-          "Lavanya R",
-          "Kanaga Suba Raja S"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1038/s41598-026-80598-8",
-        "venue": "Scientific Reports",
-        "pdfUrl": null,
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1038/s41598-026-80598-8",
-        "published": "2026-12-18",
-        "summary": "Crossref publication record, dated 2026-12-18. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "arxiv:2612.29332",
-        "originalTitle": "Exact Rank-One Inversion for Nonequilibrium Steady States of Source-Driven Open Quantum Networks",
-        "catchyTitle": "Exact Rank-One Inversion for Nonequilibrium Steady States of Source-Driven Open Quantum Networks",
-        "authors": [
-          "Shmuel Lorber",
-          "Yonatan Dubi"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.29332v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.29332v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-17",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "In many open quantum networks, the Hamiltonian and the environment are fixed, and only the state into which excitations are injected… Eliminating the vacuum removes the injection rate from the matrix to be inverted, so the method is free of stiffness and stays at…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "In many open quantum networks, the Hamiltonian and the environment are fixed, and only the state into which excitations are injected…",
-          "method": "Eliminating the vacuum removes the injection rate from the matrix to be inverted, so the method is free of stiffness and stays at…"
-        }
       }
     ],
     "surveillance-anomaly-detection": [
+      {
+        "id": "doi:10.58346/jowua.2026.i4.196",
+        "originalTitle": "Advanced Video Anomaly Detection Using an Attentional Multi-Residual-Unet++ Network",
+        "catchyTitle": "Advanced Video Anomaly Detection Using an Attentional Multi-Residual-Unet++ Network",
+        "authors": [
+          "P. Lakshmiramana",
+          "Dr.K. Anandhan"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.58346/jowua.2026.i4.196",
+        "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+        "pdfUrl": null,
+        "topics": [
+          "surveillance-anomaly-detection"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.58346/jowua.2026.i4.196",
+        "published": "2026-12-30",
+        "summary": "Crossref publication record, dated 2026-12-30. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
       {
         "id": "arxiv:2612.44081",
         "originalTitle": "VineVision: Mobile Multi-Camera Crop Monitoring for Mid-Size Greenhouse Tomato Production",
@@ -2679,8 +2710,8 @@
       },
       {
         "id": "arxiv:2612.38336",
-        "originalTitle": "ReCAP: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration",
-        "catchyTitle": "ReCAP: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration",
+        "originalTitle": "ANR-RC: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration",
+        "catchyTitle": "ANR-RC: Training-Free Video Anomaly Detection with Adaptive Normality References and Residual Calibration",
         "authors": [
           "Yuanhong Zhong",
           "Xiang Yan",
@@ -2689,9 +2720,9 @@
         ],
         "source": "arxiv",
         "year": 2026,
-        "url": "https://arxiv.org/abs/2612.38336v1",
+        "url": "https://arxiv.org/abs/2612.38336v2",
         "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.38336v1",
+        "pdfUrl": "https://arxiv.org/pdf/2612.38336v2",
         "topics": [
           "surveillance-anomaly-detection"
         ],
@@ -2701,12 +2732,12 @@
         "published": "2026-12-23",
         "status": "preprint",
         "openAccess": true,
-        "summary": "Video anomaly detection (VAD) aims to localize events that deviate from routine activity in a scene. We propose ReCAP, a training-free VAD framework that adapts the normal reference and the directions used to measure departures from it.",
+        "summary": "Video anomaly detection (VAD) aims to localize events that deviate from routine activity in a scene. We propose Adaptive Normality References and Residual Calibration (ANR-RC), a training-free framework that adapts the reference and…",
         "summarySource": "arxiv",
         "summaryKind": "ai",
         "summaryParts": {
           "goal": "Video anomaly detection (VAD) aims to localize events that deviate from routine activity in a scene.",
-          "method": "We propose ReCAP, a training-free VAD framework that adapts the normal reference and the directions used to measure departures from it."
+          "method": "We propose Adaptive Normality References and Residual Calibration (ANR-RC), a training-free framework that adapts the reference and…"
         }
       },
       {
@@ -3325,30 +3356,6 @@
         "doi": "10.1145/3767308.3836181",
         "published": "2026-11-09",
         "summary": "Crossref publication record, dated 2026-11-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1145/3767308.3836202",
-        "originalTitle": "VTO: Visual Tool Orchestration for Video Anomaly Detection",
-        "catchyTitle": "VTO: Visual Tool Orchestration for Video Anomaly Detection",
-        "authors": [
-          "Rui Wang",
-          "Yeteng Wu",
-          "Xianlin Zhang",
-          "Mengshi Qi"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1145/3767308.3836202",
-        "venue": "Proceedings of the 34th ACM International Conference on Multimedia",
-        "pdfUrl": null,
-        "topics": [
-          "surveillance-anomaly-detection"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1145/3767308.3836202",
-        "published": "2026-11-09",
-        "summary": "Crossref publication record, dated 2026-11-09. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "discovery": [
@@ -3899,13 +3906,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-29T21:11:12.727Z",
-      "paperCount": 68
+      "latestFetchedAt": "2026-12-30T09:17:00.870Z",
+      "paperCount": 67
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-29T21:11:12.727Z",
-      "paperCount": 70
+      "latestFetchedAt": "2026-12-30T09:17:00.870Z",
+      "paperCount": 71
     }
   ]
 }
