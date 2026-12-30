@@ -1,10 +1,37 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-30T09:17:00.870Z",
-  "digest": "05860c8d99c50e658b465ccc08e536b8a3e835c2ceeb1debed4bb4d4e9142cba",
+  "generatedAt": "2026-12-30T20:45:38.038Z",
+  "digest": "55a351200961fc3bbff8e401b17bc308ac24ea20f05497e8aa29ec35a14fb143",
   "topics": {
     "ai-mental-health": [
+      {
+        "id": "doi:10.1038/s44184-026-00257-8",
+        "originalTitle": "Longitudinal prediction of youth depression using multivariable machine learning",
+        "catchyTitle": "Longitudinal prediction of youth depression using multivariable machine learning",
+        "authors": [
+          "Louise Birrell",
+          "Lucinda Grummitt",
+          "Toni Coote",
+          "Rachel Visontay",
+          "Philip J. Clare",
+          "Nicola C. Newton",
+          "Tim Slade"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1038/s44184-026-00257-8",
+        "venue": "npj Mental Health Research",
+        "pdfUrl": null,
+        "topics": [
+          "ai-mental-health"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1038/s44184-026-00257-8",
+        "published": "2026-12-30",
+        "summary": "Crossref publication record, dated 2026-12-30. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
       {
         "id": "arxiv:2612.41898",
         "originalTitle": "A language model for eliciting evidence and identifying core concerns in depression counselling",
@@ -412,33 +439,6 @@
           "goal": "Advancements in Large Language Models (LLMs) have enabled a wide range of applications.",
           "method": "In this work, we propose Psychology-based Chain-of-Thought (PsyCoT) reasoning, a theory-driven prompting strategy grounded in the…"
         }
-      },
-      {
-        "id": "doi:10.1038/s44184-026-00257-8",
-        "originalTitle": "Longitudinal prediction of youth depression using multivariable machine learning",
-        "catchyTitle": "Longitudinal prediction of youth depression using multivariable machine learning",
-        "authors": [
-          "Louise Birrell",
-          "Lucinda Grummitt",
-          "Toni Coote",
-          "Rachel Visontay",
-          "Philip J. Clare",
-          "Nicola C. Newton",
-          "Tim Slade"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1038/s44184-026-00257-8",
-        "venue": "npj Mental Health Research",
-        "pdfUrl": null,
-        "topics": [
-          "ai-mental-health"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1038/s44184-026-00257-8",
-        "published": "2026-11-17",
-        "summary": "Crossref publication record, dated 2026-11-17. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       },
       {
         "id": "doi:10.1007/s44163-026-02650-w",
@@ -1874,6 +1874,28 @@
     ],
     "quantum-communication": [
       {
+        "id": "doi:10.1038/s41534-026-01442-5",
+        "originalTitle": "Fault-tolerant measurement-device-independent quantum key distribution with noisy non-Gaussian error correction",
+        "catchyTitle": "Fault-tolerant measurement-device-independent quantum key distribution with noisy non-Gaussian error correction",
+        "authors": [
+          "Zhiyue Zuo",
+          "Stefano Pirandola"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1038/s41534-026-01442-5",
+        "venue": "npj Quantum Information",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1038/s41534-026-01442-5",
+        "published": "2026-12-30",
+        "summary": "Crossref publication record, dated 2026-12-30. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
         "id": "arxiv:2612.46097",
         "originalTitle": "Spatial Attack on Decoherence-Assisted Quantum Key Distribution",
         "catchyTitle": "Spatial Attack on Decoherence-Assisted Quantum Key Distribution",
@@ -1897,7 +1919,7 @@
         "openAccess": true,
         "summary": "Decoherence assisted quantum key distribution couples the polarization of each photon to its transverse position with a tunable beam… We show that the same coupling writes the rectilinear-basis bit onto the transverse position of the photon.",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
           "goal": "Decoherence assisted quantum key distribution couples the polarization of each photon to its transverse position with a tunable beam…",
           "method": "We propose a knife-edge entangling probe that acts only on the spatial degree of freedom, and derive the quantum bit error rate and…",
@@ -2586,36 +2608,6 @@
         "summaryParts": {
           "goal": "Semiconductor quantum dots have matured into a leading platform for deterministic single-photon sources and have recently shown an…",
           "method": "Here we implement polarization-encoded BB84 QKD at gigahertz system clock rates using quantum-dot single-photon sources in two…"
-        }
-      },
-      {
-        "id": "arxiv:2612.35934",
-        "originalTitle": "Gravity as a side channel in quantum key distribution",
-        "catchyTitle": "Gravity as a side channel in quantum key distribution",
-        "authors": [
-          "Moustafa Ismail",
-          "David Mattingly"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.35934v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.35934v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-21",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "Security proofs for quantum key distribution usually assume that an eavesdropper, Eve, knows nothing about the basis or the bit chosen… Using the BB84 protocol as a testing ground, we ask how much Eve can learn about Alice's bit solely from gravitational leakage…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "Security proofs for quantum key distribution usually assume that an eavesdropper, Eve, knows nothing about the basis or the bit chosen…",
-          "method": "Using the BB84 protocol as a testing ground, we ask how much Eve can learn about Alice's bit solely from gravitational leakage…"
         }
       }
     ],
@@ -3906,13 +3898,13 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-30T09:17:00.870Z",
-      "paperCount": 67
+      "latestFetchedAt": "2026-12-30T20:45:38.038Z",
+      "paperCount": 68
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-30T09:17:00.870Z",
-      "paperCount": 71
+      "latestFetchedAt": "2026-12-30T20:45:38.038Z",
+      "paperCount": 70
     }
   ]
 }
