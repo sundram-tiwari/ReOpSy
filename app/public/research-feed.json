@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2027-01-01T09:43:19.913Z",
-  "digest": "e862188c03aa4900a846a1a059d85b6da286908b6cf07646fc96948a45c950ad",
+  "generatedAt": "2027-01-01T21:19:22.576Z",
+  "digest": "b15da48b9b88bdd626b59581f912547f7661942a451b7dc421a259092ad934b6",
   "topics": {
     "ai-mental-health": [
       {
@@ -1239,7 +1239,7 @@
         "openAccess": true,
         "summary": "Blockchain provides data security, transparency, and immutability through the synergy of decentralized ledgers, consensus protocols… To address these, we propose HotBC, a data hotness-aware blockchain storage mechanism that leverages off-chain offloading for high…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
           "goal": "Blockchain provides data security, transparency, and immutability through the synergy of decentralized ledgers, consensus protocols…",
           "method": "To address these, we propose HotBC, a data hotness-aware blockchain storage mechanism that leverages off-chain offloading for high…"
@@ -3888,12 +3888,12 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2027-01-01T09:43:19.913Z",
+      "latestFetchedAt": "2027-01-01T21:19:22.576Z",
       "paperCount": 66
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2027-01-01T09:43:19.913Z",
+      "latestFetchedAt": "2027-01-01T21:19:22.576Z",
       "paperCount": 72
     }
   ]
