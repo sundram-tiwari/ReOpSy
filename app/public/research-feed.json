@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2026-12-31T09:21:36.871Z",
-  "digest": "3fce0e80a065986395f77794b8960d6be7dc1edbfda898561c1b824a6d00405e",
+  "generatedAt": "2027-01-01T09:43:19.913Z",
+  "digest": "e862188c03aa4900a846a1a059d85b6da286908b6cf07646fc96948a45c950ad",
   "topics": {
     "ai-mental-health": [
       {
@@ -1155,6 +1155,30 @@
     ],
     "blockchain": [
       {
+        "id": "doi:10.1061/jcemd4.coeng-19225",
+        "originalTitle": "Blockchain Integrated Decentralized Cloud Storage and Immutable Smart Contract Platform for Secure and Trustworthy Collaborative BIM",
+        "catchyTitle": "Blockchain Integrated Decentralized Cloud Storage and Immutable Smart Contract Platform for Secure and Trustworthy Collaborative BIM",
+        "authors": [
+          "Rifat Sonmez",
+          "Zeinab Alipanahloo",
+          "Furkan Koc",
+          "Salar Ahmadisheykhsarmast"
+        ],
+        "source": "crossref",
+        "year": 2027,
+        "url": "https://doi.org/10.1061/jcemd4.coeng-19225",
+        "venue": "Journal of Construction Engineering and Management",
+        "pdfUrl": null,
+        "topics": [
+          "blockchain"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1061/jcemd4.coeng-19225",
+        "published": "2027-01-01",
+        "summary": "Crossref publication record, dated 2027-01-01. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
         "id": "arxiv:2612.46232",
         "originalTitle": "TS-HotIndex: Time-Series-Aware Predictive Query Indexing for Blockchain Data Retrieval",
         "catchyTitle": "TS-HotIndex: Time-Series-Aware Predictive Query Indexing for Blockchain Data Retrieval",
@@ -1849,30 +1873,94 @@
           "goal": "Purpose: Blockchain Technology (BT) is rapidly disrupting Information Systems (IS), yet the full scope of this digital transformation…",
           "method": "Design/methodology/approach: To generate new knowledge on BT artifacts, this study analyzes 348 existing studies using a proposed…"
         }
-      },
-      {
-        "id": "doi:10.48175/ijarsct-41716",
-        "originalTitle": "Distributed Supply Chain Traceability System with A Blockchain-Style Ledger",
-        "catchyTitle": "Distributed Supply Chain Traceability System with A Blockchain-Style Ledger",
-        "authors": [
-          "Snehal Phapale, Kalpesh Nivilkar, Prof. Gitanjali Kadlag"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.48175/ijarsct-41716",
-        "venue": "International Journal of Advanced Research in Science Communication and Technology",
-        "pdfUrl": null,
-        "topics": [
-          "blockchain"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.48175/ijarsct-41716",
-        "published": "2026-12-10",
-        "summary": "Crossref publication record, dated 2026-12-10. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "quantum-communication": [
+      {
+        "id": "arxiv:2612.50282",
+        "originalTitle": "General Tagging Framework for Quantum Key Distribution",
+        "catchyTitle": "General Tagging Framework for Quantum Key Distribution",
+        "authors": [
+          "Yule Su",
+          "Zhaokai Pan",
+          "Xiongfeng Ma"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.50282v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.50282v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-31",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Security proofs of quantum key distribution (QKD) often assume ideal qubit sources and measurements. We generalize the tagging method of Gottesman, Lo, Lütkenhaus, and Preskill to five cases distinguished by who knows the tag positions.",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Security proofs of quantum key distribution (QKD) often assume ideal qubit sources and measurements.",
+          "method": "We generalize the tagging method of Gottesman, Lo, Lütkenhaus, and Preskill to five cases distinguished by who knows the tag positions."
+        }
+      },
+      {
+        "id": "arxiv:2612.50674",
+        "originalTitle": "Device-independent quantum key distribution from bound entanglement",
+        "catchyTitle": "Device-independent quantum key distribution from bound entanglement",
+        "authors": [
+          "Tamás Vértesi"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.50674v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.50674v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": null,
+        "published": "2026-12-31",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "arXiv preprint record, dated 2026-12-31. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
+        "id": "arxiv:2612.51091",
+        "originalTitle": "Weather-Dependent Wavelength-Protocol Selection for Satellite Quantum Key Distribution",
+        "catchyTitle": "Weather-Dependent Wavelength-Protocol Selection for Satellite Quantum Key Distribution",
+        "authors": [
+          "Abigail Whelan",
+          "Kahei Wong",
+          "Adetunmise C. Dada"
+        ],
+        "source": "arxiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2612.51091v1",
+        "venue": null,
+        "pdfUrl": "https://arxiv.org/pdf/2612.51091v1",
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "abstract",
+        "doi": null,
+        "published": "2026-12-31",
+        "status": "preprint",
+        "openAccess": true,
+        "summary": "Satellite quantum key distribution (QKD) offers a route towards global-scale quantum-secure communication, yet link availability and… Here, we investigate joint wavelength and protocol selection using MODTRAN atmospheric simulations and wavelength-resolved models of…",
+        "summarySource": "arxiv",
+        "summaryKind": "extractive",
+        "summaryParts": {
+          "goal": "Satellite quantum key distribution (QKD) offers a route towards global-scale quantum-secure communication, yet link availability and…",
+          "method": "Here, we investigate joint wavelength and protocol selection using MODTRAN atmospheric simulations and wavelength-resolved models of…"
+        }
+      },
       {
         "id": "arxiv:2612.47574",
         "originalTitle": "Quantum Key Distribution with Time-Bin Entangled Photon Pairs from Quantum Dots",
@@ -1999,6 +2087,31 @@
         "summaryParts": {
           "goal": "How much can complex numbers increase the correlations attainable in a quantum network?"
         }
+      },
+      {
+        "id": "doi:10.1038/s41534-026-01366-0",
+        "originalTitle": "The security of practical post-selection in Gaussian-modulated continuous-variable quantum key distribution",
+        "catchyTitle": "The security of practical post-selection in Gaussian-modulated continuous-variable quantum key distribution",
+        "authors": [
+          "Adam Alderton",
+          "Amanda Weerasinghe",
+          "Muataz Alhussein",
+          "Adrian Wonfor",
+          "Richard Penty"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.1038/s41534-026-01366-0",
+        "venue": "npj Quantum Information",
+        "pdfUrl": null,
+        "topics": [
+          "quantum-communication"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1038/s41534-026-01366-0",
+        "published": "2026-12-30",
+        "summary": "Crossref publication record, dated 2026-12-30. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       },
       {
         "id": "doi:10.1038/s41534-026-01442-5",
@@ -2474,123 +2587,6 @@
         "summaryParts": {
           "goal": "An intruder can disturb the quantum correlations used for key generation while the receivers continue to register detections at the…",
           "method": "We present a statistical method for detecting such intrusions in quantum key distribution (QKD) links."
-        }
-      },
-      {
-        "id": "doi:10.11648/j.net.20261302.13",
-        "originalTitle": "End-to-End Modelling of NV-13C Quantum-Repeater Chains: Range, Secret-Key Rate and Control Tolerance",
-        "catchyTitle": "End-to-End Modelling of NV-13C Quantum-Repeater Chains: Range, Secret-Key Rate and Control Tolerance",
-        "authors": [
-          "Andry Ramanaharivony",
-          "Malalatiana Ramafiarisona",
-          "Radoniaina Rasoamanana"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.11648/j.net.20261302.13",
-        "venue": "Advances in Networks",
-        "pdfUrl": null,
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.11648/j.net.20261302.13",
-        "published": "2026-12-22",
-        "summary": "Crossref publication record, dated 2026-12-22. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.22331/q-2026-12-22-2313",
-        "originalTitle": "Modeling and Characterization of Arbitrary Order Pulse Correlations for Quantum Key Distribution",
-        "catchyTitle": "Modeling and Characterization of Arbitrary Order Pulse Correlations for Quantum Key Distribution",
-        "authors": [
-          "Ainhoa Agulleiro",
-          "Fadri Grünenfelder",
-          "Margarida Pereira",
-          "Guillermo Currás-Lorenzo",
-          "Hugo Zbinden",
-          "Marcos Curty",
-          "Davide Rusca"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.22331/q-2026-12-22-2313",
-        "venue": "Quantum",
-        "pdfUrl": null,
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.22331/q-2026-12-22-2313",
-        "published": "2026-12-22",
-        "summary": "Crossref publication record, dated 2026-12-22. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "arxiv:2612.34371",
-        "originalTitle": "Noise-protected quantum state transfer between distant nodes in a quantum network",
-        "catchyTitle": "Noise-protected quantum state transfer between distant nodes in a quantum network",
-        "authors": [
-          "Syeda Aliya Batool",
-          "Iñigo Arrazola",
-          "Peter Rabl"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.34371v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.34371v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-21",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "To address this open problem, we investigate two complementary noise-mitigation strategies based on continuous and pulsed dynamical… The two approaches target different experimental regimes and, taken together, provide a broadly applicable framework to protect…",
-        "summarySource": "arxiv",
-        "summaryKind": "ai",
-        "summaryParts": {
-          "goal": "To address this open problem, we investigate two complementary noise-mitigation strategies based on continuous and pulsed dynamical…",
-          "method": "The two approaches target different experimental regimes and, taken together, provide a broadly applicable framework to protect…"
-        }
-      },
-      {
-        "id": "arxiv:2612.34449",
-        "originalTitle": "A self-monitoring CV-QKD transceiver architecture with integrated quantum random number generation",
-        "catchyTitle": "A self-monitoring CV-QKD transceiver architecture with integrated quantum random number generation",
-        "authors": [
-          "Thomas Liege",
-          "Tommaso Bertapelle",
-          "Alexis Rosio",
-          "Giuseppe Vallone",
-          "Eleni Diamanti",
-          "Paolo Villoresi",
-          "Marco Avesani",
-          "Yoann Piétri"
-        ],
-        "source": "arxiv",
-        "year": 2026,
-        "url": "https://arxiv.org/abs/2612.34449v1",
-        "venue": null,
-        "pdfUrl": "https://arxiv.org/pdf/2612.34449v1",
-        "topics": [
-          "quantum-communication"
-        ],
-        "likes": 0,
-        "summaryBasis": "abstract",
-        "doi": null,
-        "published": "2026-12-21",
-        "status": "preprint",
-        "openAccess": true,
-        "summary": "With the rapid development of continuous-variable quantum key distribution (CV-QKD) systems, it is necessary to improve scalability… To this end, we propose a CV-QKD transceiver architecture, based on a coherent detection at Alice's side, allowing to precisely…",
-        "summarySource": "arxiv",
-        "summaryKind": "extractive",
-        "summaryParts": {
-          "goal": "With the rapid development of continuous-variable quantum key distribution (CV-QKD) systems, it is necessary to improve scalability…",
-          "method": "To this end, we propose a CV-QKD transceiver architecture, based on a coherent detection at Alice's side, allowing to precisely…"
         }
       }
     ],
@@ -3344,6 +3340,29 @@
     ],
     "discovery": [
       {
+        "id": "doi:10.31185/wjcms.570",
+        "originalTitle": "Cross-Modal Consistency-Based Multimodal Framework for Fake News Detection Using Text and OCR-Derived Evidence",
+        "catchyTitle": "Cross-Modal Consistency-Based Multimodal Framework for Fake News Detection Using Text and OCR-Derived Evidence",
+        "authors": [
+          "Fatima Nama",
+          "Sabrin Alsayyab",
+          "Mustafa Abdulzahra Mawat Alsudani"
+        ],
+        "source": "crossref",
+        "year": 2026,
+        "url": "https://doi.org/10.31185/wjcms.570",
+        "venue": "Wasit Journal of Computer and Mathematics Science",
+        "pdfUrl": null,
+        "topics": [
+          "discovery"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.31185/wjcms.570",
+        "published": "2026-12-31",
+        "summary": "Crossref publication record, dated 2026-12-31. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
+      {
         "id": "doi:10.48175/ijarsct-41823",
         "originalTitle": "Deep Learning-Based Fake News Detection Using Natural Language Processing",
         "catchyTitle": "Deep Learning-Based Fake News Detection Using Natural Language Processing",
@@ -3863,40 +3882,19 @@
         "doi": "10.28925/2663-4023.2026.32.1120",
         "published": "2026-03-26",
         "summary": "Crossref publication record, dated 2026-03-26. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.69888/ftsis.2026.000668",
-        "originalTitle": "AI-Powered Fake News Detection System Using Natural Language Processing",
-        "catchyTitle": "AI-Powered Fake News Detection System Using Natural Language Processing",
-        "authors": [
-          "Rajendra Prasad Joshi"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.69888/ftsis.2026.000668",
-        "venue": "FMDB Transactions on Sustainable Intelligence and Security",
-        "pdfUrl": null,
-        "topics": [
-          "discovery"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.69888/ftsis.2026.000668",
-        "published": "2026-03-07",
-        "summary": "Crossref publication record, dated 2026-03-07. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ]
   },
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2026-12-31T09:21:36.871Z",
-      "paperCount": 67
+      "latestFetchedAt": "2027-01-01T09:43:19.913Z",
+      "paperCount": 66
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2026-12-31T09:21:36.871Z",
-      "paperCount": 71
+      "latestFetchedAt": "2027-01-01T09:43:19.913Z",
+      "paperCount": 72
     }
   ]
 }
