@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "pipeline": "reopsy-public-research-v1",
-  "generatedAt": "2027-01-01T21:19:22.576Z",
-  "digest": "b15da48b9b88bdd626b59581f912547f7661942a451b7dc421a259092ad934b6",
+  "generatedAt": "2027-01-02T09:04:51.533Z",
+  "digest": "f70a17d6d0279fe8a0d597c7387ea165dee3d03989df9eb3cb0b875b4e438cef",
   "topics": {
     "ai-mental-health": [
       {
@@ -533,6 +533,29 @@
       }
     ],
     "autism-diagnosis": [
+      {
+        "id": "doi:10.1002/aur.70410",
+        "originalTitle": "Longitudinal Adaptive Behavior Differences and the Unique Predictive Role of Emotional Empathy in Autistic Versus Non‐Autistic Employees",
+        "catchyTitle": "Longitudinal Adaptive Behavior Differences and the Unique Predictive Role of Emotional Empathy in Autistic Versus Non‐Autistic Employees",
+        "authors": [
+          "Yael Lousky",
+          "Efrat Selanikyo",
+          "Esther Ben‐Itzchak"
+        ],
+        "source": "crossref",
+        "year": 2027,
+        "url": "https://doi.org/10.1002/aur.70410",
+        "venue": "Autism Research",
+        "pdfUrl": null,
+        "topics": [
+          "autism-diagnosis"
+        ],
+        "likes": 0,
+        "summaryBasis": "metadata",
+        "doi": "10.1002/aur.70410",
+        "published": "2027-01-01",
+        "summary": "Crossref publication record, dated 2027-01-01. This card uses source metadata only; open the source page for the authors’ abstract and methods."
+      },
       {
         "id": "arxiv:2612.44934",
         "originalTitle": "Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder",
@@ -1128,29 +1151,6 @@
         "doi": "10.3791/71972",
         "published": "2026-07-17",
         "summary": "Crossref publication record, dated 2026-07-17. This card uses source metadata only; open the source page for the authors’ abstract and methods."
-      },
-      {
-        "id": "doi:10.1038/s41598-026-59539-y",
-        "originalTitle": "Machine learning model for the detection of autism spectrum disorder using electroretinogram signals",
-        "catchyTitle": "Machine learning model for the detection of autism spectrum disorder using electroretinogram signals",
-        "authors": [
-          "Muhammad Aqib Anwar",
-          "Mohammad Tariqul Islam",
-          "Tanvir Alam"
-        ],
-        "source": "crossref",
-        "year": 2026,
-        "url": "https://doi.org/10.1038/s41598-026-59539-y",
-        "venue": "Scientific Reports",
-        "pdfUrl": null,
-        "topics": [
-          "autism-diagnosis"
-        ],
-        "likes": 0,
-        "summaryBasis": "metadata",
-        "doi": "10.1038/s41598-026-59539-y",
-        "published": "2026-07-11",
-        "summary": "Crossref publication record, dated 2026-07-11. This card uses source metadata only; open the source page for the authors’ abstract and methods."
       }
     ],
     "blockchain": [
@@ -1986,7 +1986,7 @@
         "openAccess": true,
         "summary": "Entangled photons constitute the key resources for various applications in quantum communica- tion, quantum sensing, and quantum… The unavoidable coupling between the excitons and the phonon bath is incorporated using polaron theory, and the impact of phonon-bath…",
         "summarySource": "arxiv",
-        "summaryKind": "extractive",
+        "summaryKind": "ai",
         "summaryParts": {
           "goal": "Entangled photons constitute the key resources for various applications in quantum communica- tion, quantum sensing, and quantum…",
           "method": "The unavoidable coupling between the excitons and the phonon bath is incorporated using polaron theory, and the impact of phonon-bath…"
@@ -3888,12 +3888,12 @@
   "sources": [
     {
       "name": "Crossref",
-      "latestFetchedAt": "2027-01-01T21:19:22.576Z",
+      "latestFetchedAt": "2027-01-02T09:04:51.533Z",
       "paperCount": 66
     },
     {
       "name": "arXiv",
-      "latestFetchedAt": "2027-01-01T21:19:22.576Z",
+      "latestFetchedAt": "2027-01-02T09:04:51.533Z",
       "paperCount": 72
     }
   ]
